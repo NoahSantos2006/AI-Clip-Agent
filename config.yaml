@@ -2,3 +2,9 @@ youtube:
   channels:
   - name: NotYourAverageFlight
   - uploads: UUoGIPQ7M4NWai7LRgRhaSOg
+twitch:
+  streamers: [kaicenat, jynxzi]
+reddit:
+  subreddits: [LivestreamFail]
+trending:
+  geo: US
