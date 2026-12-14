@@ -16,8 +16,9 @@ import xml.etree.ElementTree as ET
 
 import requests
 
-from media_fetchers import reddit, twitch
-from media_fetchers.youtube import yt_get
+from clipbot.tools.media_fetchers import reddit
+from clipbot.tools.media_fetchers import twitch
+from clipbot.tools.media_fetchers.youtube import yt_get
 
 TIMEOUT = 10  # seconds
 GOOGLE_TRENDS_RSS = "https://trends.google.com/trending/rss"

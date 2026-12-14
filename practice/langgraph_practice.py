@@ -10,7 +10,7 @@ from langgraph.graph import StateGraph, START, END
 load_dotenv()
 
 OPENAI_SECRET_KEY = os.getenv("OPENAI_SECRET_KEY")
-BASE_URL = os.getenv("QWEN3_8B_BASE_URL")
+BASE_URL = os.getenv("LLM_BASE_URL")
 
 class Review(BaseModel):
     feedback: str = Field(description="Two sentences on what to fix, empty if approved")
@@ -50,7 +50,6 @@ def critique(state: State) -> dict:
                         - is one sentence
                         - has 5 hashtags or fewer
                         - no em-dashes
-                        - caption starts with banana
                     
                     Otherwise set approved to false and give two sentences on what to fix. /no_think
                 """
@@ -63,7 +62,7 @@ def should_continue(state: State) -> str:
         return END
     return "writer"
 
-llm = ChatOpenAI(base_url=BASE_URL, api_key=OPENAI_SECRET_KEY, model="qwen3-8b")
+llm = ChatOpenAI(base_url=BASE_URL, api_key=OPENAI_SECRET_KEY, model="gpt-oss-20b")
 reviewer = llm.with_structured_output(Review, method="json_schema")
 
 graph = StateGraph(State)
