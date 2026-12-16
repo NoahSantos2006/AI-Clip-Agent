@@ -6,13 +6,14 @@ import os
 
 load_dotenv()
 OPENAI_SECRET_KEY = os.getenv("OPENAI_SECRET_KEY")
-BASE_URL = os.getenv("QWEN3_8B_BASE_URL")
+BASE_URL = os.getenv("LLM_BASE_URL")
+MODEL = os.getenv("LLM_MAIN_MODEL")
 
 client = OpenAI(base_url=BASE_URL, api_key=OPENAI_SECRET_KEY)
 
 start = time.time()
 
-response = client.chat.completions.create(model="qwen3-8b", messages=[
+response = client.chat.completions.create(model=MODEL, messages=[
     {"role": "system", "content": "Answer this in an educational manner. /no_think"},
     {"role": "user", "content": "A bat and a ball cost $1.10 total. The bat costs $1.00 more than the ball. How much is the ball?"}
 ])

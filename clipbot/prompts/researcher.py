@@ -12,7 +12,9 @@ RESEARCHER_SYSTEM_PROMPT = """
     - "source": "youtube" or "twitch"
     - "title": the title from the input
     - "url": the URL from the input
-    - "reason": one sentence explaining why this could make a good clip
+    - "reason": An array of 3 short strings, with one complete sentence per item. 
+                Describe what the supplied metadata suggests, why the candidate is worth checking,
+                and explain what the clip is about
 
     If no candidates are suitable, return {"candidates": []}.
 """

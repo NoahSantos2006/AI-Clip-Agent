@@ -65,7 +65,7 @@ def get_user_ids(logins: list[str]) -> dict[str, str]:
 
 # Returns a streamer's most-viewed clips made within the given time window.
 def fetch_twitch_clips(broadcaster_login: str, since_hours: int = 48,
-                       limit: int = 4) -> list[dict]:
+                       limit: int = 2) -> list[dict]:
     """Most-viewed clips of one streamer made in the last `since_hours`.
 
     Helix returns them sorted by view_count (desc), 100 max per page.

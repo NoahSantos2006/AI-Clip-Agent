@@ -41,6 +41,6 @@ start_state = {
 }
 
 final_state = app.invoke(start_state)
-with open("research.json", "w") as f:
-    json.dump(final_state["Research"], f, indent=4)
+with open("research.json", "w", encoding="utf-8") as f:
+    json.dump(final_state["Research"], f, ensure_ascii=False, indent=4)
 
