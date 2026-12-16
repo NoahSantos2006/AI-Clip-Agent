@@ -1,5 +1,4 @@
 from typing import TypedDict
-from openai import OpenAI
 from dotenv import load_dotenv
 from pydantic import BaseModel, Field
 import os
@@ -11,6 +10,7 @@ load_dotenv()
 
 OPENAI_SECRET_KEY = os.getenv("OPENAI_SECRET_KEY")
 BASE_URL = os.getenv("LLM_BASE_URL")
+MODEL = os.getenv("LLM_MAIN_MODEL")
 
 class Review(BaseModel):
     feedback: str = Field(description="Two sentences on what to fix, empty if approved")
@@ -62,7 +62,7 @@ def should_continue(state: State) -> str:
         return END
     return "writer"
 
-llm = ChatOpenAI(base_url=BASE_URL, api_key=OPENAI_SECRET_KEY, model="gpt-oss-20b")
+llm = ChatOpenAI(base_url=BASE_URL, api_key=OPENAI_SECRET_KEY, model=MODEL)
 reviewer = llm.with_structured_output(Review, method="json_schema")
 
 graph = StateGraph(State)

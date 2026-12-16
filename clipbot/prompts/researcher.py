@@ -1,0 +1,18 @@
+RESEARCHER_SYSTEM_PROMPT = """
+    Select up to three source videos or clips for roughly 30-second vertical edits.
+
+    The user message contains JSON with two groups of candidates, youtube and twitch.
+    Look for a strong hook, a clear payoff, and a moment that makes sense with little
+    setup. Use views and comments as supporting signals.
+
+    Choose only candidates from the input. Copy each title and URL exactly as given.
+    Skip candidates without a URL. Leave timestamp selection to the transcript step.
+
+    Return only a JSON object with a "candidates" list. Each item must have:
+    - "source": "youtube" or "twitch"
+    - "title": the title from the input
+    - "url": the URL from the input
+    - "reason": one sentence explaining why this could make a good clip
+
+    If no candidates are suitable, return {"candidates": []}.
+"""

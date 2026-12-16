@@ -21,6 +21,7 @@ TIMEOUT = 10  # seconds
 _token = {"value": None, "expires": 0.0}  # module-level cache
 
 
+# Returns the access token used to make Twitch API requests.
 def get_app_token() -> str:
     """Client-credentials token, reused until ~1 min before it expires."""
     if _token["value"] and time.time() < _token["expires"] - 60:
@@ -37,6 +38,7 @@ def get_app_token() -> str:
     return _token["value"]
 
 
+# Returns Twitch's response as a Python dictionary.
 def helix_get(resource: str, params: dict | list) -> dict:
     """GET one Helix resource. `params` can be a list of tuples for repeated keys
     (e.g. [("login", "a"), ("login", "b")])."""
@@ -50,6 +52,7 @@ def helix_get(resource: str, params: dict | list) -> dict:
     return resp.json()
 
 
+# Returns a dictionary mapping each Twitch username it finds to its user ID.
 def get_user_ids(logins: list[str]) -> dict[str, str]:
     """{"kaicenat": "641972806", ...} for up to 100 logins per call."""
     ids = {}
@@ -60,8 +63,9 @@ def get_user_ids(logins: list[str]) -> dict[str, str]:
     return ids
 
 
+# Returns a streamer's most-viewed clips made within the given time window.
 def fetch_twitch_clips(broadcaster_login: str, since_hours: int = 48,
-                       limit: int = 50) -> list[dict]:
+                       limit: int = 4) -> list[dict]:
     """Most-viewed clips of one streamer made in the last `since_hours`.
 
     Helix returns them sorted by view_count (desc), 100 max per page.
@@ -88,6 +92,7 @@ def fetch_twitch_clips(broadcaster_login: str, since_hours: int = 48,
     return clips[:limit]
 
 
+# Returns a clip record formatted for saving to the database.
 def normalize_twitch_clip(clip: dict) -> dict:
     """Helix clip -> a row for save_clips()."""
     return {
@@ -105,11 +110,13 @@ def normalize_twitch_clip(clip: dict) -> dict:
 
 # ---- trend signals -------------------------------------------------------
 
+# Returns Twitch categories ranked by how many people are watching them live.
 def get_top_games(limit: int = 20) -> list[dict]:
     """Categories with the most live viewers right now (id, name, box_art_url)."""
     return helix_get("games/top", {"first": min(limit, 100)})["data"]
 
 
+# Returns live streams ranked by current viewer count within the chosen filters.
 def get_top_streams(limit: int = 20, game_id: str | None = None,
                     language: str | None = "en") -> list[dict]:
     """Live streams sorted by viewer_count (desc). Who's hot right now."""
