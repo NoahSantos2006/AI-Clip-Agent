@@ -1,5 +1,5 @@
 RESEARCHER_SYSTEM_PROMPT = """
-    Select up to three source videos or clips for roughly 30-second vertical edits.
+    Select up to 8 source videos or clips for roughly 30-second vertical edits.
 
     The user message contains JSON with two groups of candidates, youtube and twitch.
     Look for a strong hook, a clear payoff, and a moment that makes sense with little

@@ -1,0 +1,1076 @@
+{
+   "Clips": [
+      {
+         "url": "https://www.twitch.tv/marlon/clip/DaintySpinelessFungusStoneLightning-2RXF5t0zwsmwNeu5",
+         "source": "twitch",
+         "path": "C:\\dev\\AI-Clip-Agent\\downloads\\twitch\uff1aclips-2235450000.mp4",
+         "duration": 38,
+         "heatmap": null,
+         "transcript": [
+            {
+               "start": 0.0,
+               "end": 6.8,
+               "text": "Right now we're dropping hella. We're dropping hella. You're going to stall us. You're going to stall us. We got to pay attention to the airspeed.",
+               "words": [
+                  {
+                     "start": 0.0,
+                     "end": 0.38,
+                     "word": "Right"
+                  },
+                  {
+                     "start": 0.38,
+                     "end": 0.54,
+                     "word": "now"
+                  },
+                  {
+                     "start": 0.54,
+                     "end": 0.7,
+                     "word": "we're"
+                  },
+                  {
+                     "start": 0.7,
+                     "end": 0.98,
+                     "word": "dropping"
+                  },
+                  {
+                     "start": 0.98,
+                     "end": 1.26,
+                     "word": "hella."
+                  },
+                  {
+                     "start": 1.42,
+                     "end": 1.46,
+                     "word": "We're"
+                  },
+                  {
+                     "start": 1.46,
+                     "end": 1.7,
+                     "word": "dropping"
+                  },
+                  {
+                     "start": 1.7,
+                     "end": 1.94,
+                     "word": "hella."
+                  },
+                  {
+                     "start": 2.02,
+                     "end": 2.26,
+                     "word": "You're"
+                  },
+                  {
+                     "start": 2.26,
+                     "end": 2.26,
+                     "word": "going"
+                  },
+                  {
+                     "start": 2.26,
+                     "end": 2.38,
+                     "word": "to"
+                  },
+                  {
+                     "start": 2.38,
+                     "end": 2.56,
+                     "word": "stall"
+                  },
+                  {
+                     "start": 2.56,
+                     "end": 2.7,
+                     "word": "us."
+                  },
+                  {
+                     "start": 2.78,
+                     "end": 2.82,
+                     "word": "You're"
+                  },
+                  {
+                     "start": 2.82,
+                     "end": 2.88,
+                     "word": "going"
+                  },
+                  {
+                     "start": 2.88,
+                     "end": 2.94,
+                     "word": "to"
+                  },
+                  {
+                     "start": 2.94,
+                     "end": 3.12,
+                     "word": "stall"
+                  },
+                  {
+                     "start": 3.12,
+                     "end": 3.3,
+                     "word": "us."
+                  },
+                  {
+                     "start": 3.42,
+                     "end": 3.46,
+                     "word": "We"
+                  },
+                  {
+                     "start": 3.46,
+                     "end": 3.6,
+                     "word": "got"
+                  },
+                  {
+                     "start": 3.6,
+                     "end": 3.74,
+                     "word": "to"
+                  },
+                  {
+                     "start": 3.74,
+                     "end": 5.9,
+                     "word": "pay"
+                  },
+                  {
+                     "start": 5.9,
+                     "end": 6.18,
+                     "word": "attention"
+                  },
+                  {
+                     "start": 6.18,
+                     "end": 6.38,
+                     "word": "to"
+                  },
+                  {
+                     "start": 6.38,
+                     "end": 6.48,
+                     "word": "the"
+                  },
+                  {
+                     "start": 6.48,
+                     "end": 6.8,
+                     "word": "airspeed."
+                  }
+               ]
+            },
+            {
+               "start": 7.9,
+               "end": 12.84,
+               "text": "So look, let me teach you a quick lesson, right? So if we push all the way up, right?",
+               "words": [
+                  {
+                     "start": 7.9,
+                     "end": 8.3,
+                     "word": "So"
+                  },
+                  {
+                     "start": 8.3,
+                     "end": 8.52,
+                     "word": "look,"
+                  },
+                  {
+                     "start": 8.58,
+                     "end": 8.64,
+                     "word": "let"
+                  },
+                  {
+                     "start": 8.64,
+                     "end": 8.72,
+                     "word": "me"
+                  },
+                  {
+                     "start": 8.72,
+                     "end": 8.9,
+                     "word": "teach"
+                  },
+                  {
+                     "start": 8.9,
+                     "end": 8.98,
+                     "word": "you"
+                  },
+                  {
+                     "start": 8.98,
+                     "end": 9.1,
+                     "word": "a"
+                  },
+                  {
+                     "start": 9.1,
+                     "end": 9.22,
+                     "word": "quick"
+                  },
+                  {
+                     "start": 9.22,
+                     "end": 9.54,
+                     "word": "lesson,"
+                  },
+                  {
+                     "start": 9.62,
+                     "end": 9.72,
+                     "word": "right?"
+                  },
+                  {
+                     "start": 10.16,
+                     "end": 10.44,
+                     "word": "So"
+                  },
+                  {
+                     "start": 10.44,
+                     "end": 10.74,
+                     "word": "if"
+                  },
+                  {
+                     "start": 10.74,
+                     "end": 10.92,
+                     "word": "we"
+                  },
+                  {
+                     "start": 10.92,
+                     "end": 11.64,
+                     "word": "push"
+                  },
+                  {
+                     "start": 11.64,
+                     "end": 11.84,
+                     "word": "all"
+                  },
+                  {
+                     "start": 11.84,
+                     "end": 11.96,
+                     "word": "the"
+                  },
+                  {
+                     "start": 11.96,
+                     "end": 12.1,
+                     "word": "way"
+                  },
+                  {
+                     "start": 12.1,
+                     "end": 12.4,
+                     "word": "up,"
+                  },
+                  {
+                     "start": 12.6,
+                     "end": 12.84,
+                     "word": "right?"
+                  }
+               ]
+            },
+            {
+               "start": 13.52,
+               "end": 16.96,
+               "text": "You see how our airspeed just drops, drops, drops, right?",
+               "words": [
+                  {
+                     "start": 13.52,
+                     "end": 13.92,
+                     "word": "You"
+                  },
+                  {
+                     "start": 13.92,
+                     "end": 14.08,
+                     "word": "see"
+                  },
+                  {
+                     "start": 14.08,
+                     "end": 14.24,
+                     "word": "how"
+                  },
+                  {
+                     "start": 14.24,
+                     "end": 14.36,
+                     "word": "our"
+                  },
+                  {
+                     "start": 14.36,
+                     "end": 14.76,
+                     "word": "airspeed"
+                  },
+                  {
+                     "start": 14.76,
+                     "end": 14.96,
+                     "word": "just"
+                  },
+                  {
+                     "start": 14.96,
+                     "end": 15.36,
+                     "word": "drops,"
+                  },
+                  {
+                     "start": 15.5,
+                     "end": 15.86,
+                     "word": "drops,"
+                  },
+                  {
+                     "start": 16.12,
+                     "end": 16.32,
+                     "word": "drops,"
+                  },
+                  {
+                     "start": 16.84,
+                     "end": 16.96,
+                     "word": "right?"
+                  }
+               ]
+            },
+            {
+               "start": 17.94,
+               "end": 27.9,
+               "text": "And if we push down, our airspeed obviously increases.",
+               "words": [
+                  {
+                     "start": 17.94,
+                     "end": 18.34,
+                     "word": "And"
+                  },
+                  {
+                     "start": 18.34,
+                     "end": 18.66,
+                     "word": "if"
+                  },
+                  {
+                     "start": 18.66,
+                     "end": 19.02,
+                     "word": "we"
+                  },
+                  {
+                     "start": 19.02,
+                     "end": 19.56,
+                     "word": "push"
+                  },
+                  {
+                     "start": 19.56,
+                     "end": 19.9,
+                     "word": "down,"
+                  },
+                  {
+                     "start": 20.08,
+                     "end": 22.28,
+                     "word": "our"
+                  },
+                  {
+                     "start": 22.28,
+                     "end": 24.42,
+                     "word": "airspeed"
+                  },
+                  {
+                     "start": 24.42,
+                     "end": 24.82,
+                     "word": "obviously"
+                  },
+                  {
+                     "start": 24.82,
+                     "end": 27.9,
+                     "word": "increases."
+                  }
+               ]
+            },
+            {
+               "start": 28.92,
+               "end": 29.64,
+               "text": "Holy fuck!",
+               "words": [
+                  {
+                     "start": 28.92,
+                     "end": 29.28,
+                     "word": "Holy"
+                  },
+                  {
+                     "start": 29.28,
+                     "end": 29.64,
+                     "word": "fuck!"
+                  }
+               ]
+            },
+            {
+               "start": 30.0,
+               "end": 32.68,
+               "text": "I just want to teach you that lesson. You're pulling up to stall us.",
+               "words": [
+                  {
+                     "start": 30.0,
+                     "end": 30.0,
+                     "word": "I"
+                  },
+                  {
+                     "start": 30.0,
+                     "end": 30.16,
+                     "word": "just"
+                  },
+                  {
+                     "start": 30.16,
+                     "end": 30.26,
+                     "word": "want"
+                  },
+                  {
+                     "start": 30.26,
+                     "end": 30.34,
+                     "word": "to"
+                  },
+                  {
+                     "start": 30.34,
+                     "end": 30.5,
+                     "word": "teach"
+                  },
+                  {
+                     "start": 30.5,
+                     "end": 30.6,
+                     "word": "you"
+                  },
+                  {
+                     "start": 30.6,
+                     "end": 30.74,
+                     "word": "that"
+                  },
+                  {
+                     "start": 30.74,
+                     "end": 30.98,
+                     "word": "lesson."
+                  },
+                  {
+                     "start": 31.16,
+                     "end": 31.38,
+                     "word": "You're"
+                  },
+                  {
+                     "start": 31.38,
+                     "end": 31.64,
+                     "word": "pulling"
+                  },
+                  {
+                     "start": 31.64,
+                     "end": 31.86,
+                     "word": "up"
+                  },
+                  {
+                     "start": 31.86,
+                     "end": 32.1,
+                     "word": "to"
+                  },
+                  {
+                     "start": 32.1,
+                     "end": 32.36,
+                     "word": "stall"
+                  },
+                  {
+                     "start": 32.36,
+                     "end": 32.68,
+                     "word": "us."
+                  }
+               ]
+            },
+            {
+               "start": 32.74,
+               "end": 35.86,
+               "text": "Oh my god, bro. I know you felt that too, Jack.",
+               "words": [
+                  {
+                     "start": 32.74,
+                     "end": 32.74,
+                     "word": "Oh"
+                  },
+                  {
+                     "start": 32.74,
+                     "end": 33.84,
+                     "word": "my"
+                  },
+                  {
+                     "start": 33.84,
+                     "end": 34.18,
+                     "word": "god,"
+                  },
+                  {
+                     "start": 34.4,
+                     "end": 34.5,
+                     "word": "bro."
+                  },
+                  {
+                     "start": 34.68,
+                     "end": 34.76,
+                     "word": "I"
+                  },
+                  {
+                     "start": 34.76,
+                     "end": 34.94,
+                     "word": "know"
+                  },
+                  {
+                     "start": 34.94,
+                     "end": 35.08,
+                     "word": "you"
+                  },
+                  {
+                     "start": 35.08,
+                     "end": 35.28,
+                     "word": "felt"
+                  },
+                  {
+                     "start": 35.28,
+                     "end": 35.44,
+                     "word": "that"
+                  },
+                  {
+                     "start": 35.44,
+                     "end": 35.66,
+                     "word": "too,"
+                  },
+                  {
+                     "start": 35.76,
+                     "end": 35.86,
+                     "word": "Jack."
+                  }
+               ]
+            }
+         ]
+      },
+      {
+         "url": "https://www.twitch.tv/marlon/clip/SpookyPrettyWrenchThisIsSparta-qPb7ArVUJMr4HpiF",
+         "source": "twitch",
+         "path": "C:\\dev\\AI-Clip-Agent\\downloads\\twitch\uff1aclips-211048534.mp4",
+         "duration": 30,
+         "heatmap": null,
+         "transcript": [
+            {
+               "start": 5.38,
+               "end": 5.82,
+               "text": "Oh",
+               "words": [
+                  {
+                     "start": 5.38,
+                     "end": 5.82,
+                     "word": "Oh"
+                  }
+               ]
+            },
+            {
+               "start": 5.82,
+               "end": 10.1,
+               "text": "So now what's the plan boys, I'm gonna be honest with this weather nothing probably",
+               "words": [
+                  {
+                     "start": 5.82,
+                     "end": 5.82,
+                     "word": "So"
+                  },
+                  {
+                     "start": 5.82,
+                     "end": 6.04,
+                     "word": "now"
+                  },
+                  {
+                     "start": 6.04,
+                     "end": 6.28,
+                     "word": "what's"
+                  },
+                  {
+                     "start": 6.28,
+                     "end": 6.36,
+                     "word": "the"
+                  },
+                  {
+                     "start": 6.36,
+                     "end": 6.58,
+                     "word": "plan"
+                  },
+                  {
+                     "start": 6.58,
+                     "end": 6.92,
+                     "word": "boys,"
+                  },
+                  {
+                     "start": 6.92,
+                     "end": 8.2,
+                     "word": "I'm"
+                  },
+                  {
+                     "start": 8.2,
+                     "end": 8.3,
+                     "word": "gonna"
+                  },
+                  {
+                     "start": 8.3,
+                     "end": 8.42,
+                     "word": "be"
+                  },
+                  {
+                     "start": 8.42,
+                     "end": 8.58,
+                     "word": "honest"
+                  },
+                  {
+                     "start": 8.58,
+                     "end": 8.68,
+                     "word": "with"
+                  },
+                  {
+                     "start": 8.68,
+                     "end": 8.84,
+                     "word": "this"
+                  },
+                  {
+                     "start": 8.84,
+                     "end": 9.16,
+                     "word": "weather"
+                  },
+                  {
+                     "start": 9.16,
+                     "end": 9.72,
+                     "word": "nothing"
+                  },
+                  {
+                     "start": 9.72,
+                     "end": 10.1,
+                     "word": "probably"
+                  }
+               ]
+            },
+            {
+               "start": 10.1,
+               "end": 15.42,
+               "text": "Yeah, okay, I'm gonna be real fuck. Are we supposed to do right now? We're getting fucking ah, we're fucked",
+               "words": [
+                  {
+                     "start": 10.1,
+                     "end": 10.28,
+                     "word": "Yeah,"
+                  },
+                  {
+                     "start": 10.32,
+                     "end": 10.7,
+                     "word": "okay,"
+                  },
+                  {
+                     "start": 10.72,
+                     "end": 10.96,
+                     "word": "I'm"
+                  },
+                  {
+                     "start": 10.96,
+                     "end": 11.0,
+                     "word": "gonna"
+                  },
+                  {
+                     "start": 11.0,
+                     "end": 11.08,
+                     "word": "be"
+                  },
+                  {
+                     "start": 11.08,
+                     "end": 11.26,
+                     "word": "real"
+                  },
+                  {
+                     "start": 11.26,
+                     "end": 11.5,
+                     "word": "fuck."
+                  },
+                  {
+                     "start": 11.56,
+                     "end": 11.56,
+                     "word": "Are"
+                  },
+                  {
+                     "start": 11.56,
+                     "end": 11.66,
+                     "word": "we"
+                  },
+                  {
+                     "start": 11.66,
+                     "end": 12.44,
+                     "word": "supposed"
+                  },
+                  {
+                     "start": 12.44,
+                     "end": 12.6,
+                     "word": "to"
+                  },
+                  {
+                     "start": 12.6,
+                     "end": 12.68,
+                     "word": "do"
+                  },
+                  {
+                     "start": 12.68,
+                     "end": 12.8,
+                     "word": "right"
+                  },
+                  {
+                     "start": 12.8,
+                     "end": 12.96,
+                     "word": "now?"
+                  },
+                  {
+                     "start": 13.16,
+                     "end": 13.24,
+                     "word": "We're"
+                  },
+                  {
+                     "start": 13.24,
+                     "end": 13.32,
+                     "word": "getting"
+                  },
+                  {
+                     "start": 13.32,
+                     "end": 14.0,
+                     "word": "fucking"
+                  },
+                  {
+                     "start": 14.0,
+                     "end": 14.58,
+                     "word": "ah,"
+                  },
+                  {
+                     "start": 14.88,
+                     "end": 14.96,
+                     "word": "we're"
+                  },
+                  {
+                     "start": 14.96,
+                     "end": 15.42,
+                     "word": "fucked"
+                  }
+               ]
+            },
+            {
+               "start": 26.06,
+               "end": 27.6,
+               "text": "The camera is wet",
+               "words": [
+                  {
+                     "start": 26.06,
+                     "end": 26.42,
+                     "word": "The"
+                  },
+                  {
+                     "start": 26.42,
+                     "end": 26.78,
+                     "word": "camera"
+                  },
+                  {
+                     "start": 26.78,
+                     "end": 27.26,
+                     "word": "is"
+                  },
+                  {
+                     "start": 27.26,
+                     "end": 27.6,
+                     "word": "wet"
+                  }
+               ]
+            }
+         ]
+      },
+      {
+         "url": "https://www.twitch.tv/ishowspeed/clip/GloriousBlitheZucchiniBuddhaBar-r1rdJy6BNR8ySJAJ",
+         "source": "twitch",
+         "path": "C:\\dev\\AI-Clip-Agent\\downloads\\twitch\uff1aclips-40504032.mp4",
+         "duration": 30,
+         "heatmap": null,
+         "transcript": [
+            {
+               "start": 0.0,
+               "end": 1.02,
+               "text": "and here together.",
+               "words": [
+                  {
+                     "start": 0.0,
+                     "end": 0.52,
+                     "word": "and"
+                  },
+                  {
+                     "start": 0.52,
+                     "end": 0.74,
+                     "word": "here"
+                  },
+                  {
+                     "start": 0.74,
+                     "end": 1.02,
+                     "word": "together."
+                  }
+               ]
+            },
+            {
+               "start": 4.26,
+               "end": 8.64,
+               "text": "Ooh, M-G.",
+               "words": [
+                  {
+                     "start": 4.26,
+                     "end": 4.7,
+                     "word": "Ooh,"
+                  },
+                  {
+                     "start": 7.58,
+                     "end": 7.86,
+                     "word": "M"
+                  },
+                  {
+                     "start": 7.86,
+                     "end": 8.64,
+                     "word": "-G."
+                  }
+               ]
+            },
+            {
+               "start": 9.0,
+               "end": 12.44,
+               "text": "This is some of the stuff that Ed's collected over the years",
+               "words": [
+                  {
+                     "start": 9.0,
+                     "end": 9.42,
+                     "word": "This"
+                  },
+                  {
+                     "start": 9.42,
+                     "end": 10.2,
+                     "word": "is"
+                  },
+                  {
+                     "start": 10.2,
+                     "end": 10.38,
+                     "word": "some"
+                  },
+                  {
+                     "start": 10.38,
+                     "end": 10.48,
+                     "word": "of"
+                  },
+                  {
+                     "start": 10.48,
+                     "end": 10.56,
+                     "word": "the"
+                  },
+                  {
+                     "start": 10.56,
+                     "end": 10.84,
+                     "word": "stuff"
+                  },
+                  {
+                     "start": 10.84,
+                     "end": 11.22,
+                     "word": "that"
+                  },
+                  {
+                     "start": 11.22,
+                     "end": 11.5,
+                     "word": "Ed's"
+                  },
+                  {
+                     "start": 11.5,
+                     "end": 11.88,
+                     "word": "collected"
+                  },
+                  {
+                     "start": 11.88,
+                     "end": 12.1,
+                     "word": "over"
+                  },
+                  {
+                     "start": 12.1,
+                     "end": 12.24,
+                     "word": "the"
+                  },
+                  {
+                     "start": 12.24,
+                     "end": 12.44,
+                     "word": "years"
+                  }
+               ]
+            },
+            {
+               "start": 12.44,
+               "end": 14.58,
+               "text": "and Elton actually collected a lot of this stuff also.",
+               "words": [
+                  {
+                     "start": 12.44,
+                     "end": 12.62,
+                     "word": "and"
+                  },
+                  {
+                     "start": 12.62,
+                     "end": 12.96,
+                     "word": "Elton"
+                  },
+                  {
+                     "start": 12.96,
+                     "end": 13.32,
+                     "word": "actually"
+                  },
+                  {
+                     "start": 13.32,
+                     "end": 13.72,
+                     "word": "collected"
+                  },
+                  {
+                     "start": 13.72,
+                     "end": 13.86,
+                     "word": "a"
+                  },
+                  {
+                     "start": 13.86,
+                     "end": 13.94,
+                     "word": "lot"
+                  },
+                  {
+                     "start": 13.94,
+                     "end": 13.96,
+                     "word": "of"
+                  },
+                  {
+                     "start": 13.96,
+                     "end": 14.12,
+                     "word": "this"
+                  },
+                  {
+                     "start": 14.12,
+                     "end": 14.34,
+                     "word": "stuff"
+                  },
+                  {
+                     "start": 14.34,
+                     "end": 14.58,
+                     "word": "also."
+                  }
+               ]
+            },
+            {
+               "start": 14.64,
+               "end": 15.76,
+               "text": "Oh my gosh, Annabelle!",
+               "words": [
+                  {
+                     "start": 14.64,
+                     "end": 14.74,
+                     "word": "Oh"
+                  },
+                  {
+                     "start": 14.74,
+                     "end": 14.86,
+                     "word": "my"
+                  },
+                  {
+                     "start": 14.86,
+                     "end": 15.14,
+                     "word": "gosh,"
+                  },
+                  {
+                     "start": 15.26,
+                     "end": 15.76,
+                     "word": "Annabelle!"
+                  }
+               ]
+            },
+            {
+               "start": 21.31,
+               "end": 22.99,
+               "text": "Yo, Ted, it's Annabelle right here!",
+               "words": [
+                  {
+                     "start": 21.31,
+                     "end": 21.71,
+                     "word": "Yo,"
+                  },
+                  {
+                     "start": 21.79,
+                     "end": 21.93,
+                     "word": "Ted,"
+                  },
+                  {
+                     "start": 22.05,
+                     "end": 22.13,
+                     "word": "it's"
+                  },
+                  {
+                     "start": 22.13,
+                     "end": 22.55,
+                     "word": "Annabelle"
+                  },
+                  {
+                     "start": 22.55,
+                     "end": 22.73,
+                     "word": "right"
+                  },
+                  {
+                     "start": 22.73,
+                     "end": 22.99,
+                     "word": "here!"
+                  }
+               ]
+            },
+            {
+               "start": 23.89,
+               "end": 25.53,
+               "text": "Yo, Annabelle, I'm a big fan, man!",
+               "words": [
+                  {
+                     "start": 23.89,
+                     "end": 24.13,
+                     "word": "Yo,"
+                  },
+                  {
+                     "start": 24.15,
+                     "end": 24.47,
+                     "word": "Annabelle,"
+                  },
+                  {
+                     "start": 24.47,
+                     "end": 24.63,
+                     "word": "I'm"
+                  },
+                  {
+                     "start": 24.63,
+                     "end": 24.75,
+                     "word": "a"
+                  },
+                  {
+                     "start": 24.75,
+                     "end": 24.97,
+                     "word": "big"
+                  },
+                  {
+                     "start": 24.97,
+                     "end": 25.29,
+                     "word": "fan,"
+                  },
+                  {
+                     "start": 25.37,
+                     "end": 25.53,
+                     "word": "man!"
+                  }
+               ]
+            },
+            {
+               "start": 26.71,
+               "end": 29.03,
+               "text": "Yo, Ted, it's Annabelle right here!",
+               "words": [
+                  {
+                     "start": 26.71,
+                     "end": 26.93,
+                     "word": "Yo,"
+                  },
+                  {
+                     "start": 27.05,
+                     "end": 27.27,
+                     "word": "Ted,"
+                  },
+                  {
+                     "start": 27.89,
+                     "end": 28.05,
+                     "word": "it's"
+                  },
+                  {
+                     "start": 28.05,
+                     "end": 28.49,
+                     "word": "Annabelle"
+                  },
+                  {
+                     "start": 28.49,
+                     "end": 28.71,
+                     "word": "right"
+                  },
+                  {
+                     "start": 28.71,
+                     "end": 29.03,
+                     "word": "here!"
+                  }
+               ]
+            }
+         ]
+      }
+   ],
+   "Transcribe_Progress": "finished",
+   "Transcribe_Errors": {}
+}

@@ -1,0 +1,268 @@
+{
+   "Twitch_Data": {
+      "flight23white": {
+         "Name": "NotYourAverageFlight",
+         "Clips": []
+      },
+      "marlon": {
+         "Name": "Marlon",
+         "Clips": [
+            {
+               "id": "DaintySpinelessFungusStoneLightning-2RXF5t0zwsmwNeu5",
+               "url": "https://www.twitch.tv/marlon/clip/DaintySpinelessFungusStoneLightning-2RXF5t0zwsmwNeu5",
+               "embed_url": "https://clips.twitch.tv/embed?clip=DaintySpinelessFungusStoneLightning-2RXF5t0zwsmwNeu5",
+               "broadcaster_id": "1019733647",
+               "broadcaster_name": "Marlon",
+               "creator_id": "664621355",
+               "creator_name": "clixor_1",
+               "video_id": "2959709089",
+               "game_id": "509658",
+               "language": "en",
+               "title": "marlon almost die",
+               "view_count": 2550,
+               "created_at": "2026-12-15T20:35:08Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4bb48bde-703a-4372-b3ef-d07b005a1eb9/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 38,
+               "vod_offset": 2166,
+               "is_featured": false
+            },
+            {
+               "id": "SpookyPrettyWrenchThisIsSparta-qPb7ArVUJMr4HpiF",
+               "url": "https://www.twitch.tv/marlon/clip/SpookyPrettyWrenchThisIsSparta-qPb7ArVUJMr4HpiF",
+               "embed_url": "https://clips.twitch.tv/embed?clip=SpookyPrettyWrenchThisIsSparta-qPb7ArVUJMr4HpiF",
+               "broadcaster_id": "1019733647",
+               "broadcaster_name": "Marlon",
+               "creator_id": "1533573667",
+               "creator_name": "elias_17b",
+               "video_id": "2959709089",
+               "game_id": "509658",
+               "language": "en",
+               "title": "Marlon kissing adapt",
+               "view_count": 302,
+               "created_at": "2026-12-15T21:46:36Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4927335c-cc36-4351-a3e6-43ac5f038479/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 30,
+               "vod_offset": 6543,
+               "is_featured": false
+            }
+         ]
+      },
+      "ishowspeed": {
+         "Name": "IShowSpeed",
+         "Clips": [
+            {
+               "id": "GloriousBlitheZucchiniBuddhaBar-r1rdJy6BNR8ySJAJ",
+               "url": "https://www.twitch.tv/ishowspeed/clip/GloriousBlitheZucchiniBuddhaBar-r1rdJy6BNR8ySJAJ",
+               "embed_url": "https://clips.twitch.tv/embed?clip=GloriousBlitheZucchiniBuddhaBar-r1rdJy6BNR8ySJAJ",
+               "broadcaster_id": "220476955",
+               "broadcaster_name": "IShowSpeed",
+               "creator_id": "490895616",
+               "creator_name": "panosr_",
+               "video_id": "2911712860",
+               "game_id": "509672",
+               "language": "en",
+               "title": "speed meeting Annabelle",
+               "view_count": 43,
+               "created_at": "2026-12-16T15:36:56Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a331ae9d-f9f6-464e-b0dd-3254bf8ea8b8/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 30,
+               "vod_offset": 1800,
+               "is_featured": false
+            },
+            {
+               "id": "FaithfulFairAubergineDogFace-syQjXBAEbeaUs_oV",
+               "url": "https://www.twitch.tv/ishowspeed/clip/FaithfulFairAubergineDogFace-syQjXBAEbeaUs_oV",
+               "embed_url": "https://clips.twitch.tv/embed?clip=FaithfulFairAubergineDogFace-syQjXBAEbeaUs_oV",
+               "broadcaster_id": "220476955",
+               "broadcaster_name": "IShowSpeed",
+               "creator_id": "1620028269",
+               "creator_name": "nbabrain20",
+               "video_id": "2947160541",
+               "game_id": "509658",
+               "language": "en",
+               "title": "gv",
+               "view_count": 38,
+               "created_at": "2026-12-15T21:14:28Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/69c5c782-b168-4f99-8a38-1dfa061be3ce/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 30,
+               "vod_offset": 270,
+               "is_featured": false
+            }
+         ]
+      },
+      "stableronaldo": {
+         "Name": "Stable Ronaldo",
+         "Clips": [
+            {
+               "id": "AmusedSilkySquirrelCharlietheUnicorn--WNPyhYxtPqP1r85",
+               "url": "https://www.twitch.tv/stableronaldo/clip/AmusedSilkySquirrelCharlietheUnicorn--WNPyhYxtPqP1r85",
+               "embed_url": "https://clips.twitch.tv/embed?clip=AmusedSilkySquirrelCharlietheUnicorn--WNPyhYxtPqP1r85",
+               "broadcaster_id": "246450563",
+               "broadcaster_name": "stableronaldo",
+               "creator_id": "1400980904",
+               "creator_name": "yoitslew",
+               "video_id": "2959548850",
+               "game_id": "509658",
+               "language": "en",
+               "title": "ron gave what?",
+               "view_count": 3275,
+               "created_at": "2026-12-15T18:53:48Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/44d5ecbf-ec35-4771-9019-0b1740fb298b/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 12.2,
+               "vod_offset": 7844,
+               "is_featured": false
+            },
+            {
+               "id": "RenownedNastyAnacondaDendiFace-py5Vv6jcp8Dxi76Q",
+               "url": "https://www.twitch.tv/stableronaldo/clip/RenownedNastyAnacondaDendiFace-py5Vv6jcp8Dxi76Q",
+               "embed_url": "https://clips.twitch.tv/embed?clip=RenownedNastyAnacondaDendiFace-py5Vv6jcp8Dxi76Q",
+               "broadcaster_id": "246450563",
+               "broadcaster_name": "stableronaldo",
+               "creator_id": "1237935663",
+               "creator_name": "stableronaldomod",
+               "video_id": "2959548850",
+               "game_id": "509658",
+               "language": "en",
+               "title": "LAIYS PARDON?",
+               "view_count": 1579,
+               "created_at": "2026-12-15T19:47:21Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1fa06c53-955e-4042-9da9-3d3ef9d40fa1/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 17.3,
+               "vod_offset": 11053,
+               "is_featured": false
+            }
+         ]
+      },
+      "jynxzi": {
+         "Name": "Jynxzi",
+         "Clips": [
+            {
+               "id": "SmoothAggressiveWebKeepo-vohWsvpoT_dBAIqm",
+               "url": "https://www.twitch.tv/jynxzi/clip/SmoothAggressiveWebKeepo-vohWsvpoT_dBAIqm",
+               "embed_url": "https://clips.twitch.tv/embed?clip=SmoothAggressiveWebKeepo-vohWsvpoT_dBAIqm",
+               "broadcaster_id": "411377640",
+               "broadcaster_name": "Jynxzi",
+               "creator_id": "1466575179",
+               "creator_name": "romanrobinson278",
+               "video_id": "2959698980",
+               "game_id": "743",
+               "language": "en",
+               "title": "chess rage clip",
+               "view_count": 2724,
+               "created_at": "2026-12-15T20:16:41Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/29de031e-0c78-443a-9de9-9d06121dc539/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 30,
+               "vod_offset": 1875,
+               "is_featured": false
+            },
+            {
+               "id": "DarlingEntertainingTaroArsonNoSexy-MXOAFITZ6Mc8ahbK",
+               "url": "https://www.twitch.tv/jynxzi/clip/DarlingEntertainingTaroArsonNoSexy-MXOAFITZ6Mc8ahbK",
+               "embed_url": "https://clips.twitch.tv/embed?clip=DarlingEntertainingTaroArsonNoSexy-MXOAFITZ6Mc8ahbK",
+               "broadcaster_id": "411377640",
+               "broadcaster_name": "Jynxzi",
+               "creator_id": "704434970",
+               "creator_name": "lNloctua",
+               "video_id": "2960593112",
+               "game_id": "743",
+               "language": "en",
+               "title": "CANCELLED",
+               "view_count": 1037,
+               "created_at": "2026-12-16T21:12:38Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d01e3ec7-4ef7-4680-80b8-ae167c4ef151/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 10.4,
+               "vod_offset": 5578,
+               "is_featured": false
+            }
+         ]
+      },
+      "kaicenat": {
+         "Name": "Kai Cenat",
+         "Clips": [
+            {
+               "id": "AdorablePricklyCaterpillarDatSheffy--3Dwzcsg8Ybw1wV7",
+               "url": "https://www.twitch.tv/kaicenat/clip/AdorablePricklyCaterpillarDatSheffy--3Dwzcsg8Ybw1wV7",
+               "embed_url": "https://clips.twitch.tv/embed?clip=AdorablePricklyCaterpillarDatSheffy--3Dwzcsg8Ybw1wV7",
+               "broadcaster_id": "641972806",
+               "broadcaster_name": "KaiCenat",
+               "creator_id": "1097518325",
+               "creator_name": "kaitae24",
+               "video_id": "2959980078",
+               "game_id": "509658",
+               "language": "en",
+               "title": "rdj",
+               "view_count": 9569,
+               "created_at": "2026-12-16T01:57:16Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bbfbf256-65fc-4b3d-8332-4f94cd638405/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 30,
+               "vod_offset": 1416,
+               "is_featured": false
+            },
+            {
+               "id": "CallousSincereCheddarWow-CEPkXIVzmxewW9JU",
+               "url": "https://www.twitch.tv/kaicenat/clip/CallousSincereCheddarWow-CEPkXIVzmxewW9JU",
+               "embed_url": "https://clips.twitch.tv/embed?clip=CallousSincereCheddarWow-CEPkXIVzmxewW9JU",
+               "broadcaster_id": "641972806",
+               "broadcaster_name": "KaiCenat",
+               "creator_id": "876561289",
+               "creator_name": "Spyd3r888",
+               "video_id": "2959980078",
+               "game_id": "509658",
+               "language": "en",
+               "title": "kai got surprised at disney",
+               "view_count": 2356,
+               "created_at": "2026-12-16T01:42:33Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/76a9cd49-4958-4a8d-91f3-5a40c1f18dc4/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 29.9,
+               "vod_offset": 608,
+               "is_featured": false
+            }
+         ]
+      },
+      "lospollostv": {
+         "Name": "LosPollosTV",
+         "Clips": [
+            {
+               "id": "OutstandingGiftedRuffRiPepperonis-YQa6WJphOnnLzPN2",
+               "url": "https://www.twitch.tv/lospollostv/clip/OutstandingGiftedRuffRiPepperonis-YQa6WJphOnnLzPN2",
+               "embed_url": "https://clips.twitch.tv/embed?clip=OutstandingGiftedRuffRiPepperonis-YQa6WJphOnnLzPN2",
+               "broadcaster_id": "61433001",
+               "broadcaster_name": "LosPollosTV",
+               "creator_id": "521144197",
+               "creator_name": "mostara7",
+               "video_id": "2960064668",
+               "game_id": "1143686580",
+               "language": "en",
+               "title": "lostotos",
+               "view_count": 566,
+               "created_at": "2026-12-16T05:22:25Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/30aba837-f12f-49aa-a4ba-b75805dc0a5a/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 30,
+               "vod_offset": 7333,
+               "is_featured": false
+            },
+            {
+               "id": "MildKnottyMangoDerp-mlQbFguQ6QlzDkcM",
+               "url": "https://www.twitch.tv/lospollostv/clip/MildKnottyMangoDerp-mlQbFguQ6QlzDkcM",
+               "embed_url": "https://clips.twitch.tv/embed?clip=MildKnottyMangoDerp-mlQbFguQ6QlzDkcM",
+               "broadcaster_id": "61433001",
+               "broadcaster_name": "LosPollosTV",
+               "creator_id": "437454871",
+               "creator_name": "FearOnR6",
+               "video_id": "2960064668",
+               "game_id": "509658",
+               "language": "en",
+               "title": "Los clip farm",
+               "view_count": 73,
+               "created_at": "2026-12-16T04:06:40Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6b0e1e4a-5f64-47ac-8ce9-2751123cb036/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 19.3,
+               "vod_offset": 2665,
+               "is_featured": false
+            }
+         ]
+      }
+   },
+   "Twitch_Progress": "finished",
+   "Twitch_Data_Attempts": 2
+}

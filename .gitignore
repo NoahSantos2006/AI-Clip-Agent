@@ -2,8 +2,12 @@
 .venv/
 .vscode/
 __pycache__/
+.pytest_cache/
 *.pyc
 
 # ENV 
 .env
 
+# VIDS
+*.webm
+*.mp4

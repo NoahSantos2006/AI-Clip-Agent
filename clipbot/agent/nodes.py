@@ -1,36 +1,36 @@
 # REGULAR
 from typing import Literal, TypedDict
 import json
+from pathlib import Path
+from pydantic import BaseModel
 
 # CONFIG
 from clipbot.config import YoutubeAllowDict, TwitchAllowDict
 
 # MEDIA FETCHERS
 from clipbot.tools.media_fetchers.twitch import (
-    get_app_token, helix_get, get_user_ids, 
-    fetch_twitch_clips, normalize_twitch_clip,
-    get_top_games, get_top_streams
+    fetch_twitch_clips 
 )
 from clipbot.tools.media_fetchers.youtube import (
-    get_uploads_id, list_recent_video_ids,
-    get_videos, get_top_comments, fetch_youtube_videos,
-    fetch_trending_youtube_channels
+    get_top_comments, fetch_youtube_videos,
 )
+from clipbot.tools.clip_media import download_video, transcribe, DownloadError
 
 # PROMPTS
 from clipbot.prompts.researcher import RESEARCHER_SYSTEM_PROMPT
 
-# LANGGRAPH
-from langgraph.graph import START, END
+# OUTPUT SCHEMAS
+from clipbot.agent.schemas import ResearchOutput
 
-class State(TypedDict):
-    Youtube_Progress: Literal['pending', 'finished']
-    Youtube_Data: dict
-    Youtube_Data_Attempts: int
-    Twitch_Progress: Literal['pending', 'finished']
-    Twitch_Data: dict
-    Twitch_Data_Attempts: int
-    Research: dict
+# LANGGRAPH/LANGCHAIN
+from langgraph.graph import START, END
+from langchain_openai import ChatOpenAI
+
+# WHISPER
+from faster_whisper import WhisperModel
+
+# STATE
+from clipbot.agent.state import State, Clip
 
 def Youtube_Fetcher(state: State):
 
@@ -51,6 +51,14 @@ def Youtube_Fetcher(state: State):
         "Youtube_Progress": "finished",
         "Youtube_Data_Attempts": state["Youtube_Data_Attempts"] + 1
     }
+
+def after_youtube(state: State):
+
+    if state["Youtube_Progress"] == "pending":
+        if state["Youtube_Data_Attempts"] > 5:
+            return END
+        return "Youtube Fetcher"
+    return "Researcher"
 
 def Twitch_Fetcher(state: State):
 
@@ -76,32 +84,97 @@ def Twitch_Fetcher(state: State):
         "Twitch_Data_Attempts": state["Twitch_Data_Attempts"] + 1
     }
 
-def check_media(state: State) -> str:
-    
-    if state["Youtube_Progress"] == "pending":
-        if state["Youtube_Data_Attempts"] > 5:
-            return END
-        return "Youtube Fetcher"
-    
+def after_twitch(state: State):
+
     if state["Twitch_Progress"] == "pending":
         if state["Twitch_Data_Attempts"] > 5:
             return END
         return "Twitch Fetcher"
-
     return "Researcher"
 
-def researcher(state: State, *, llm) -> dict:
+def researcher(state: State, *, llm: ChatOpenAI) -> dict:
 
     media = {
         "youtube": state["Youtube_Data"],
-        "Twitch": state["Twitch_Data"]
+        "twitch": state["Twitch_Data"]
     }
 
-    reply = llm.invoke([
+    structured_llm = llm.with_structured_output(
+        schema=ResearchOutput,
+        method="json_schema"
+    )
+
+    reply = structured_llm.invoke([
         {'role': 'system', 'content': RESEARCHER_SYSTEM_PROMPT},
         {'role': 'user', 'content': json.dumps(media)}
     ])
 
     return {
-        "Research": json.loads(reply.content)
+        "Research": reply.model_dump()
+    }
+
+def downloader(state: State) -> dict:
+
+    download_errors: dict[str, str] = {}
+    clips: list[Clip] = []
+    needed = state["Clips_Needed"]
+
+    if state["Clips_Needed"] > 0:
+        for candidate in state["Research"]["candidates"]:
+            url = candidate["url"]
+
+            try:
+                vid_data = download_video(url=url)
+            except (DownloadError, FileNotFoundError) as exc:
+                download_errors[url] = str(exc)
+                continue
+
+            clips.append(Clip(
+                url = url,
+                source = candidate["source"],
+                path = str(vid_data["Video Path"]),
+                duration = vid_data["duration"],
+                heatmap = vid_data["heatmap"]
+            ))
+            
+            needed -= 1
+            if needed == 0:
+                break
+            
+
+    return {
+        "Clips": state.get("Clips", []) + clips,
+        "Clips_Needed": needed,
+        "Download_Errors": state.get("Download_Errors", {}) | download_errors
+    }
+
+def after_download(state: State):
+    if state["Clips_Needed"] > 0:
+        return "Download Videos"
+    return "Transcribe Videos"
+
+def transcriber(state: State, *, model: WhisperModel) -> dict:
+
+    transcribed_clips: list[Clip] = []
+    transcribed_errors: dict[str, str] = {}
+    if state["Transcribe_Progress"] == "pending":
+        for clip in state["Clips"]:
+            if "transcript" in clip:
+                transcribed_clips.append(clip)
+                continue
+            video_path = clip.get("path")
+            try:
+                transcript = transcribe(video_path=video_path, model=model)
+            except Exception as e:
+                transcribed_errors[video_path] = str(e)
+                continue
+            transcribed_clips.append({
+                **clip,
+                "transcript": transcript
+            })
+
+    return {
+        "Clips": transcribed_clips,
+        "Transcribe_Progress": "finished",
+        "Transcribe_Errors": transcribed_errors
     }

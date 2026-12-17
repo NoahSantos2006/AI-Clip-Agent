@@ -1,0 +1,27 @@
+{
+   "Clips": [
+      {
+         "url": "https://www.twitch.tv/marlon/clip/DaintySpinelessFungusStoneLightning-2RXF5t0zwsmwNeu5",
+         "source": "twitch",
+         "path": "C:\\dev\\AI-Clip-Agent\\downloads\\twitch\uff1aclips-2235450000.mp4",
+         "duration": 38,
+         "heatmap": null
+      },
+      {
+         "url": "https://www.twitch.tv/marlon/clip/SpookyPrettyWrenchThisIsSparta-qPb7ArVUJMr4HpiF",
+         "source": "twitch",
+         "path": "C:\\dev\\AI-Clip-Agent\\downloads\\twitch\uff1aclips-211048534.mp4",
+         "duration": 30,
+         "heatmap": null
+      },
+      {
+         "url": "https://www.twitch.tv/ishowspeed/clip/GloriousBlitheZucchiniBuddhaBar-r1rdJy6BNR8ySJAJ",
+         "source": "twitch",
+         "path": "C:\\dev\\AI-Clip-Agent\\downloads\\twitch\uff1aclips-40504032.mp4",
+         "duration": 30,
+         "heatmap": null
+      }
+   ],
+   "Clips_Needed": 0,
+   "Download_Errors": {}
+}
