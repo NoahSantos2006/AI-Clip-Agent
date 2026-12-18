@@ -1,17 +1,10 @@
 {
-   "Youtube_Progress": "pending",
    "Youtube_Data": {},
-   "Youtube_Data_Attempts": 1,
-   "Twitch_Progress": "pending",
    "Twitch_Data": {},
-   "Twitch_Data_Attempts": 1,
    "Research": {
       "candidates": []
    },
    "Clips": [],
    "Total_Clips": 3,
-   "Clips_Needed": 3,
-   "Download_Errors": {},
-   "Transcribe_Progress": "pending",
-   "Transcribe_Errors": {}
+   "Clips_Needed": 3
 }

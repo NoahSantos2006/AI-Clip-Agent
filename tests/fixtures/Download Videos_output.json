@@ -1,27 +1,26 @@
 {
    "Clips": [
       {
-         "url": "https://www.twitch.tv/marlon/clip/DaintySpinelessFungusStoneLightning-2RXF5t0zwsmwNeu5",
+         "url": "https://www.twitch.tv/marlon/clip/GlutenFreeDignifiedMacaroniRalpherZ-TGrfO8a9XimaV4Xd",
          "source": "twitch",
-         "path": "C:\\dev\\AI-Clip-Agent\\downloads\\twitch\uff1aclips-2235450000.mp4",
-         "duration": 38,
+         "path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\downloads\\twitch\uff1aclips-1813477389.mp4",
+         "duration": 13,
          "heatmap": null
       },
       {
-         "url": "https://www.twitch.tv/marlon/clip/SpookyPrettyWrenchThisIsSparta-qPb7ArVUJMr4HpiF",
+         "url": "https://www.twitch.tv/marlon/clip/ExuberantMagnificentMuleKappaRoss-2UI2jll0wVL-CzQP",
          "source": "twitch",
-         "path": "C:\\dev\\AI-Clip-Agent\\downloads\\twitch\uff1aclips-211048534.mp4",
-         "duration": 30,
+         "path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\downloads\\twitch\uff1aclips-2029761822.mp4",
+         "duration": 19,
          "heatmap": null
       },
       {
          "url": "https://www.twitch.tv/ishowspeed/clip/GloriousBlitheZucchiniBuddhaBar-r1rdJy6BNR8ySJAJ",
          "source": "twitch",
-         "path": "C:\\dev\\AI-Clip-Agent\\downloads\\twitch\uff1aclips-40504032.mp4",
+         "path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\downloads\\twitch\uff1aclips-40504032.mp4",
          "duration": 30,
          "heatmap": null
       }
    ],
-   "Clips_Needed": 0,
-   "Download_Errors": {}
+   "Clips_Needed": 0
 }

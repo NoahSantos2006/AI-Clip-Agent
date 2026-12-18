@@ -1,9 +1,8 @@
 # LANGGRAPH
-from clipbot.agent.nodes import researcher, State
+from clipbot.agent.nodes import researcher
 from clipbot.agent.schemas import ResearchOutput
 
 # PYTEST
-from types import SimpleNamespace
 from unittest.mock import Mock
 
 def test_researcher_returns_structured_output():

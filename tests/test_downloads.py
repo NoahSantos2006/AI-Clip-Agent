@@ -11,7 +11,6 @@ with open(STATE_AFTER_RESEARCHER_PATH, "r") as f:
 def test_downloads():
     resp = downloader(state=state)
     assert resp["Clips_Needed"] == 0
-    assert resp["Download_Errors"] == {}
     assert len(resp["Clips"]) == state["Total_Clips"]
     for clip in resp["Clips"]:
         p = clip["path"]

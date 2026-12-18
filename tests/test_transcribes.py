@@ -1,5 +1,4 @@
 from clipbot.agent.nodes import transcriber
-from clipbot.agent.state import State
 import json
 from pathlib import Path
 from faster_whisper import WhisperModel
@@ -12,7 +11,5 @@ with open(STATE_AFTER_DOWNLOADER_PATH, "r") as f:
 
 def test_transcribes():
     resp = transcriber(state, model=whisper_model)
-    assert resp["Transcribe_Progress"] == "finished"
     assert len(resp["Clips"]) == state["Total_Clips"]
-    assert resp["Transcribe_Errors"] == {}
 

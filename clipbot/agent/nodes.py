@@ -34,10 +34,7 @@ from clipbot.agent.state import State, Clip
 
 def Youtube_Fetcher(state: State):
 
-    if state["Youtube_Progress"] != "pending":
-        return {} # update zero fields
-
-    print(f"Extracting youtube data... (Attempt {state['Youtube_Data_Attempts']})")
+    print(f"Extracting youtube data...")
     youtube_data = {}
     for channel_id, youtuber_name in YoutubeAllowDict.items():
         youtube_data[channel_id] = {"Name": youtuber_name, "Videos": []}
@@ -48,49 +45,22 @@ def Youtube_Fetcher(state: State):
 
     return {
         "Youtube_Data": youtube_data, 
-        "Youtube_Progress": "finished",
-        "Youtube_Data_Attempts": state["Youtube_Data_Attempts"] + 1
     }
-
-def after_youtube(state: State):
-
-    if state["Youtube_Progress"] == "pending":
-        if state["Youtube_Data_Attempts"] > 5:
-            return END
-        return "Youtube Fetcher"
-    return "Researcher"
 
 def Twitch_Fetcher(state: State):
 
-    if state["Twitch_Progress"] != "pending":
-        return {} # update zero fields
-    try:
-        print(f"Extracting twitch data... (Attempt {state['Twitch_Data_Attempts']})")
-        twitch_data = {}
-        for login, display_name in TwitchAllowDict.items():
-            twitch_data[login] = {
-                "Name": display_name,
-                "Clips": fetch_twitch_clips(broadcaster_login=login),
-            }
-    except Exception as e:
-        print(f"[!]: {e}")
-        return {
-            "Twitch_Data_Attempts": state["Twitch_Data_Attempts"] + 1
+
+    print(f"Extracting twitch data...")
+    twitch_data = {}
+    for login, display_name in TwitchAllowDict.items():
+        twitch_data[login] = {
+            "Name": display_name,
+            "Clips": fetch_twitch_clips(broadcaster_login=login),
         }
 
     return {
         "Twitch_Data": twitch_data,
-        "Twitch_Progress": "finished",
-        "Twitch_Data_Attempts": state["Twitch_Data_Attempts"] + 1
     }
-
-def after_twitch(state: State):
-
-    if state["Twitch_Progress"] == "pending":
-        if state["Twitch_Data_Attempts"] > 5:
-            return END
-        return "Twitch Fetcher"
-    return "Researcher"
 
 def researcher(state: State, *, llm: ChatOpenAI) -> dict:
 
@@ -148,33 +118,20 @@ def downloader(state: State) -> dict:
         "Download_Errors": state.get("Download_Errors", {}) | download_errors
     }
 
-def after_download(state: State):
-    if state["Clips_Needed"] > 0:
-        return "Download Videos"
-    return "Transcribe Videos"
-
 def transcriber(state: State, *, model: WhisperModel) -> dict:
 
     transcribed_clips: list[Clip] = []
-    transcribed_errors: dict[str, str] = {}
-    if state["Transcribe_Progress"] == "pending":
-        for clip in state["Clips"]:
-            if "transcript" in clip:
-                transcribed_clips.append(clip)
-                continue
-            video_path = clip.get("path")
-            try:
-                transcript = transcribe(video_path=video_path, model=model)
-            except Exception as e:
-                transcribed_errors[video_path] = str(e)
-                continue
-            transcribed_clips.append({
-                **clip,
-                "transcript": transcript
-            })
+    for clip in state["Clips"]:
+        if "transcript" in clip:
+            transcribed_clips.append(clip)
+            continue
+        video_path = clip.get("path")
+        transcript = transcribe(video_path=video_path, model=model)
+        transcribed_clips.append({
+            **clip,
+            "transcript": transcript
+        })
 
     return {
         "Clips": transcribed_clips,
-        "Transcribe_Progress": "finished",
-        "Transcribe_Errors": transcribed_errors
     }
