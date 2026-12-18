@@ -5,7 +5,7 @@
          "Videos": [
             {
                "kind": "youtube#video",
-               "etag": "h3N7tHLqAkID1j7m5wCrSVhkzfQ",
+               "etag": "Toz2ixrrbXLrwrMKE2gDX0E9-_k",
                "id": "N9JjBW35U3A",
                "snippet": {
                   "publishedAt": "2026-12-17T21:19:16Z",
@@ -90,22 +90,22 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "72277",
-                  "likeCount": "904",
+                  "viewCount": "82350",
+                  "likeCount": "974",
                   "favoriteCount": "0",
-                  "commentCount": "106"
+                  "commentCount": "112"
                },
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "SbPQ0OaRpFi_djvyc_rQsEPMCjk",
+                     "etag": "Mvh_MulOhNLdW-vOcA8jysH22D0",
                      "id": "UgxUj3O12hFkcf1D_wd4AaABAg",
                      "snippet": {
                         "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
                         "videoId": "N9JjBW35U3A",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "IIpeLVW0QA8cSh8OW1ogiltJUJg",
+                           "etag": "EpYlKcD0RIqs25MQ6mlB1TQj1FM",
                            "id": "UgxUj3O12hFkcf1D_wd4AaABAg",
                            "snippet": {
                               "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
@@ -120,7 +120,7 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 88,
+                              "likeCount": 92,
                               "publishedAt": "2026-12-17T21:24:50Z",
                               "updatedAt": "2026-12-17T21:24:50Z"
                            }
@@ -132,14 +132,14 @@
                   },
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "sgzCJuSAuxyDINelX2InCUg1Nbc",
+                     "etag": "KGacL1sOIkUzv3GpLU_M-e5rm8E",
                      "id": "UgyQI67q8QQ1rq7ePm14AaABAg",
                      "snippet": {
                         "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
                         "videoId": "N9JjBW35U3A",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "QUB66intnxtUdaHsjsalPelQwus",
+                           "etag": "OXMLdCLdPzDEVporPLvMwGBziGE",
                            "id": "UgyQI67q8QQ1rq7ePm14AaABAg",
                            "snippet": {
                               "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
@@ -154,10 +154,10 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 41,
+                              "likeCount": 46,
                               "publishedAt": "2026-12-17T22:25:44Z",
                               "updatedAt": "2026-12-17T22:25:44Z",
-                              "imageUrl": "https://i.ytimg.com/c_exp/UgyQI67q8QQ1rq7ePm14AaABAg/IMGbSRUvljp2U_webp_animated_original_aspect_ratio.webp?sqp=CMjTktkGGOCoAQ==&rs=AOn4CLAdQjc8IMrvG0mGqdrcXWrik5iTtw"
+                              "imageUrl": "https://i.ytimg.com/c_exp/UgyQI67q8QQ1rq7ePm14AaABAg/IMGbSRUvljp2U_webp_animated_original_aspect_ratio.webp?sqp=CPink9kGGOCoAQ==&rs=AOn4CLCM72UxrzrTBb2ifYchWgdrvAfDCw"
                            }
                         },
                         "canReply": true,
@@ -169,7 +169,7 @@
             },
             {
                "kind": "youtube#video",
-               "etag": "sFSsFtNmyrEjS-V4igPa10bf4-I",
+               "etag": "vcoi38pI6BlE9H8c_ZuXjE1D4v0",
                "id": "gXJTQWJiIeM",
                "snippet": {
                   "publishedAt": "2026-12-17T20:59:44Z",
@@ -254,22 +254,22 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "65722",
-                  "likeCount": "1378",
+                  "viewCount": "76646",
+                  "likeCount": "1468",
                   "favoriteCount": "0",
-                  "commentCount": "111"
+                  "commentCount": "116"
                },
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "cEn7Ad2FS3P85mk5vGdVliZ7ITU",
+                     "etag": "LPwrZhhj8bNwb1vRD_Cvfb1vFxk",
                      "id": "UgyyGWMbnwc00XU7voV4AaABAg",
                      "snippet": {
                         "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
                         "videoId": "gXJTQWJiIeM",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "lvjKq68736afEkfCy3SK4VfLn6c",
+                           "etag": "pNeJrwwrcASgsAJ4aWb1kfj0PDI",
                            "id": "UgyyGWMbnwc00XU7voV4AaABAg",
                            "snippet": {
                               "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
@@ -284,26 +284,26 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 155,
+                              "likeCount": 173,
                               "publishedAt": "2026-12-17T21:05:16Z",
                               "updatedAt": "2026-12-17T21:05:16Z"
                            }
                         },
                         "canReply": true,
-                        "totalReplyCount": 6,
+                        "totalReplyCount": 7,
                         "isPublic": true
                      }
                   },
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "w3tG9it4IengN2rP7VNE_zV1LRA",
+                     "etag": "kDFIhYIM5QD1W1qpmy4u1N1sq4M",
                      "id": "Ugw_slQ1O8RpU49eBTl4AaABAg",
                      "snippet": {
                         "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
                         "videoId": "gXJTQWJiIeM",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "ss6nXtgAZNg7chQC-jLMrYIXN6Q",
+                           "etag": "vvjPmYAsSNL8r0jxxvboCowEuyc",
                            "id": "Ugw_slQ1O8RpU49eBTl4AaABAg",
                            "snippet": {
                               "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
@@ -318,7 +318,7 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 28,
+                              "likeCount": 36,
                               "publishedAt": "2026-12-17T23:18:51Z",
                               "updatedAt": "2026-12-17T23:18:51Z"
                            }
@@ -337,7 +337,7 @@
          "Videos": [
             {
                "kind": "youtube#video",
-               "etag": "TpmpA3yblxB4u66gr0Fmhq7-UvI",
+               "etag": "sLCMVbXrv-PRJHEFiH2grNBZans",
                "id": "VfhNiwIjtxk",
                "snippet": {
                   "publishedAt": "2026-12-18T05:03:52Z",
@@ -391,22 +391,22 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "4928",
-                  "likeCount": "173",
+                  "viewCount": "11077",
+                  "likeCount": "325",
                   "favoriteCount": "0",
-                  "commentCount": "8"
+                  "commentCount": "11"
                },
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "RD1JzrU-Zbq5_OEsWe0EDFS1YEM",
+                     "etag": "nYzgOWo-3jvhiYXqbZgEGUqTUH0",
                      "id": "UgwcIpUCiW151TT1EX54AaABAg",
                      "snippet": {
                         "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
                         "videoId": "VfhNiwIjtxk",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "bg6lgqIcfzKsU0dxNDt8TGjnrYM",
+                           "etag": "bpWmhi34qdN1DnI69hWc5hdJaMo",
                            "id": "UgwcIpUCiW151TT1EX54AaABAg",
                            "snippet": {
                               "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
@@ -421,10 +421,10 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 1,
+                              "likeCount": 3,
                               "publishedAt": "2026-12-18T05:08:14Z",
                               "updatedAt": "2026-12-18T05:08:14Z",
-                              "imageUrl": "https://i.ytimg.com/c_exp/UgwcIpUCiW151TT1EX54AaABAg/IMX2lokSjfa7Q_webp_animated_original_aspect_ratio.webp?sqp=CPHjktkGGOCoAQ==&rs=AOn4CLBY0FEdjv4fTOLTDXX3pz-NtnKRGA"
+                              "imageUrl": "https://i.ytimg.com/c_exp/UgwcIpUCiW151TT1EX54AaABAg/IMX2lokSjfa7Q_webp_animated_original_aspect_ratio.webp?sqp=CKG4k9kGGOCoAQ==&rs=AOn4CLAwZ6k8FC5HtvKU2vix69uIdSIRFw"
                            }
                         },
                         "canReply": true,
@@ -434,31 +434,31 @@
                   },
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "k1huahYeaAFrdlJG3yTBXhsRr8M",
-                     "id": "UgxylDPVOvxjxah_aPJ4AaABAg",
+                     "etag": "8diTMKhlom4qHf0PMU2k1cJXIBI",
+                     "id": "UgybVA5HavbBjXlDI6N4AaABAg",
                      "snippet": {
                         "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
                         "videoId": "VfhNiwIjtxk",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "Traam9EkZUP0BipjjwGuMGacDuI",
-                           "id": "UgxylDPVOvxjxah_aPJ4AaABAg",
+                           "etag": "JxsyEH8AsMr2vliD2IQ42QoDFtg",
+                           "id": "UgybVA5HavbBjXlDI6N4AaABAg",
                            "snippet": {
                               "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
                               "videoId": "VfhNiwIjtxk",
-                              "textDisplay": "2nd",
-                              "textOriginal": "2nd",
-                              "authorDisplayName": "@xenolikestoedit",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/cDyaYJJLIjim_X-40H_9Vsg4p_B3IYheK2qykAb0u2QqdaGN2I0AJfD5QQx022jR4LSwCynwz4g=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@xenolikestoedit",
+                              "textDisplay": "Je suis content que silky est rester core",
+                              "textOriginal": "Je suis content que silky est rester core",
+                              "authorDisplayName": "@Ryu-o4n4m",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kVt-2KnstlTCEKQNERtFu1r0nkoGfCbDaBeHqzzAeOW6FjInY1ji4XDCDXS_eKGhY0Pw=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@Ryu-o4n4m",
                               "authorChannelId": {
-                                 "value": "UCskF7pqlKQzvooSEFdcZlOQ"
+                                 "value": "UCc0GLrZr03Xdtp6gFk7AjBw"
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 1,
-                              "publishedAt": "2026-12-18T05:13:15Z",
-                              "updatedAt": "2026-12-18T05:13:15Z"
+                              "likeCount": 0,
+                              "publishedAt": "2026-12-18T07:43:50Z",
+                              "updatedAt": "2026-12-18T07:43:50Z"
                            }
                         },
                         "canReply": true,
@@ -470,7 +470,7 @@
             },
             {
                "kind": "youtube#video",
-               "etag": "UERryYK0OtQLeTOU5mregCsaLfk",
+               "etag": "P7tQRoIwiAIxCuML6juWhLd0Lr8",
                "id": "Rnk1cgpZviY",
                "snippet": {
                   "publishedAt": "2026-12-18T04:58:46Z",
@@ -524,12 +524,46 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "1396",
-                  "likeCount": "72",
+                  "viewCount": "2567",
+                  "likeCount": "122",
                   "favoriteCount": "0",
-                  "commentCount": "6"
+                  "commentCount": "8"
                },
                "Comments": [
+                  {
+                     "kind": "youtube#commentThread",
+                     "etag": "sUiP8cljLUGQpWdGtFXpac2SCEo",
+                     "id": "UgwHdqbKawrGfEL8xeh4AaABAg",
+                     "snippet": {
+                        "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
+                        "videoId": "Rnk1cgpZviY",
+                        "topLevelComment": {
+                           "kind": "youtube#comment",
+                           "etag": "7stD1y_cMUSeJ8p8XkJrKkvpiHk",
+                           "id": "UgwHdqbKawrGfEL8xeh4AaABAg",
+                           "snippet": {
+                              "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
+                              "videoId": "Rnk1cgpZviY",
+                              "textDisplay": "Pls mar",
+                              "textOriginal": "Pls mar",
+                              "authorDisplayName": "@AnthonyMarlowe-s8c",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/KJX9V91Brrw9e4VQ7F9oUTqN5IQIKyUKxOUFlmjH64WRSRkKs6smrYdOPmsmUpFAn8c7M6m0NA=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@AnthonyMarlowe-s8c",
+                              "authorChannelId": {
+                                 "value": "UCsQIQAQacMlPWV4KC3V9Mjg"
+                              },
+                              "canRate": true,
+                              "viewerRating": "none",
+                              "likeCount": 1,
+                              "publishedAt": "2026-12-18T06:17:35Z",
+                              "updatedAt": "2026-12-18T06:17:35Z"
+                           }
+                        },
+                        "canReply": true,
+                        "totalReplyCount": 0,
+                        "isPublic": true
+                     }
+                  },
                   {
                      "kind": "youtube#commentThread",
                      "etag": "FyVXSoDbtAWq9rgzXkbhtRrmOSc",
@@ -564,41 +598,6 @@
                         "totalReplyCount": 0,
                         "isPublic": true
                      }
-                  },
-                  {
-                     "kind": "youtube#commentThread",
-                     "etag": "xC4XwAZ97SYcbjyrW7FSaMnHhV4",
-                     "id": "UgwPXR4XPljL0dJUAEh4AaABAg",
-                     "snippet": {
-                        "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
-                        "videoId": "Rnk1cgpZviY",
-                        "topLevelComment": {
-                           "kind": "youtube#comment",
-                           "etag": "RAddOHQLKtqmwoiv4dwi39AF-ck",
-                           "id": "UgwPXR4XPljL0dJUAEh4AaABAg",
-                           "snippet": {
-                              "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
-                              "videoId": "Rnk1cgpZviY",
-                              "textDisplay": "",
-                              "textOriginal": "",
-                              "authorDisplayName": "@yz65_brnily",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/jUnXZqy5rL_VzWmrmLT9o5EygcaVxVpdFIKskl9_5k6T6CFy3bN8jH686HpuuZW9osfEstZtkQ=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@yz65_brnily",
-                              "authorChannelId": {
-                                 "value": "UCQGRE7oMeuwQY0SSYnT0pGw"
-                              },
-                              "canRate": true,
-                              "viewerRating": "none",
-                              "likeCount": 1,
-                              "publishedAt": "2026-12-18T05:00:10Z",
-                              "updatedAt": "2026-12-18T05:00:10Z",
-                              "imageUrl": "https://i.ytimg.com/c_exp/UgwPXR4XPljL0dJUAEh4AaABAg/IMAGc2kUPXYyI_webp_animated_original_aspect_ratio.webp?sqp=CI78ktkGGOCoAQ==&rs=AOn4CLBGeWHxNeTGqEoR0ELluw_Ek89HaQ"
-                           }
-                        },
-                        "canReply": true,
-                        "totalReplyCount": 0,
-                        "isPublic": true
-                     }
                   }
                ]
             }
@@ -609,7 +608,7 @@
          "Videos": [
             {
                "kind": "youtube#video",
-               "etag": "GxgKYAxC-6chyjzCAgjipWaVczY",
+               "etag": "73I4yLHlS15rnKsFVcCwgHszelQ",
                "id": "LZEDt3dFEs8",
                "snippet": {
                   "publishedAt": "2026-12-16T09:54:55Z",
@@ -671,8 +670,8 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "914777",
-                  "likeCount": "34265",
+                  "viewCount": "2080355",
+                  "likeCount": "47853",
                   "favoriteCount": "0",
                   "commentCount": "0"
                },
@@ -680,7 +679,7 @@
             },
             {
                "kind": "youtube#video",
-               "etag": "7WJFmxkvE7Sv_Ac-pVPxHYXg034",
+               "etag": "e9HiKq4RMCVco_Juyt-xnTZX76E",
                "id": "xTBW50s9SxM",
                "snippet": {
                   "publishedAt": "2026-12-16T13:48:51Z",
@@ -742,22 +741,22 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "6288221",
-                  "likeCount": "81767",
+                  "viewCount": "6295978",
+                  "likeCount": "81864",
                   "favoriteCount": "0",
-                  "commentCount": "1348"
+                  "commentCount": "1360"
                },
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "NC7Q5USDRngkjfDfHSUd2lzUlFA",
+                     "etag": "xnWzy61Zak8bxhX_FT-lX-ZjuEU",
                      "id": "Ugwtup26E5T3tOmfQwl4AaABAg",
                      "snippet": {
                         "channelId": "UCWsDFcIhY2DBi3GB5uykGXA",
                         "videoId": "xTBW50s9SxM",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "YGTKPVR7Yc8fZ1wjtU6u6nOzv_U",
+                           "etag": "HUoG77MHtOtbCw9ymuKpFORm2o8",
                            "id": "Ugwtup26E5T3tOmfQwl4AaABAg",
                            "snippet": {
                               "channelId": "UCWsDFcIhY2DBi3GB5uykGXA",
@@ -772,10 +771,10 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 1106,
+                              "likeCount": 1116,
                               "publishedAt": "2026-12-16T13:32:26Z",
                               "updatedAt": "2026-12-16T13:32:26Z",
-                              "imageUrl": "https://i.ytimg.com/c_exp/Ugwtup26E5T3tOmfQwl4AaABAg/IMFayRE3I1mrk_webp_animated_original_aspect_ratio.webp?sqp=CIDYktkGGOCoAQ==&rs=AOn4CLACrT8fyFaI5oUpoVXzYC8IwQyCkg"
+                              "imageUrl": "https://i.ytimg.com/c_exp/Ugwtup26E5T3tOmfQwl4AaABAg/IMFayRE3I1mrk_webp_animated_original_aspect_ratio.webp?sqp=CLCsk9kGGOCoAQ==&rs=AOn4CLAZInYcA3LamyqGwVzvkSBTDFyxRQ"
                            }
                         },
                         "canReply": true,
@@ -785,14 +784,14 @@
                   },
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "KjGjBsWgAyV1V3fRQk_hWd88AA8",
+                     "etag": "VriiHDqyNql3QpUVEQH6_FyDoII",
                      "id": "Ugwdj0H-wuAIF0RQOrl4AaABAg",
                      "snippet": {
                         "channelId": "UCWsDFcIhY2DBi3GB5uykGXA",
                         "videoId": "xTBW50s9SxM",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "bc24dUXDHU79LrDGqHlyhr0t5b0",
+                           "etag": "l1wc0vjfuLMSxVn-48xWZs49rJg",
                            "id": "Ugwdj0H-wuAIF0RQOrl4AaABAg",
                            "snippet": {
                               "channelId": "UCWsDFcIhY2DBi3GB5uykGXA",
@@ -807,7 +806,7 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 840,
+                              "likeCount": 851,
                               "publishedAt": "2026-12-16T13:32:35Z",
                               "updatedAt": "2026-12-16T13:38:17Z"
                            }
@@ -826,7 +825,7 @@
          "Videos": [
             {
                "kind": "youtube#video",
-               "etag": "ydQCYUdoUG7ELqiHhx-WOKD5Y8o",
+               "etag": "45sNKUk7Yn3YPIDT26RDoe7COMM",
                "id": "llDsUXrIqO8",
                "snippet": {
                   "publishedAt": "2026-12-18T03:58:18Z",
@@ -922,22 +921,22 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "33221",
-                  "likeCount": "833",
+                  "viewCount": "61980",
+                  "likeCount": "1143",
                   "favoriteCount": "0",
-                  "commentCount": "90"
+                  "commentCount": "118"
                },
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "9IvNnQC6E43pCygxofgRXNkhixk",
+                     "etag": "wuakLHOwQzNzP2ATQQjpvHlC-S8",
                      "id": "Ugz5JniPNk72LauW2G54AaABAg",
                      "snippet": {
                         "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
                         "videoId": "llDsUXrIqO8",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "Y_9cGKBN64ZCT-iY974HkgVH3I0",
+                           "etag": "tT6ie1J53MPc1zerhar66gsUsZs",
                            "id": "Ugz5JniPNk72LauW2G54AaABAg",
                            "snippet": {
                               "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
@@ -952,7 +951,7 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 6,
+                              "likeCount": 7,
                               "publishedAt": "2026-12-18T03:42:37Z",
                               "updatedAt": "2026-12-18T03:42:37Z"
                            }
@@ -964,35 +963,35 @@
                   },
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "9SSUU70z6O2_hCTfbaonRdRd2Tc",
-                     "id": "UgyRlCvlXqiTQvP6uuV4AaABAg",
+                     "etag": "rcCm_o07A2_cmlbGbF-hYLu2cNQ",
+                     "id": "UgwidOuHSIXJyCULkDl4AaABAg",
                      "snippet": {
                         "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
                         "videoId": "llDsUXrIqO8",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "JLmOgHOAuzmrQBt27Gs9FLfg7ZM",
-                           "id": "UgyRlCvlXqiTQvP6uuV4AaABAg",
+                           "etag": "zUOOS0BHCgbHoKWM9OC6z0KIR7w",
+                           "id": "UgwidOuHSIXJyCULkDl4AaABAg",
                            "snippet": {
                               "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
                               "videoId": "llDsUXrIqO8",
-                              "textDisplay": "Silky not getting steak, I was screaming and it's 2am here!!!",
-                              "textOriginal": "Silky not getting steak, I was screaming and it's 2am here!!!",
-                              "authorDisplayName": "@courtneybryant8764",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/ghBPOD4C6q3beDqQFun0URrkTKXFg-mlKDtGlIS01qCowyeosA6s1KXjDb6HFmVZx-OOci-PvF4=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@courtneybryant8764",
+                              "textDisplay": "silky spamming how bad adapt is at ball, but last time i checked silky just as bad. and adapt was staying silent the whole basketball segment.",
+                              "textOriginal": "silky spamming how bad adapt is at ball, but last time i checked silky just as bad. and adapt was staying silent the whole basketball segment.",
+                              "authorDisplayName": "@adriangzztalks",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/2wEcgD9tVBF3BrwFIBkvy0VkbshRA3VpIL4DEYUfmZR3aZtPAIsE3fWy9Vjusin2MOBICO6MiAc=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@adriangzztalks",
                               "authorChannelId": {
-                                 "value": "UCBWkTbKm5dRrGLriI1D224g"
+                                 "value": "UCXYPo_qNcFXEYNTNlHPOfxg"
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 4,
-                              "publishedAt": "2026-12-18T05:54:49Z",
-                              "updatedAt": "2026-12-18T05:54:49Z"
+                              "likeCount": 13,
+                              "publishedAt": "2026-12-18T05:59:40Z",
+                              "updatedAt": "2026-12-18T05:59:40Z"
                            }
                         },
                         "canReply": true,
-                        "totalReplyCount": 1,
+                        "totalReplyCount": 0,
                         "isPublic": true
                      }
                   }
@@ -1000,7 +999,7 @@
             },
             {
                "kind": "youtube#video",
-               "etag": "bww3kZPEpisHSd0p6fOugSDKMKE",
+               "etag": "zLi4u8LW2Kk0GjYc1wMc7iXoKpo",
                "id": "WK7-MxwIrgE",
                "snippet": {
                   "publishedAt": "2026-12-17T18:17:36Z",
@@ -1096,22 +1095,22 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "123572",
-                  "likeCount": "1723",
+                  "viewCount": "129739",
+                  "likeCount": "1790",
                   "favoriteCount": "0",
-                  "commentCount": "85"
+                  "commentCount": "87"
                },
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "2DBD1LrCpssM56wtbM9nMW4B9Ws",
+                     "etag": "3I0CigK5OzcipCjxxMdwYZVReYQ",
                      "id": "Ugxa93yTuI5p1F5WF2x4AaABAg",
                      "snippet": {
                         "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
                         "videoId": "WK7-MxwIrgE",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "A8ek9O0-GsJJmMUp4wpplNHhmdI",
+                           "etag": "IqFA2wBekR463C0cE8bhk024qw4",
                            "id": "Ugxa93yTuI5p1F5WF2x4AaABAg",
                            "snippet": {
                               "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
@@ -1126,7 +1125,7 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 69,
+                              "likeCount": 72,
                               "publishedAt": "2026-12-17T18:19:07Z",
                               "updatedAt": "2026-12-17T18:19:07Z"
                            }
@@ -1138,14 +1137,14 @@
                   },
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "KAVtq1in8wRz9XWMrR5peJgxaak",
+                     "etag": "RrvNMxAFEbA5mLq9WJJnU0oOxSQ",
                      "id": "Ugyjx7pgJpiaGISLbe94AaABAg",
                      "snippet": {
                         "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
                         "videoId": "WK7-MxwIrgE",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "esJUqF9A3ieaRjl5_Csq0dTqpfA",
+                           "etag": "P0CqLvD3Zi3DQ2WZPX2w1qmvejI",
                            "id": "Ugyjx7pgJpiaGISLbe94AaABAg",
                            "snippet": {
                               "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
@@ -1160,7 +1159,7 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 30,
+                              "likeCount": 31,
                               "publishedAt": "2026-12-17T18:28:06Z",
                               "updatedAt": "2026-12-17T18:28:06Z"
                            }
@@ -1179,7 +1178,7 @@
          "Videos": [
             {
                "kind": "youtube#video",
-               "etag": "QGlBH5i8lgr1pfqk9VVKNflhZDs",
+               "etag": "TubZ2iI7N_HKiILnsfzf0e0uEkg",
                "id": "JFAeY3w5TxI",
                "snippet": {
                   "publishedAt": "2026-12-18T01:41:19Z",
@@ -1233,22 +1232,22 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "744184",
-                  "likeCount": "5604",
+                  "viewCount": "752203",
+                  "likeCount": "5644",
                   "favoriteCount": "0",
-                  "commentCount": "31"
+                  "commentCount": "34"
                },
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "i3ORJcm_jYtjiWrck6jVpTnM8wE",
+                     "etag": "Z_A4FMiRyN7NEiWEcLbdgQfe4b8",
                      "id": "UgyQ3zDLwW54YEAR15l4AaABAg",
                      "snippet": {
                         "channelId": "UCjiXtODGCCulmhwypZAWSag",
                         "videoId": "JFAeY3w5TxI",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "STF10u3TtH8mdnwjPchiVKyW-Pw",
+                           "etag": "LaodfKSZfqME6xXi77xcl80VIaI",
                            "id": "UgyQ3zDLwW54YEAR15l4AaABAg",
                            "snippet": {
                               "channelId": "UCjiXtODGCCulmhwypZAWSag",
@@ -1263,7 +1262,7 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 17,
+                              "likeCount": 19,
                               "publishedAt": "2026-12-18T01:28:17Z",
                               "updatedAt": "2026-12-18T01:28:17Z"
                            }
@@ -1275,14 +1274,14 @@
                   },
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "sqTcAB8EDQkoen2MzdAfxwGgehI",
+                     "etag": "2VOrA7AGTDtSq7Uf1QFy5WH9rGc",
                      "id": "UgwOlM1icpfN4BQ-qjh4AaABAg",
                      "snippet": {
                         "channelId": "UCjiXtODGCCulmhwypZAWSag",
                         "videoId": "JFAeY3w5TxI",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "NXG_wCQ2ykQ9P-LoF7TxxNraSnc",
+                           "etag": "c0QkzJj4b-3gFlS9MWpA555YTjk",
                            "id": "UgwOlM1icpfN4BQ-qjh4AaABAg",
                            "snippet": {
                               "channelId": "UCjiXtODGCCulmhwypZAWSag",
@@ -1297,7 +1296,7 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 7,
+                              "likeCount": 15,
                               "publishedAt": "2026-12-18T02:52:51Z",
                               "updatedAt": "2026-12-18T02:52:51Z"
                            }
@@ -1311,7 +1310,7 @@
             },
             {
                "kind": "youtube#video",
-               "etag": "mke9uCRzVr40GFcPxuSs7fmGMJE",
+               "etag": "QC5BFM98bcP5LRJCuR_XDIl5TOI",
                "id": "c2_MzBFsjrs",
                "snippet": {
                   "publishedAt": "2026-12-17T22:01:22Z",
@@ -1374,22 +1373,22 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "439371",
-                  "likeCount": "8209",
+                  "viewCount": "506018",
+                  "likeCount": "8886",
                   "favoriteCount": "0",
-                  "commentCount": "832"
+                  "commentCount": "881"
                },
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "oEn3e492OgDDdi-77BRhU-sYWy8",
+                     "etag": "8FNPQk8vS-TaMXWHoFiwBhtciWs",
                      "id": "Ugwr5RpzKQ5yzwLb08p4AaABAg",
                      "snippet": {
                         "channelId": "UCjiXtODGCCulmhwypZAWSag",
                         "videoId": "c2_MzBFsjrs",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "o0Ih10ScRYAiozlMTk6kexvz2cI",
+                           "etag": "Q7W2WeIvBcJMuSkwqP_ROROD2xM",
                            "id": "Ugwr5RpzKQ5yzwLb08p4AaABAg",
                            "snippet": {
                               "channelId": "UCjiXtODGCCulmhwypZAWSag",
@@ -1404,26 +1403,26 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 798,
+                              "likeCount": 961,
                               "publishedAt": "2026-12-17T23:53:57Z",
                               "updatedAt": "2026-12-17T23:53:57Z"
                            }
                         },
                         "canReply": true,
-                        "totalReplyCount": 8,
+                        "totalReplyCount": 10,
                         "isPublic": true
                      }
                   },
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "eMkIp9Z7Yu7_zJxQWR62oVPQLVE",
+                     "etag": "VcCSNp1IXUKPXiOLIAl99La38tw",
                      "id": "UgzrXdRdgSgfIl2_izt4AaABAg",
                      "snippet": {
                         "channelId": "UCjiXtODGCCulmhwypZAWSag",
                         "videoId": "c2_MzBFsjrs",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "M84rbknCUpe-4NC7Qi_Jm0w1QEE",
+                           "etag": "8BLJqw_2TPsqc9_U-LN5GeKRu94",
                            "id": "UgzrXdRdgSgfIl2_izt4AaABAg",
                            "snippet": {
                               "channelId": "UCjiXtODGCCulmhwypZAWSag",
@@ -1438,13 +1437,13 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 731,
+                              "likeCount": 822,
                               "publishedAt": "2026-12-17T22:06:08Z",
                               "updatedAt": "2026-12-17T22:06:08Z"
                            }
                         },
                         "canReply": true,
-                        "totalReplyCount": 9,
+                        "totalReplyCount": 10,
                         "isPublic": true
                      }
                   }
@@ -1457,7 +1456,7 @@
          "Videos": [
             {
                "kind": "youtube#video",
-               "etag": "_igRBkfWSLT0uzbs49XadiHttvo",
+               "etag": "dRViBXSs7ppT-3J_i7SS3M2o8OE",
                "id": "Cr21bwsfvYg",
                "snippet": {
                   "publishedAt": "2026-12-17T23:32:22Z",
@@ -1523,22 +1522,22 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "286667",
-                  "likeCount": "6874",
+                  "viewCount": "315014",
+                  "likeCount": "7266",
                   "favoriteCount": "0",
-                  "commentCount": "531"
+                  "commentCount": "542"
                },
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "vMbmxmkPTNwuJsIbNexPGwAj8TQ",
+                     "etag": "vOpZSirrMNAnYa6CSd8twuAyXHc",
                      "id": "UgzA0hOzjlgwyBEhigh4AaABAg",
                      "snippet": {
                         "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
                         "videoId": "Cr21bwsfvYg",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "xXyEfL62CLurPW_4e6BpkQDv8FE",
+                           "etag": "Uqun6uV7jGV96q0F8DemmjQjhS8",
                            "id": "UgzA0hOzjlgwyBEhigh4AaABAg",
                            "snippet": {
                               "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
@@ -1553,26 +1552,26 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 846,
+                              "likeCount": 854,
                               "publishedAt": "2026-12-17T23:41:17Z",
                               "updatedAt": "2026-12-17T23:41:17Z"
                            }
                         },
                         "canReply": true,
-                        "totalReplyCount": 23,
+                        "totalReplyCount": 24,
                         "isPublic": true
                      }
                   },
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "R-TtikntHq2VHTsZ6PsAbQM1DP8",
+                     "etag": "g0axpcFtYvz7s1xdOYmXzcuWhgM",
                      "id": "UgwopRo7ppr1fY38oLN4AaABAg",
                      "snippet": {
                         "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
                         "videoId": "Cr21bwsfvYg",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "Ll3n7ahKwx3zVy-zF0eGlgxiJUs",
+                           "etag": "nOuvMUnGvYjkSZ6Aq4c4bXzUluM",
                            "id": "UgwopRo7ppr1fY38oLN4AaABAg",
                            "snippet": {
                               "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
@@ -1587,14 +1586,14 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 53,
+                              "likeCount": 60,
                               "publishedAt": "2026-12-17T23:43:45Z",
                               "updatedAt": "2026-12-17T23:43:45Z",
-                              "imageUrl": "https://i.ytimg.com/c_exp/UgwopRo7ppr1fY38oLN4AaABAg/IMaLOVxU7TFzs_webp_animated_original_aspect_ratio.webp?sqp=CNPnktkGGOCoAQ==&rs=AOn4CLA6CSGR8c93gWCHfuhLsxskb3536Q"
+                              "imageUrl": "https://i.ytimg.com/c_exp/UgwopRo7ppr1fY38oLN4AaABAg/IMaLOVxU7TFzs_webp_animated_original_aspect_ratio.webp?sqp=CIO8k9kGGOCoAQ==&rs=AOn4CLAjLedX5CIfhmD2cd3-hrvyGr-9xg"
                            }
                         },
                         "canReply": true,
-                        "totalReplyCount": 3,
+                        "totalReplyCount": 4,
                         "isPublic": true
                      }
                   }
@@ -1602,7 +1601,7 @@
             },
             {
                "kind": "youtube#video",
-               "etag": "yNlRbJiov0-A4SwB2apiPm-awQU",
+               "etag": "FW9fbnlMmsCas74uSCpxAIt8_qA",
                "id": "G9II4o4JKVM",
                "snippet": {
                   "publishedAt": "2026-12-17T23:25:12Z",
@@ -1663,22 +1662,22 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "51659",
-                  "likeCount": "1125",
+                  "viewCount": "60537",
+                  "likeCount": "1256",
                   "favoriteCount": "0",
-                  "commentCount": "55"
+                  "commentCount": "59"
                },
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "VJnsrrMf4FKutJshWfthFKzaoiw",
+                     "etag": "wgQDPQhlIPFPZwVQY98MWFxgtrk",
                      "id": "UgxyNDV07CMOnWnFmhR4AaABAg",
                      "snippet": {
                         "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
                         "videoId": "G9II4o4JKVM",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "tDKEjj1oDHZlLd2Sbvd61WIqOYc",
+                           "etag": "BEmjW06s8qgj7Q1NPUT8OmT-AZ4",
                            "id": "UgxyNDV07CMOnWnFmhR4AaABAg",
                            "snippet": {
                               "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
@@ -1693,13 +1692,13 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 11,
+                              "likeCount": 13,
                               "publishedAt": "2026-12-17T23:37:05Z",
                               "updatedAt": "2026-12-17T23:38:52Z"
                            }
                         },
                         "canReply": true,
-                        "totalReplyCount": 2,
+                        "totalReplyCount": 3,
                         "isPublic": true
                      }
                   },
@@ -1746,7 +1745,7 @@
          "Videos": [
             {
                "kind": "youtube#video",
-               "etag": "5nS1G0G90O4n9VdpWYwBkwYV74A",
+               "etag": "G92M1Rj5Cjawb0O-hukwokAotK0",
                "id": "jGX1pplmOyw",
                "snippet": {
                   "publishedAt": "2026-12-18T01:02:46Z",
@@ -1800,22 +1799,22 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "28036",
-                  "likeCount": "1073",
+                  "viewCount": "32647",
+                  "likeCount": "1145",
                   "favoriteCount": "0",
-                  "commentCount": "38"
+                  "commentCount": "41"
                },
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "QT6hL-ezA_BhYIIgQkNmgK7RVsU",
+                     "etag": "KZqgYoc36BChe3XjwRNdipYazWs",
                      "id": "Ugwjzap0iQF2OOMx-pF4AaABAg",
                      "snippet": {
                         "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
                         "videoId": "jGX1pplmOyw",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "-Tw252yhIRgrobcMjTe-yEPDEhs",
+                           "etag": "4ZtSLejyQP8Xpi9wa3ZWycfY6JI",
                            "id": "Ugwjzap0iQF2OOMx-pF4AaABAg",
                            "snippet": {
                               "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
@@ -1830,7 +1829,7 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 57,
+                              "likeCount": 65,
                               "publishedAt": "2026-12-18T01:33:00Z",
                               "updatedAt": "2026-12-18T01:33:13Z"
                            }
@@ -1842,14 +1841,14 @@
                   },
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "HTgXU6vqNL6CakBFw9SmO6jDUOI",
+                     "etag": "8IdEqN8NlG7bxlaFhOtwKhcXYlc",
                      "id": "UgxJ2fHrHzeSKS1LACd4AaABAg",
                      "snippet": {
                         "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
                         "videoId": "jGX1pplmOyw",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "y8-GbXhZolcx85STBQbmuVA5c2E",
+                           "etag": "HX6sGXQA6Tlw4UGp5zUSqjrZR1M",
                            "id": "UgxJ2fHrHzeSKS1LACd4AaABAg",
                            "snippet": {
                               "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
@@ -1864,7 +1863,7 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 31,
+                              "likeCount": 36,
                               "publishedAt": "2026-12-18T01:49:40Z",
                               "updatedAt": "2026-12-18T01:49:40Z"
                            }
@@ -1878,7 +1877,7 @@
             },
             {
                "kind": "youtube#video",
-               "etag": "Ui2cXvwYQhKJIujaSQivmM1VNYA",
+               "etag": "aPAfnFT9MrP6sm-aygxleUo5niA",
                "id": "Q6zTVik0wBE",
                "snippet": {
                   "publishedAt": "2026-12-17T23:00:30Z",
@@ -1945,56 +1944,22 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "128284",
-                  "likeCount": "2535",
+                  "viewCount": "154160",
+                  "likeCount": "2746",
                   "favoriteCount": "0",
-                  "commentCount": "133"
+                  "commentCount": "145"
                },
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "_W5t8AtP70RR75dCAvF2LaWMl88",
-                     "id": "Ugwfq8OE4d5V1b5OKbl4AaABAg",
-                     "snippet": {
-                        "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
-                        "videoId": "Q6zTVik0wBE",
-                        "topLevelComment": {
-                           "kind": "youtube#comment",
-                           "etag": "p4iY4LmFVeLCpkwMCPWc5gdD4ow",
-                           "id": "Ugwfq8OE4d5V1b5OKbl4AaABAg",
-                           "snippet": {
-                              "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
-                              "videoId": "Q6zTVik0wBE",
-                              "textDisplay": "Just sat on the couch. Got my dinner on my lap. Manager wasn\u2019t a bitch today. Only had 3 red lights on my way home. \n\nThen I\u2019m greeted to Los and Wad. \n\nIndeed, today was a good day.",
-                              "textOriginal": "Just sat on the couch. Got my dinner on my lap. Manager wasn\u2019t a bitch today. Only had 3 red lights on my way home. \n\nThen I\u2019m greeted to Los and Wad. \n\nIndeed, today was a good day.",
-                              "authorDisplayName": "@ZEKEMETALHEAD",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/fQfFkoxFlLllVWA9lx-rF6bZ5dkj3ePinxwxUxd0SEonfk97wycg1El2_AJZ3zpRm6ypYTjTjw=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@ZEKEMETALHEAD",
-                              "authorChannelId": {
-                                 "value": "UCRGSvbLUWwvRdOoh-0GZhog"
-                              },
-                              "canRate": true,
-                              "viewerRating": "none",
-                              "likeCount": 75,
-                              "publishedAt": "2026-12-18T00:04:57Z",
-                              "updatedAt": "2026-12-18T00:04:57Z"
-                           }
-                        },
-                        "canReply": true,
-                        "totalReplyCount": 1,
-                        "isPublic": true
-                     }
-                  },
-                  {
-                     "kind": "youtube#commentThread",
-                     "etag": "B9HSxZ88fpnAXg8rSv6GhFnqOLE",
+                     "etag": "sZ3U_CrS27t-IaLHn84zEsfipko",
                      "id": "Ugw97HaQXAbOYlpozKR4AaABAg",
                      "snippet": {
                         "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
                         "videoId": "Q6zTVik0wBE",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "8fFq05A-U0sOeH75oBCTINGjNOU",
+                           "etag": "IqyMaKX_YjpgHWAjrgZIYwdNKbg",
                            "id": "Ugw97HaQXAbOYlpozKR4AaABAg",
                            "snippet": {
                               "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
@@ -2009,13 +1974,47 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 93,
+                              "likeCount": 101,
                               "publishedAt": "2026-12-18T00:24:54Z",
                               "updatedAt": "2026-12-18T00:25:07Z"
                            }
                         },
                         "canReply": true,
                         "totalReplyCount": 0,
+                        "isPublic": true
+                     }
+                  },
+                  {
+                     "kind": "youtube#commentThread",
+                     "etag": "2fR7mnm5uYcr-BgZWnc9EqZ12Vw",
+                     "id": "Ugwfq8OE4d5V1b5OKbl4AaABAg",
+                     "snippet": {
+                        "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
+                        "videoId": "Q6zTVik0wBE",
+                        "topLevelComment": {
+                           "kind": "youtube#comment",
+                           "etag": "7yxUDu6i3TWECsZ5pzIYXcX7S6w",
+                           "id": "Ugwfq8OE4d5V1b5OKbl4AaABAg",
+                           "snippet": {
+                              "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
+                              "videoId": "Q6zTVik0wBE",
+                              "textDisplay": "Just sat on the couch. Got my dinner on my lap. Manager wasn\u2019t a bitch today. Only had 3 red lights on my way home. \n\nThen I\u2019m greeted to Los and Wad. \n\nIndeed, today was a good day.",
+                              "textOriginal": "Just sat on the couch. Got my dinner on my lap. Manager wasn\u2019t a bitch today. Only had 3 red lights on my way home. \n\nThen I\u2019m greeted to Los and Wad. \n\nIndeed, today was a good day.",
+                              "authorDisplayName": "@ZEKEMETALHEAD",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/fQfFkoxFlLllVWA9lx-rF6bZ5dkj3ePinxwxUxd0SEonfk97wycg1El2_AJZ3zpRm6ypYTjTjw=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@ZEKEMETALHEAD",
+                              "authorChannelId": {
+                                 "value": "UCRGSvbLUWwvRdOoh-0GZhog"
+                              },
+                              "canRate": true,
+                              "viewerRating": "none",
+                              "likeCount": 85,
+                              "publishedAt": "2026-12-18T00:04:57Z",
+                              "updatedAt": "2026-12-18T00:04:57Z"
+                           }
+                        },
+                        "canReply": true,
+                        "totalReplyCount": 1,
                         "isPublic": true
                      }
                   }

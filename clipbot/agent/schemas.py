@@ -13,3 +13,12 @@ class Candidate(BaseModel):
 
 class ResearchOutput(BaseModel):
     candidates: list[Candidate]
+
+class Moment(BaseModel):
+    cut_start:  float                                       = Field(description="timstamp at the start of the clip")
+    cut_end:    float                                       = Field(description="timestamp at end of the clip")
+    reason:     list[Annotated[str, Field(max_length=200)]] = Field(min_length=2, max_length=2, description=
+                                                                    "An array of 2 strings, with at least one complete sentence per item. "
+                                                                    "Explain what's happening in the moment. "
+                                                                    "Explain why this moment is the best part of the entire clip. "
+                                                                )

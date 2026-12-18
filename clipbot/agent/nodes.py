@@ -15,12 +15,14 @@ from clipbot.tools.media_fetchers.youtube import (
     get_top_comments, fetch_youtube_videos,
 )
 from clipbot.tools.clip_media import download_video, transcribe, DownloadError
+from clipbot.tools.audio_loudness import audio_loudness_per_second
 
 # PROMPTS
 from clipbot.prompts.researcher import RESEARCHER_SYSTEM_PROMPT
+from clipbot.prompts.moment_picker import MOMENT_PICKER_PROMPT
 
 # OUTPUT SCHEMAS
-from clipbot.agent.schemas import ResearchOutput
+from clipbot.agent.schemas import ResearchOutput, Moment
 
 # LANGGRAPH/LANGCHAIN
 from langgraph.graph import START, END
@@ -31,6 +33,9 @@ from faster_whisper import WhisperModel
 
 # STATE
 from clipbot.agent.state import State, Clip
+
+# HELPER
+from clipbot.agent.helper import format_transcript, format_heatmap
 
 def Youtube_Fetcher(state: State):
 
@@ -134,4 +139,54 @@ def transcriber(state: State, *, model: WhisperModel) -> dict:
 
     return {
         "Clips": transcribed_clips,
+    }
+
+def moment_picker(state: State, *, llm: ChatOpenAI, TARGET_LENGTH: int = 30) -> dict:
+
+    clips = []
+    structured_llm = llm.with_structured_output(
+        schema=Moment,
+        method="json_schema"
+    )
+
+    for clip in state["Clips"]:
+
+        if clip["duration"] <= TARGET_LENGTH:
+            clips.append({
+                **clip,
+                'cut_start': 0.0,
+                'cut_end': clip['duration']
+            })
+        else:
+
+            transcript  = format_transcript(clip=clip)
+            heatmap     = format_heatmap(heatmap=clip["heatmap"])
+
+            user_prompt = f"""
+                Title: {clip['url']}
+                Duration: {clip['duration']}s
+
+                Heatmap (start-end: value): 
+                {heatmap}
+
+                Transcript: 
+                {transcript}
+            """
+
+            messages = [
+                {'role': 'system', 'content': MOMENT_PICKER_PROMPT},
+                {'role': 'user', 'content': user_prompt}
+            ]
+
+            reply = structured_llm.invoke(messages).model_dump()
+
+            clips.append({
+                **clip,
+                'cut_start': reply['cut_start'],
+                'cut_end': reply['cut_end'],
+                'moment_reason': reply['reason']
+            })
+
+    return {
+        "Clips": clips
     }

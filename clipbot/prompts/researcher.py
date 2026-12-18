@@ -7,6 +7,7 @@ RESEARCHER_SYSTEM_PROMPT = """
 
     Choose only candidates from the input. Copy each title and URL exactly as given.
     Skip candidates without a URL. Leave timestamp selection to the transcript step.
+    Make sure the duration of the length of the video you choose is max 60 minutes long
 
     Return only a JSON object with a "candidates" list. Each item must have:
     - "source": "youtube" or "twitch"

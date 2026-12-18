@@ -17,7 +17,8 @@ from faster_whisper import WhisperModel
 # NODES
 from clipbot.agent.nodes import (
     State, Youtube_Fetcher, Twitch_Fetcher, 
-    researcher, downloader, transcriber
+    researcher, downloader, transcriber,
+    moment_picker
 )
 
 # RETRY LOGIC / LOGGING
@@ -45,6 +46,7 @@ graph.add_node("Youtube Fetcher", Youtube_Fetcher, retry_policy=media_fetch_retr
 graph.add_node("Twitch Fetcher", Twitch_Fetcher, retry_policy=media_fetch_retry)
 graph.add_node("Download Videos", downloader)
 graph.add_node("Transcribe Videos", partial(transcriber, model=whisper_model))
+graph.add_node("Moment Picker", partial(moment_picker, llm=llm))
 
 # EDGES
 
@@ -56,7 +58,8 @@ graph.add_edge(["Youtube Fetcher", "Twitch Fetcher"], "Researcher")
 # DOWNLOADING AND TRANSCRIBING
 graph.add_edge("Researcher", "Download Videos")
 graph.add_edge("Download Videos", "Transcribe Videos")
-graph.add_edge("Transcribe Videos", END)
+graph.add_edge("Transcribe Videos", "Moment Picker")
+graph.add_edge("Moment Picker", END)
 
 app = graph.compile()
 

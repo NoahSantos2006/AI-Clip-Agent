@@ -13,6 +13,8 @@ def download_video(url: str) -> dict:
     options = {
         "outtmpl": "downloads/%(extractor)s-%(id)s.%(ext)s",
         "noplaylist": True,
+        "format": "bv*[height<=1080]+ba/b[height<=1080]/b",
+        "merge_output_format": "mp4",
     }
 
     with YoutubeDL(options) as downloader:
@@ -32,7 +34,7 @@ def download_video(url: str) -> dict:
 
 def transcribe(video_path: Path, model: WhisperModel) -> str:
 
-    segments, _ = model.transcribe(str(video_path), word_timestamps=True, vad_filter=True)
+    segments, _ = model.transcribe(str(video_path), word_timestamps=True, vad_filter=True, log_progress=True)
 
     transcript = [
         {

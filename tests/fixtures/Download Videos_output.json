@@ -1,24 +1,24 @@
 {
    "Clips": [
       {
-         "url": "https://www.twitch.tv/marlon/clip/GlutenFreeDignifiedMacaroniRalpherZ-TGrfO8a9XimaV4Xd",
-         "source": "twitch",
-         "path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\downloads\\twitch\uff1aclips-1813477389.mp4",
-         "duration": 13,
+         "url": "https://www.youtube.com/watch?v=gXJTQWJiIeM",
+         "source": "youtube",
+         "path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\downloads\\youtube-gXJTQWJiIeM.mp4",
+         "duration": 1537,
          "heatmap": null
       },
       {
-         "url": "https://www.twitch.tv/marlon/clip/ExuberantMagnificentMuleKappaRoss-2UI2jll0wVL-CzQP",
-         "source": "twitch",
-         "path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\downloads\\twitch\uff1aclips-2029761822.mp4",
-         "duration": 19,
+         "url": "https://www.youtube.com/watch?v=c2_MzBFsjrs",
+         "source": "youtube",
+         "path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\downloads\\youtube-c2_MzBFsjrs.mp4",
+         "duration": 2609,
          "heatmap": null
       },
       {
-         "url": "https://www.twitch.tv/ishowspeed/clip/GloriousBlitheZucchiniBuddhaBar-r1rdJy6BNR8ySJAJ",
-         "source": "twitch",
-         "path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\downloads\\twitch\uff1aclips-40504032.mp4",
-         "duration": 30,
+         "url": "https://www.youtube.com/watch?v=Cr21bwsfvYg",
+         "source": "youtube",
+         "path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\downloads\\youtube-Cr21bwsfvYg.mp4",
+         "duration": 736,
          "heatmap": null
       }
    ],

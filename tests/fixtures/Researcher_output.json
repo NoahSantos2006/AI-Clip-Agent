@@ -2,23 +2,63 @@
    "Research": {
       "candidates": [
          {
-            "source": "twitch",
-            "title": "marlon loses aura",
-            "url": "https://www.twitch.tv/marlon/clip/GlutenFreeDignifiedMacaroniRalpherZ-TGrfO8a9XimaV4Xd",
+            "source": "youtube",
+            "title": "FlighReacts To MrBeast I Recreated Video Games in Real Life!",
+            "url": "https://www.youtube.com/watch?v=gXJTQWJiIeM",
             "reason": [
-               "The clip captures a surprising in\u2011game moment that instantly hooks viewers.",
-               "With 1,097 views and a quick 13\u2011second runtime, it\u2019s ideal for a short vertical edit.",
-               "It showcases Marlon reacting to an unexpected drop in aura, a clear payoff."
+               "The video has a clear hook: reacting to the outrageous recreation of popular games.",
+               "It amassed 76,646 views and 1,468 likes, indicating strong audience interest.",
+               "The clip showcases Flight\u2019s comedic reaction to MrBeast-style gameplay, ideal for short\u2011form humor."
+            ]
+         },
+         {
+            "source": "youtube",
+            "title": "Can 1 Champion beat 4 Silvers?",
+            "url": "https://www.youtube.com/watch?v=c2_MzBFsjrs",
+            "reason": [
+               "Features a high\u2011stakes challenge with clear payoff: one champion vs. four silvers.",
+               "The video has over half a million views and 8,886 likes, showing high engagement.",
+               "It offers quick, suspenseful moments perfect for a 30\u2011second vertical edit."
+            ]
+         },
+         {
+            "source": "youtube",
+            "title": "Christmas With AMP",
+            "url": "https://www.youtube.com/watch?v=Cr21bwsfvYg",
+            "reason": [
+               "Hooked by the festive setting and AMP\u2019s antics in a short format.",
+               "The clip has 315k views and 7.2k likes, proving it resonates with viewers.",
+               "It delivers a quick payoff \u2013 a humorous Christmas moment that works well without long setup."
+            ]
+         },
+         {
+            "source": "youtube",
+            "title": "Kai Cenat Crashes Out On His Cameraman Siebe Over A Troll Birthday Gift \ud83d\ude02",
+            "url": "https://www.youtube.com/watch?v=G9II4o4JKVM",
+            "reason": [
+               "The title itself is a punchy hook \u2013 a cameraman crashing over a gag gift.",
+               "It has 60.5k views and 1.2k likes, showing it\u2019s popular for short\u2011form content.",
+               "The clip offers instant humor and a clear payoff in under 15 seconds."
+            ]
+         },
+         {
+            "source": "youtube",
+            "title": "\u201cI\u2019m not human\u201d \ud83d\ude2d #lospollostv #shorts",
+            "url": "https://www.youtube.com/watch?v=jGX1pplmOyw",
+            "reason": [
+               "Short, snappy title with a comedic hook that grabs attention.",
+               "With 32.6k views and 1.1k likes it\u2019s a proven crowd\u2011pleaser.",
+               "The clip is brief and delivers an instant payoff \u2013 perfect for vertical cuts."
             ]
          },
          {
             "source": "twitch",
-            "title": "Marlon arua",
-            "url": "https://www.twitch.tv/marlon/clip/ExuberantMagnificentMuleKappaRoss-2UI2jll0wVL-CzQP",
+            "title": "marlon loses aura",
+            "url": "https://www.twitch.tv/marlon/clip/GlutenFreeDignifiedMacaroniRalpherZ-TGrfO8a9XimaV4Xd",
             "reason": [
-               "A 19\u2011second clip that delivers a comedic reaction to an aura mishap.",
-               "372 views and a concise payoff make it a strong candidate for quick edits.",
-               "The moment is self\u2011contained, requiring no setup beyond the in\u2011game context."
+               "Short 13.2\u2011second clip with a clear, funny moment of Marlon losing his aura.",
+               "The clip has over 1k views and 375 likes, indicating good engagement for quick content.",
+               "Its brevity makes it ideal for a 30\u2011second edit."
             ]
          },
          {
@@ -26,29 +66,9 @@
             "title": "speed meeting Annabelle",
             "url": "https://www.twitch.tv/ishowspeed/clip/GloriousBlitheZucchiniBuddhaBar-r1rdJy6BNR8ySJAJ",
             "reason": [
-               "A 30\u2011second clip that shows IShowSpeed\u2019s classic over\u2011the\u2011top reaction.",
-               "126 views and a clear payoff of meeting Annabelle create instant humor.",
-               "The clip is self\u2011contained, ideal for a vertical short with minimal setup."
-            ]
-         },
-         {
-            "source": "twitch",
-            "title": "arky u got mail",
-            "url": "https://www.twitch.tv/stableronaldo/clip/VastCleanLettuceOSkomodo-jIYXIDDqDSA3PsyA",
-            "reason": [
-               "12\u2011second clip of a quick, punchy reaction that hooks instantly.",
-               "3,146 views give it enough traction for viral potential.",
-               "The payoff\u2014unexpected mail delivery\u2014is clear and requires no context."
-            ]
-         },
-         {
-            "source": "twitch",
-            "title": "CANCELLED",
-            "url": "https://www.twitch.tv/jynxzi/clip/DarlingEntertainingTaroArsonNoSexy-MXOAFITZ6Mc8ahbK",
-            "reason": [
-               "10\u2011second clip of a canceled esports match, instantly relatable to viewers.",
-               "2,214 views and a strong comedic payoff make it ideal for quick cuts.",
-               "The moment is self\u2011contained\u2014no need for prior setup."
+               "A 30\u2011second clip that showcases IShowSpeed\u2019s comedic interaction with a character named Annabelle.",
+               "It has 129 views, showing it\u2019s shareable for short\u2011form platforms.",
+               "The moment is punchy and requires minimal setup."
             ]
          },
          {
@@ -56,29 +76,9 @@
             "title": "SomethingAboutChickens X Kai",
             "url": "https://www.twitch.tv/kaicenat/clip/SincereKitschyMetalDoggo-LKwY_ofDC5XujtFu",
             "reason": [
-               "29\u2011second clip featuring a surprising chicken interaction that hooks viewers.",
-               "171 views and a clear payoff of an unexpected twist.",
-               "The content is self\u2011sufficient, perfect for a vertical edit."
-            ]
-         },
-         {
-            "source": "youtube",
-            "title": "FlighReacts To MrBeast I Recreated Video Games in Real Life!",
-            "url": "https://www.youtube.com/watch?v=gXJTQWJiIeM",
-            "reason": [
-               "The video contains numerous comedic moments suitable for short edits.",
-               "65,722 views and 111 comments indicate strong audience interest.",
-               "A clear payoff can be extracted from the real\u2011life recreation segment."
-            ]
-         },
-         {
-            "source": "youtube",
-            "title": "Flight Started Realizing He Might Be Getting RIPPED OFF In GTA 6!",
-            "url": "https://www.youtube.com/watch?v=N9JjBW35U3A",
-            "reason": [
-               "The title hints at a humorous twist about GTA 6, attracting viewers.",
-               "72,277 views and 106 comments signal good engagement potential.",
-               "A clear payoff can be found in the moment where Flight discovers the riddle."
+               "A 29\u2011second clip featuring a humorous chicken scene with Kai Cenat.",
+               "With 171 views and 120 likes, it\u2019s proven to entertain short\u2011form audiences.",
+               "The clip offers a quick payoff that fits perfectly into a vertical edit."
             ]
          }
       ]

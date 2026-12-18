@@ -15,6 +15,7 @@ class Clip(TypedDict):
     cut_end: NotRequired[float]
     heatmap: list[HeatBucket] | None
     transcript: NotRequired[list[dict]]
+    moment_reason: NotRequired[str]
 
 class State(TypedDict):
 

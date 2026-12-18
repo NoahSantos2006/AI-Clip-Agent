@@ -22,6 +22,7 @@ def save(path: Path, data) -> None:
     path.write_text(json.dumps(to_jsonable(data), indent=3, default=str), encoding="utf-8")
 
 def main():
+    shutil.rmtree(FIXTURES, ignore_errors=True)
     FIXTURES.mkdir(parents=True, exist_ok=True)
     state = dict(build_start_state())
     save(FIXTURES / "state_start.json", state)
