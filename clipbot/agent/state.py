@@ -1,5 +1,6 @@
-from typing import TypedDict, Literal, NotRequired
+from typing import TypedDict, Literal, NotRequired, Annotated
 from pathlib import Path
+import operator
 
 class HeatBucket(TypedDict):
     start_time: float
@@ -16,14 +17,16 @@ class Clip(TypedDict):
     heatmap: list[HeatBucket] | None
     transcript: NotRequired[list[dict]]
     moment_reason: NotRequired[str]
+    metadata: dict
 
 class State(TypedDict):
 
-    Youtube_Data: dict
-    Twitch_Data: dict
+    youtube_data: dict
+    twitch_data: dict
 
     Research: dict
 
     Clips: list[Clip]
     Total_Clips: int
     Clips_Needed: int
+    Audio_Data: Annotated[dict[str, list[dict]], operator.or_]

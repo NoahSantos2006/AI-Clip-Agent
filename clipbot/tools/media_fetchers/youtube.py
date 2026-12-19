@@ -1,4 +1,5 @@
 import os
+import re
 from datetime import datetime, timedelta, timezone
 
 import requests
@@ -8,6 +9,18 @@ load_dotenv()
 API_KEY = os.getenv("YOUTUBE_API_KEY")
 BASE = "https://www.googleapis.com/youtube/v3"
 TIMEOUT = 10  # seconds
+MAX_SOURCE_SECONDS = 3600  # skip source videos longer than 60 min
+
+_ISO_DURATION = re.compile(r"P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?)?")
+
+
+def duration_seconds(iso: str | None) -> int | None:
+    """'PT2H22M11S' -> 8531. None if missing or unparseable."""
+    m = _ISO_DURATION.fullmatch(iso or "")
+    if not m:
+        return None
+    d, h, mins, s = (int(g or 0) for g in m.groups())
+    return d * 86400 + h * 3600 + mins * 60 + s
 
 # Returns YouTube's response as a Python dictionary.
 def yt_get(resource: str, params: dict) -> dict:
@@ -97,11 +110,20 @@ def get_top_comments(video_id: str, max_results: int = 2) -> list[dict]:
 
 
 # Returns detailed video records for a channel's recent uploads.
-def fetch_youtube_videos(channel_id: str, since_hours: int = 48, max_amount_of_videos: int = 2) -> list[dict]:
-    """Everything a channel uploaded in the last `since_hours`."""
+def fetch_youtube_videos(channel_id: str, since_hours: int = 48, max_amount_of_videos: int = 2,
+                         max_seconds: int = MAX_SOURCE_SECONDS) -> list[dict]:
+    """A channel's recent uploads, keeping only videos between 1s and max_seconds long."""
     uploads_id = "UU" + channel_id[2:]  # same as get_uploads_id, 0 units
     ids = list_recent_video_ids(uploads_id, since_hours)
-    return get_videos(ids)[:max_amount_of_videos]
+
+    kept = []
+    for vid in get_videos(ids):
+        secs = duration_seconds(vid.get("contentDetails", {}).get("duration"))
+        if secs is None or not (0 < secs <= max_seconds):
+            continue  # too long, live/upcoming (P0D), or no duration
+        vid["duration_s"] = secs
+        kept.append(vid)
+    return kept[:max_amount_of_videos]
 
 
 # Returns channels ranked by total views on their recent videos in one search page.

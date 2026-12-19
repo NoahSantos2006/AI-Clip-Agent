@@ -1,175 +1,11 @@
 {
-   "Youtube_Data": {
+   "youtube_data": {
       "UCoGIPQ7M4NWai7LRgRhaSOg": {
          "Name": "NotYourAverageFlight",
          "Videos": [
             {
                "kind": "youtube#video",
-               "etag": "Toz2ixrrbXLrwrMKE2gDX0E9-_k",
-               "id": "N9JjBW35U3A",
-               "snippet": {
-                  "publishedAt": "2026-12-17T21:19:16Z",
-                  "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
-                  "title": "Flight Started Realizing He Might Be Getting RIPPED OFF In GTA 6!",
-                  "description": "CHECKOUT MY NEW SONG SO CATCHY !!!\nhttps://www.youtube.com/watch?v=w-1eOCbnlMA\n\n\nCheckout my stream https://www.twitch.tv/flight23white\n\n\nSUBSCRIBE to other channel here https://www.youtube.com/channel/UC_k0qgMNIW2VmTQKjFsbXDw\n\nSOCIAL MEDIA\n\nFollow me on twitter: https://twitter.com/Flight23White\nFollow my  instagram https://www.instagram.com/Flight23White_",
-                  "thumbnails": {
-                     "default": {
-                        "url": "https://i.ytimg.com/vi/N9JjBW35U3A/default.jpg",
-                        "width": 120,
-                        "height": 90
-                     },
-                     "medium": {
-                        "url": "https://i.ytimg.com/vi/N9JjBW35U3A/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                     },
-                     "high": {
-                        "url": "https://i.ytimg.com/vi/N9JjBW35U3A/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                     },
-                     "standard": {
-                        "url": "https://i.ytimg.com/vi/N9JjBW35U3A/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                     },
-                     "maxres": {
-                        "url": "https://i.ytimg.com/vi/N9JjBW35U3A/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                     }
-                  },
-                  "channelTitle": "NotYourAverageFlight",
-                  "tags": [
-                     "BEST BUILD",
-                     "nba 2k",
-                     "basketball",
-                     "sports",
-                     "education",
-                     "IRL sports content",
-                     "music",
-                     "family freindly",
-                     "MLB",
-                     "compilations",
-                     "rage",
-                     "funny hilarious challenge",
-                     "Madden 25",
-                     "DBZ sparking ZERO",
-                     "College football",
-                     "GTA 6",
-                     "nba 2k26",
-                     "2k26 online",
-                     "2k26 park",
-                     "madden 26",
-                     "call of duty",
-                     "nba 2026",
-                     "nfl 2026",
-                     "cars",
-                     "educational",
-                     "NHL",
-                     "World Cup",
-                     "meme",
-                     "tik tok"
-                  ],
-                  "categoryId": "24",
-                  "liveBroadcastContent": "none",
-                  "defaultLanguage": "en",
-                  "localized": {
-                     "title": "Flight Started Realizing He Might Be Getting RIPPED OFF In GTA 6!",
-                     "description": "CHECKOUT MY NEW SONG SO CATCHY !!!\nhttps://www.youtube.com/watch?v=w-1eOCbnlMA\n\n\nCheckout my stream https://www.twitch.tv/flight23white\n\n\nSUBSCRIBE to other channel here https://www.youtube.com/channel/UC_k0qgMNIW2VmTQKjFsbXDw\n\nSOCIAL MEDIA\n\nFollow me on twitter: https://twitter.com/Flight23White\nFollow my  instagram https://www.instagram.com/Flight23White_"
-                  },
-                  "defaultAudioLanguage": "en"
-               },
-               "contentDetails": {
-                  "duration": "PT2H22M23S",
-                  "dimension": "2d",
-                  "definition": "hd",
-                  "caption": "false",
-                  "licensedContent": true,
-                  "contentRating": {},
-                  "projection": "rectangular"
-               },
-               "statistics": {
-                  "viewCount": "82350",
-                  "likeCount": "974",
-                  "favoriteCount": "0",
-                  "commentCount": "112"
-               },
-               "Comments": [
-                  {
-                     "kind": "youtube#commentThread",
-                     "etag": "Mvh_MulOhNLdW-vOcA8jysH22D0",
-                     "id": "UgxUj3O12hFkcf1D_wd4AaABAg",
-                     "snippet": {
-                        "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
-                        "videoId": "N9JjBW35U3A",
-                        "topLevelComment": {
-                           "kind": "youtube#comment",
-                           "etag": "EpYlKcD0RIqs25MQ6mlB1TQj1FM",
-                           "id": "UgxUj3O12hFkcf1D_wd4AaABAg",
-                           "snippet": {
-                              "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
-                              "videoId": "N9JjBW35U3A",
-                              "textDisplay": "Real1's kno this a reupload. I woke up thinkin id watch this n seen it gone\ud83d\ude02",
-                              "textOriginal": "Real1's kno this a reupload. I woke up thinkin id watch this n seen it gone\ud83d\ude02",
-                              "authorDisplayName": "@zui-w8",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/6AFCyF-PvTS6Hbc7Mz4_qhxeQW59ONb4eq_jpm6K-uS3qPnE1vyNL9dLt-fP8ILimiVu4T1W=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@zui-w8",
-                              "authorChannelId": {
-                                 "value": "UCbYaewJeX4cppaN4dE2attQ"
-                              },
-                              "canRate": true,
-                              "viewerRating": "none",
-                              "likeCount": 92,
-                              "publishedAt": "2026-12-17T21:24:50Z",
-                              "updatedAt": "2026-12-17T21:24:50Z"
-                           }
-                        },
-                        "canReply": true,
-                        "totalReplyCount": 6,
-                        "isPublic": true
-                     }
-                  },
-                  {
-                     "kind": "youtube#commentThread",
-                     "etag": "KGacL1sOIkUzv3GpLU_M-e5rm8E",
-                     "id": "UgyQI67q8QQ1rq7ePm14AaABAg",
-                     "snippet": {
-                        "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
-                        "videoId": "N9JjBW35U3A",
-                        "topLevelComment": {
-                           "kind": "youtube#comment",
-                           "etag": "OXMLdCLdPzDEVporPLvMwGBziGE",
-                           "id": "UgyQI67q8QQ1rq7ePm14AaABAg",
-                           "snippet": {
-                              "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
-                              "videoId": "N9JjBW35U3A",
-                              "textDisplay": "Flight getting rage baited by lucia is frying me",
-                              "textOriginal": "Flight getting rage baited by lucia is frying me",
-                              "authorDisplayName": "@LinchordMburu",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/HqTU-ZvhQGLZh0vMS6kWuavMXmO-zOzP-lhQJQ_MnO7mUOD3n-g7qMr914LEUvDxctcLyreUsg=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@LinchordMburu",
-                              "authorChannelId": {
-                                 "value": "UCTTtNY3d6LOy02fBms0jtqg"
-                              },
-                              "canRate": true,
-                              "viewerRating": "none",
-                              "likeCount": 46,
-                              "publishedAt": "2026-12-17T22:25:44Z",
-                              "updatedAt": "2026-12-17T22:25:44Z",
-                              "imageUrl": "https://i.ytimg.com/c_exp/UgyQI67q8QQ1rq7ePm14AaABAg/IMGbSRUvljp2U_webp_animated_original_aspect_ratio.webp?sqp=CPink9kGGOCoAQ==&rs=AOn4CLCM72UxrzrTBb2ifYchWgdrvAfDCw"
-                           }
-                        },
-                        "canReply": true,
-                        "totalReplyCount": 5,
-                        "isPublic": true
-                     }
-                  }
-               ]
-            },
-            {
-               "kind": "youtube#video",
-               "etag": "vcoi38pI6BlE9H8c_ZuXjE1D4v0",
+               "etag": "z9lN78l5IEmzk0gM9-NOBKFnbrs",
                "id": "gXJTQWJiIeM",
                "snippet": {
                   "publishedAt": "2026-12-17T20:59:44Z",
@@ -254,22 +90,23 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "76646",
-                  "likeCount": "1468",
+                  "viewCount": "153938",
+                  "likeCount": "2214",
                   "favoriteCount": "0",
-                  "commentCount": "116"
+                  "commentCount": "178"
                },
+               "duration_s": 1538,
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "LPwrZhhj8bNwb1vRD_Cvfb1vFxk",
+                     "etag": "2tCNuIPzvsinKJKegCkMsWsUfb0",
                      "id": "UgyyGWMbnwc00XU7voV4AaABAg",
                      "snippet": {
                         "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
                         "videoId": "gXJTQWJiIeM",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "pNeJrwwrcASgsAJ4aWb1kfj0PDI",
+                           "etag": "b2cJxzkgllclVMV-_-m5dlvzZp8",
                            "id": "UgyyGWMbnwc00XU7voV4AaABAg",
                            "snippet": {
                               "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
@@ -284,26 +121,26 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 173,
+                              "likeCount": 304,
                               "publishedAt": "2026-12-17T21:05:16Z",
                               "updatedAt": "2026-12-17T21:05:16Z"
                            }
                         },
                         "canReply": true,
-                        "totalReplyCount": 7,
+                        "totalReplyCount": 11,
                         "isPublic": true
                      }
                   },
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "kDFIhYIM5QD1W1qpmy4u1N1sq4M",
+                     "etag": "WMz_tg9ZH3f7wn69klgsMkW0AZ4",
                      "id": "Ugw_slQ1O8RpU49eBTl4AaABAg",
                      "snippet": {
                         "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
                         "videoId": "gXJTQWJiIeM",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "vvjPmYAsSNL8r0jxxvboCowEuyc",
+                           "etag": "fm4i91P-FKWfXnhrTXPJIjhxlKs",
                            "id": "Ugw_slQ1O8RpU49eBTl4AaABAg",
                            "snippet": {
                               "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
@@ -318,13 +155,177 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 36,
+                              "likeCount": 131,
                               "publishedAt": "2026-12-17T23:18:51Z",
                               "updatedAt": "2026-12-17T23:18:51Z"
                            }
                         },
                         "canReply": true,
-                        "totalReplyCount": 1,
+                        "totalReplyCount": 2,
+                        "isPublic": true
+                     }
+                  }
+               ]
+            },
+            {
+               "kind": "youtube#video",
+               "etag": "Mur4pDiuY67lX45nHyomBwrIKRM",
+               "id": "9YnHURcrfGc",
+               "snippet": {
+                  "publishedAt": "2026-12-17T20:01:11Z",
+                  "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
+                  "title": "Watchu MEAN?! Reacting To Cash Reacting To ME Being a HOF Simp Artist!?",
+                  "description": "CHECKOUT MY NEW SONG SO CATCHY !!!\nhttps://www.youtube.com/watch?v=w-1eOCbnlMA\n\n\nCheckout my stream https://www.twitch.tv/flight23white\n\n\nSUBSCRIBE to other channel here https://www.youtube.com/channel/UC_k0qgMNIW2VmTQKjFsbXDw\n\nSOCIAL MEDIA\n\nFollow me on twitter: https://twitter.com/Flight23White\nFollow my  instagram https://www.instagram.com/Flight23White_",
+                  "thumbnails": {
+                     "default": {
+                        "url": "https://i.ytimg.com/vi/9YnHURcrfGc/default.jpg",
+                        "width": 120,
+                        "height": 90
+                     },
+                     "medium": {
+                        "url": "https://i.ytimg.com/vi/9YnHURcrfGc/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                     },
+                     "high": {
+                        "url": "https://i.ytimg.com/vi/9YnHURcrfGc/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                     },
+                     "standard": {
+                        "url": "https://i.ytimg.com/vi/9YnHURcrfGc/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                     },
+                     "maxres": {
+                        "url": "https://i.ytimg.com/vi/9YnHURcrfGc/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                     }
+                  },
+                  "channelTitle": "NotYourAverageFlight",
+                  "tags": [
+                     "BEST BUILD",
+                     "nba 2k",
+                     "basketball",
+                     "sports",
+                     "education",
+                     "IRL sports content",
+                     "music",
+                     "family freindly",
+                     "MLB",
+                     "compilations",
+                     "rage",
+                     "funny hilarious challenge",
+                     "Madden 25",
+                     "DBZ sparking ZERO",
+                     "College football",
+                     "GTA 6",
+                     "nba 2k26",
+                     "2k26 online",
+                     "2k26 park",
+                     "madden 26",
+                     "call of duty",
+                     "nba 2026",
+                     "nfl 2026",
+                     "cars",
+                     "educational",
+                     "NHL",
+                     "World Cup",
+                     "meme",
+                     "tik tok"
+                  ],
+                  "categoryId": "24",
+                  "liveBroadcastContent": "none",
+                  "defaultLanguage": "en",
+                  "localized": {
+                     "title": "Watchu MEAN?! Reacting To Cash Reacting To ME Being a HOF Simp Artist!?",
+                     "description": "CHECKOUT MY NEW SONG SO CATCHY !!!\nhttps://www.youtube.com/watch?v=w-1eOCbnlMA\n\n\nCheckout my stream https://www.twitch.tv/flight23white\n\n\nSUBSCRIBE to other channel here https://www.youtube.com/channel/UC_k0qgMNIW2VmTQKjFsbXDw\n\nSOCIAL MEDIA\n\nFollow me on twitter: https://twitter.com/Flight23White\nFollow my  instagram https://www.instagram.com/Flight23White_"
+                  },
+                  "defaultAudioLanguage": "en"
+               },
+               "contentDetails": {
+                  "duration": "PT23M41S",
+                  "dimension": "2d",
+                  "definition": "hd",
+                  "caption": "false",
+                  "licensedContent": true,
+                  "contentRating": {},
+                  "projection": "rectangular"
+               },
+               "statistics": {
+                  "viewCount": "241575",
+                  "likeCount": "5632",
+                  "favoriteCount": "0",
+                  "commentCount": "201"
+               },
+               "duration_s": 1421,
+               "Comments": [
+                  {
+                     "kind": "youtube#commentThread",
+                     "etag": "Zib4gPzefoU5gs2Kiz74DqZ0P_Q",
+                     "id": "Ugzd8RIxHUHlIBjyBwx4AaABAg",
+                     "snippet": {
+                        "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
+                        "videoId": "9YnHURcrfGc",
+                        "topLevelComment": {
+                           "kind": "youtube#comment",
+                           "etag": "x-iZzHOHP3RCQFAw5_eeXI_duwo",
+                           "id": "Ugzd8RIxHUHlIBjyBwx4AaABAg",
+                           "snippet": {
+                              "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
+                              "videoId": "9YnHURcrfGc",
+                              "textDisplay": "The Infinite money glitch still has yet to be patched \ud83d\udcb0",
+                              "textOriginal": "The Infinite money glitch still has yet to be patched \ud83d\udcb0",
+                              "authorDisplayName": "@LjEra21",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/6mhc2MQ23VL06oHaKxQfpGVKc1LdRkG4MGwFKVyeWQkYmK0vobWolKsiLmpTMy6e_tUPG9V5Ow=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@LjEra21",
+                              "authorChannelId": {
+                                 "value": "UCOcNdAgtIHfiHd0oT6Sc5MA"
+                              },
+                              "canRate": true,
+                              "viewerRating": "none",
+                              "likeCount": 1011,
+                              "publishedAt": "2026-12-17T20:06:38Z",
+                              "updatedAt": "2026-12-17T20:06:38Z"
+                           }
+                        },
+                        "canReply": true,
+                        "totalReplyCount": 3,
+                        "isPublic": true
+                     }
+                  },
+                  {
+                     "kind": "youtube#commentThread",
+                     "etag": "mV_aaNN1v_b5jy9U8jhOUCg8O40",
+                     "id": "UgxiQZ9cOy5Hi9YuY7B4AaABAg",
+                     "snippet": {
+                        "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
+                        "videoId": "9YnHURcrfGc",
+                        "topLevelComment": {
+                           "kind": "youtube#comment",
+                           "etag": "uT1wP01DnlnMjOXEAQiECiWa7_8",
+                           "id": "UgxiQZ9cOy5Hi9YuY7B4AaABAg",
+                           "snippet": {
+                              "channelId": "UCoGIPQ7M4NWai7LRgRhaSOg",
+                              "videoId": "9YnHURcrfGc",
+                              "textDisplay": "W money glitch \ud83d\ude02",
+                              "textOriginal": "W money glitch \ud83d\ude02",
+                              "authorDisplayName": "@xmakaveli",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/X6RHYwJWF5Frcpna3rSzm-Fv7tE596fzMZ8pP91NN7qqoHKjPQdpkW8i5j1MgL7ZdbUF69gTAw=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@xmakaveli",
+                              "authorChannelId": {
+                                 "value": "UCj12pzmrrGpniEMjNdvycIQ"
+                              },
+                              "canRate": true,
+                              "viewerRating": "none",
+                              "likeCount": 840,
+                              "publishedAt": "2026-12-17T20:01:54Z",
+                              "updatedAt": "2026-12-17T20:01:54Z"
+                           }
+                        },
+                        "canReply": true,
+                        "totalReplyCount": 6,
                         "isPublic": true
                      }
                   }
@@ -337,7 +338,141 @@
          "Videos": [
             {
                "kind": "youtube#video",
-               "etag": "sLCMVbXrv-PRJHEFiH2grNBZans",
+               "etag": "3yOddZ071ND_v_gFQ6EmZDGnPX4",
+               "id": "1_0rdAYfhs0",
+               "snippet": {
+                  "publishedAt": "2026-12-19T01:53:35Z",
+                  "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
+                  "title": "POV: the favorite player VS the other teammates \ud83d\ude2d #marlon #mar3lg #twitchclips #shorts",
+                  "description": "",
+                  "thumbnails": {
+                     "default": {
+                        "url": "https://i.ytimg.com/vi/1_0rdAYfhs0/default.jpg",
+                        "width": 120,
+                        "height": 90
+                     },
+                     "medium": {
+                        "url": "https://i.ytimg.com/vi/1_0rdAYfhs0/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                     },
+                     "high": {
+                        "url": "https://i.ytimg.com/vi/1_0rdAYfhs0/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                     },
+                     "standard": {
+                        "url": "https://i.ytimg.com/vi/1_0rdAYfhs0/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                     },
+                     "maxres": {
+                        "url": "https://i.ytimg.com/vi/1_0rdAYfhs0/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                     }
+                  },
+                  "channelTitle": "Marlon",
+                  "categoryId": "24",
+                  "liveBroadcastContent": "none",
+                  "defaultLanguage": "en",
+                  "localized": {
+                     "title": "POV: the favorite player VS the other teammates \ud83d\ude2d #marlon #mar3lg #twitchclips #shorts",
+                     "description": ""
+                  },
+                  "defaultAudioLanguage": "en"
+               },
+               "contentDetails": {
+                  "duration": "PT23S",
+                  "dimension": "2d",
+                  "definition": "hd",
+                  "caption": "false",
+                  "licensedContent": true,
+                  "contentRating": {},
+                  "projection": "rectangular"
+               },
+               "statistics": {
+                  "viewCount": "7568",
+                  "likeCount": "555",
+                  "favoriteCount": "0",
+                  "commentCount": "4"
+               },
+               "duration_s": 23,
+               "Comments": [
+                  {
+                     "kind": "youtube#commentThread",
+                     "etag": "aPffywxV1laGk1M7B_wXGqU-T7s",
+                     "id": "UgxIFNtv-uhCTaboQNl4AaABAg",
+                     "snippet": {
+                        "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
+                        "videoId": "1_0rdAYfhs0",
+                        "topLevelComment": {
+                           "kind": "youtube#comment",
+                           "etag": "E5OoBPZSpRiTqqxlGS_piO7Y0t4",
+                           "id": "UgxIFNtv-uhCTaboQNl4AaABAg",
+                           "snippet": {
+                              "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
+                              "videoId": "1_0rdAYfhs0",
+                              "textDisplay": "The humility in this video is what made me stay till the end",
+                              "textOriginal": "The humility in this video is what made me stay till the end",
+                              "authorDisplayName": "@DestinyRain-p3j",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/PpTfO4E2mVuWQTbAWzAUFbckWuy7R0-wgCM3p3bG6kYXr_F6Ewta5_X-ykNm8J7UA1V0PZzMUg=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@DestinyRain-p3j",
+                              "authorChannelId": {
+                                 "value": "UCMASqFgakDxryeol8zUjBgw"
+                              },
+                              "canRate": true,
+                              "viewerRating": "none",
+                              "likeCount": 22,
+                              "publishedAt": "2026-12-19T02:09:44Z",
+                              "updatedAt": "2026-12-19T02:09:44Z"
+                           }
+                        },
+                        "canReply": true,
+                        "totalReplyCount": 0,
+                        "isPublic": true
+                     }
+                  },
+                  {
+                     "kind": "youtube#commentThread",
+                     "etag": "bWtRX5dEzBM5HjFv35r_BX3fnQU",
+                     "id": "UgwT4djuhYvxZhnwT4B4AaABAg",
+                     "snippet": {
+                        "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
+                        "videoId": "1_0rdAYfhs0",
+                        "topLevelComment": {
+                           "kind": "youtube#comment",
+                           "etag": "6kn6e9RflNi7rHPk42LtXbMut_s",
+                           "id": "UgwT4djuhYvxZhnwT4B4AaABAg",
+                           "snippet": {
+                              "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
+                              "videoId": "1_0rdAYfhs0",
+                              "textDisplay": "True",
+                              "textOriginal": "True",
+                              "authorDisplayName": "@NDNXTUP",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/fitdCpXVYZAIDwsMxGNKvhj_mD4wa62ImpgjEjJyexA0F_zHjKI9KxTkwdws_KOS5D-ij4Ldtw=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@NDNXTUP",
+                              "authorChannelId": {
+                                 "value": "UC44CSafJKnaMSEr_iAdpjhg"
+                              },
+                              "canRate": true,
+                              "viewerRating": "none",
+                              "likeCount": 3,
+                              "publishedAt": "2026-12-19T02:50:33Z",
+                              "updatedAt": "2026-12-19T02:50:33Z",
+                              "imageUrl": "https://i.ytimg.com/c_exp/UgwT4djuhYvxZhnwT4B4AaABAg/IMM5VkjYueYD4_webp_animated_original_aspect_ratio.webp?sqp=CKXzl9kGGOCoAQ==&rs=AOn4CLBTSpPBvyrpyIl5NTKTxoCHGY5rOA"
+                           }
+                        },
+                        "canReply": true,
+                        "totalReplyCount": 0,
+                        "isPublic": true
+                     }
+                  }
+               ]
+            },
+            {
+               "kind": "youtube#video",
+               "etag": "oSZlOlxj6QlKCYG4IBYjwRSH9C8",
                "id": "VfhNiwIjtxk",
                "snippet": {
                   "publishedAt": "2026-12-18T05:03:52Z",
@@ -391,22 +526,23 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "11077",
-                  "likeCount": "325",
+                  "viewCount": "102030",
+                  "likeCount": "1532",
                   "favoriteCount": "0",
-                  "commentCount": "11"
+                  "commentCount": "23"
                },
+               "duration_s": 30,
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "nYzgOWo-3jvhiYXqbZgEGUqTUH0",
+                     "etag": "QwJfHk63T-XmGMMkYHD93Rwfj2E",
                      "id": "UgwcIpUCiW151TT1EX54AaABAg",
                      "snippet": {
                         "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
                         "videoId": "VfhNiwIjtxk",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "bpWmhi34qdN1DnI69hWc5hdJaMo",
+                           "etag": "ntxfAronF0unaHXmPqODbI1nx_E",
                            "id": "UgwcIpUCiW151TT1EX54AaABAg",
                            "snippet": {
                               "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
@@ -421,27 +557,27 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 3,
+                              "likeCount": 10,
                               "publishedAt": "2026-12-18T05:08:14Z",
                               "updatedAt": "2026-12-18T05:08:14Z",
-                              "imageUrl": "https://i.ytimg.com/c_exp/UgwcIpUCiW151TT1EX54AaABAg/IMX2lokSjfa7Q_webp_animated_original_aspect_ratio.webp?sqp=CKG4k9kGGOCoAQ==&rs=AOn4CLAwZ6k8FC5HtvKU2vix69uIdSIRFw"
+                              "imageUrl": "https://i.ytimg.com/c_exp/UgwcIpUCiW151TT1EX54AaABAg/IMX2lokSjfa7Q_webp_animated_original_aspect_ratio.webp?sqp=CMGyl9kGGOCoAQ==&rs=AOn4CLC8Ss7eggJnHYrcBv1vK81Gl4rsUA"
                            }
                         },
                         "canReply": true,
-                        "totalReplyCount": 2,
+                        "totalReplyCount": 3,
                         "isPublic": true
                      }
                   },
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "8diTMKhlom4qHf0PMU2k1cJXIBI",
+                     "etag": "d3qVWUED3mlg83hE_nZ1dPTzB3s",
                      "id": "UgybVA5HavbBjXlDI6N4AaABAg",
                      "snippet": {
                         "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
                         "videoId": "VfhNiwIjtxk",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "JxsyEH8AsMr2vliD2IQ42QoDFtg",
+                           "etag": "eLgLMfbOiaVogcVFeqQIr1VKpek",
                            "id": "UgybVA5HavbBjXlDI6N4AaABAg",
                            "snippet": {
                               "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
@@ -456,142 +592,9 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 0,
+                              "likeCount": 3,
                               "publishedAt": "2026-12-18T07:43:50Z",
                               "updatedAt": "2026-12-18T07:43:50Z"
-                           }
-                        },
-                        "canReply": true,
-                        "totalReplyCount": 0,
-                        "isPublic": true
-                     }
-                  }
-               ]
-            },
-            {
-               "kind": "youtube#video",
-               "etag": "P7tQRoIwiAIxCuML6juWhLd0Lr8",
-               "id": "Rnk1cgpZviY",
-               "snippet": {
-                  "publishedAt": "2026-12-18T04:58:46Z",
-                  "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
-                  "title": "Marlon and Ron beat the hardest reverse audio... \ud83d\ude33 #marlon #mar3lg #twitchclips #shorts",
-                  "description": "",
-                  "thumbnails": {
-                     "default": {
-                        "url": "https://i.ytimg.com/vi/Rnk1cgpZviY/default.jpg",
-                        "width": 120,
-                        "height": 90
-                     },
-                     "medium": {
-                        "url": "https://i.ytimg.com/vi/Rnk1cgpZviY/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                     },
-                     "high": {
-                        "url": "https://i.ytimg.com/vi/Rnk1cgpZviY/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                     },
-                     "standard": {
-                        "url": "https://i.ytimg.com/vi/Rnk1cgpZviY/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                     },
-                     "maxres": {
-                        "url": "https://i.ytimg.com/vi/Rnk1cgpZviY/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                     }
-                  },
-                  "channelTitle": "Marlon",
-                  "categoryId": "24",
-                  "liveBroadcastContent": "none",
-                  "defaultLanguage": "en",
-                  "localized": {
-                     "title": "Marlon and Ron beat the hardest reverse audio... \ud83d\ude33 #marlon #mar3lg #twitchclips #shorts",
-                     "description": ""
-                  },
-                  "defaultAudioLanguage": "en"
-               },
-               "contentDetails": {
-                  "duration": "PT28S",
-                  "dimension": "2d",
-                  "definition": "hd",
-                  "caption": "false",
-                  "licensedContent": true,
-                  "contentRating": {},
-                  "projection": "rectangular"
-               },
-               "statistics": {
-                  "viewCount": "2567",
-                  "likeCount": "122",
-                  "favoriteCount": "0",
-                  "commentCount": "8"
-               },
-               "Comments": [
-                  {
-                     "kind": "youtube#commentThread",
-                     "etag": "sUiP8cljLUGQpWdGtFXpac2SCEo",
-                     "id": "UgwHdqbKawrGfEL8xeh4AaABAg",
-                     "snippet": {
-                        "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
-                        "videoId": "Rnk1cgpZviY",
-                        "topLevelComment": {
-                           "kind": "youtube#comment",
-                           "etag": "7stD1y_cMUSeJ8p8XkJrKkvpiHk",
-                           "id": "UgwHdqbKawrGfEL8xeh4AaABAg",
-                           "snippet": {
-                              "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
-                              "videoId": "Rnk1cgpZviY",
-                              "textDisplay": "Pls mar",
-                              "textOriginal": "Pls mar",
-                              "authorDisplayName": "@AnthonyMarlowe-s8c",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/KJX9V91Brrw9e4VQ7F9oUTqN5IQIKyUKxOUFlmjH64WRSRkKs6smrYdOPmsmUpFAn8c7M6m0NA=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@AnthonyMarlowe-s8c",
-                              "authorChannelId": {
-                                 "value": "UCsQIQAQacMlPWV4KC3V9Mjg"
-                              },
-                              "canRate": true,
-                              "viewerRating": "none",
-                              "likeCount": 1,
-                              "publishedAt": "2026-12-18T06:17:35Z",
-                              "updatedAt": "2026-12-18T06:17:35Z"
-                           }
-                        },
-                        "canReply": true,
-                        "totalReplyCount": 0,
-                        "isPublic": true
-                     }
-                  },
-                  {
-                     "kind": "youtube#commentThread",
-                     "etag": "FyVXSoDbtAWq9rgzXkbhtRrmOSc",
-                     "id": "Ugy9HXnoIOzPRsMVbxF4AaABAg",
-                     "snippet": {
-                        "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
-                        "videoId": "Rnk1cgpZviY",
-                        "topLevelComment": {
-                           "kind": "youtube#comment",
-                           "etag": "8i8cN8GFekbX38t8Mv1qrNTBInA",
-                           "id": "Ugy9HXnoIOzPRsMVbxF4AaABAg",
-                           "snippet": {
-                              "channelId": "UC7RNjS5nGShmMSuMcVgUyjQ",
-                              "videoId": "Rnk1cgpZviY",
-                              "textDisplay": "lol",
-                              "textOriginal": "lol",
-                              "authorDisplayName": "@andresbernal4823",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_n7RRQpp5xVH3mnhbrzIK2Mthm6A0Q6PAIK08Rtl0lMk1k=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@andresbernal4823",
-                              "authorChannelId": {
-                                 "value": "UCyH1-1YNDDwsCN_4PBh15og"
-                              },
-                              "canRate": true,
-                              "viewerRating": "none",
-                              "likeCount": 2,
-                              "publishedAt": "2026-12-18T05:07:51Z",
-                              "updatedAt": "2026-12-18T05:07:51Z",
-                              "imageUrl": "https://i.ytimg.com/c_exp/Ugy9HXnoIOzPRsMVbxF4AaABAg/IMNP9_2hWGVwQ_webp_animated_original_aspect_ratio.webp?sqp=CJ37ktkGGOCoAQ==&rs=AOn4CLBThkCKpw1-lEwb_MBFsWfgA9A-tA"
                            }
                         },
                         "canReply": true,
@@ -608,114 +611,38 @@
          "Videos": [
             {
                "kind": "youtube#video",
-               "etag": "73I4yLHlS15rnKsFVcCwgHszelQ",
-               "id": "LZEDt3dFEs8",
+               "etag": "A33iFuNggqPuxuyGp0vHe0Kb-p0",
+               "id": "_nGT4KSa1sQ",
                "snippet": {
-                  "publishedAt": "2026-12-16T09:54:55Z",
+                  "publishedAt": "2026-12-18T17:38:15Z",
                   "channelId": "UCWsDFcIhY2DBi3GB5uykGXA",
-                  "title": "irl stream in Hong Kong \ud83c\udded\ud83c\uddf0 (English Subtitles)",
-                  "description": "BALUN: https://balun.com/\ntts donations here/ https://streamlabs.com/ishowspeed\n\nFOLLOW ME \ud83d\udc40  http://link.me/ishowspeed\nMERCH \ud83d\udc55 -  https://speed.store/\nMEMBERSHIPS \u2705  - https://www.youtube.com/c/IShowSpeed/join\n\nfor donations tts/ Media Request here  \nhttps://streamlabs.com/ishowspeed/tip\n\nIG: https://www.instagram.com/ishowspeed?igsh=MXNveXVucWZyZGsyaA==\nX: https://x.com/ishowspeedsui?s=21\nSnap : https://snapchat.com/t/IeuoJ50Y\nDiscord: https://discord.gg/ishowspeed\n\nJOIN MY OTHER CHANNELS\nYT Live speedy: https://youtube.com/@livespeedy?si=Sd4QiWsrk-iGX7fL\nYT Speedy Boykins: https://youtube.com/@speedyboykins7869?si=0jMDTQQsEUJXsr32\nYT Speeduniverse : https://youtube.com/@SpeedUniverse?si=XUMYeIWoUY4TIjFl",
+                  "title": "NOW LIVE IN THE USA! SHOP NOW!!",
+                  "description": "shop now: https://www.gopuff.com/sf/ishowspeed-balun-speedy-01/SuinYB\n\ntts donations here/ https://streamlabs.com/ishowspeed\n\nFOLLOW ME \ud83d\udc40  http://link.me/ishowspeed\nMERCH \ud83d\udc55 -  https://speed.store/\nMEMBERSHIPS \u2705  - https://www.youtube.com/c/IShowSpeed/join\n\nfor donations tts/ Media Request here  \nhttps://streamlabs.com/ishowspeed/tip\n\nIG: https://www.instagram.com/ishowspeed?igsh=MXNveXVucWZyZGsyaA==\nX: https://x.com/ishowspeedsui?s=21\nSnap : https://snapchat.com/t/IeuoJ50Y\nDiscord: https://discord.gg/ishowspeed\n\nJOIN MY OTHER CHANNELS\nYT Live speedy: https://youtube.com/@livespeedy?si=Sd4QiWsrk-iGX7fL\nYT Speedy Boykins: https://youtube.com/@speedyboykins7869?si=0jMDTQQsEUJXsr32\nYT Speeduniverse : https://youtube.com/@speeduniverse?si=XUMYeIWoUY4TIjFl",
                   "thumbnails": {
                      "default": {
-                        "url": "https://i.ytimg.com/vi/LZEDt3dFEs8/default.jpg?v=6b24b194",
+                        "url": "https://i.ytimg.com/vi/_nGT4KSa1sQ/default.jpg",
                         "width": 120,
                         "height": 90
                      },
                      "medium": {
-                        "url": "https://i.ytimg.com/vi/LZEDt3dFEs8/mqdefault.jpg?v=6b24b194",
+                        "url": "https://i.ytimg.com/vi/_nGT4KSa1sQ/mqdefault.jpg",
                         "width": 320,
                         "height": 180
                      },
                      "high": {
-                        "url": "https://i.ytimg.com/vi/LZEDt3dFEs8/hqdefault.jpg?v=6b24b194",
+                        "url": "https://i.ytimg.com/vi/_nGT4KSa1sQ/hqdefault.jpg",
                         "width": 480,
                         "height": 360
                      },
                      "standard": {
-                        "url": "https://i.ytimg.com/vi/LZEDt3dFEs8/sddefault.jpg?v=6b24b194",
+                        "url": "https://i.ytimg.com/vi/_nGT4KSa1sQ/sddefault.jpg",
                         "width": 640,
                         "height": 480
                      },
                      "maxres": {
-                        "url": "https://i.ytimg.com/vi/LZEDt3dFEs8/maxresdefault.jpg?v=6b24b194",
+                        "url": "https://i.ytimg.com/vi/_nGT4KSa1sQ/maxresdefault.jpg",
                         "width": 1280,
                         "height": 720
-                     },
-                     "fhd": {
-                        "url": "https://i.ytimg.com/vi/LZEDt3dFEs8/fhddefault.jpg?v=6b24b194",
-                        "width": 1920,
-                        "height": 1080
-                     }
-                  },
-                  "channelTitle": "IShowSpeed",
-                  "tags": [
-                     "ishowspeed"
-                  ],
-                  "categoryId": "20",
-                  "liveBroadcastContent": "live",
-                  "defaultLanguage": "en",
-                  "localized": {
-                     "title": "irl stream in Hong Kong \ud83c\udded\ud83c\uddf0 (English Subtitles)",
-                     "description": "BALUN: https://balun.com/\ntts donations here/ https://streamlabs.com/ishowspeed\n\nFOLLOW ME \ud83d\udc40  http://link.me/ishowspeed\nMERCH \ud83d\udc55 -  https://speed.store/\nMEMBERSHIPS \u2705  - https://www.youtube.com/c/IShowSpeed/join\n\nfor donations tts/ Media Request here  \nhttps://streamlabs.com/ishowspeed/tip\n\nIG: https://www.instagram.com/ishowspeed?igsh=MXNveXVucWZyZGsyaA==\nX: https://x.com/ishowspeedsui?s=21\nSnap : https://snapchat.com/t/IeuoJ50Y\nDiscord: https://discord.gg/ishowspeed\n\nJOIN MY OTHER CHANNELS\nYT Live speedy: https://youtube.com/@livespeedy?si=Sd4QiWsrk-iGX7fL\nYT Speedy Boykins: https://youtube.com/@speedyboykins7869?si=0jMDTQQsEUJXsr32\nYT Speeduniverse : https://youtube.com/@SpeedUniverse?si=XUMYeIWoUY4TIjFl"
-                  },
-                  "defaultAudioLanguage": "en"
-               },
-               "contentDetails": {
-                  "duration": "P0D",
-                  "dimension": "2d",
-                  "definition": "sd",
-                  "caption": "false",
-                  "licensedContent": true,
-                  "contentRating": {},
-                  "projection": "rectangular"
-               },
-               "statistics": {
-                  "viewCount": "2080355",
-                  "likeCount": "47853",
-                  "favoriteCount": "0",
-                  "commentCount": "0"
-               },
-               "Comments": []
-            },
-            {
-               "kind": "youtube#video",
-               "etag": "e9HiKq4RMCVco_Juyt-xnTZX76E",
-               "id": "xTBW50s9SxM",
-               "snippet": {
-                  "publishedAt": "2026-12-16T13:48:51Z",
-                  "channelId": "UCWsDFcIhY2DBi3GB5uykGXA",
-                  "title": "irl stream in China \ud83c\udde8\ud83c\uddf3 CHONGQING CYBER CITY (English Subtitles)",
-                  "description": "tts donations here/ https://streamlabs.com/ishowspeed\n\nFOLLOW ME \ud83d\udc40  http://link.me/ishowspeed\nMERCH \ud83d\udc55 -  https://speed.store/\nMEMBERSHIPS \u2705  - https://www.youtube.com/c/IShowSpeed/join\n\nfor donations tts/ Media Request here  \nhttps://streamlabs.com/ishowspeed/tip\n\nIG: https://www.instagram.com/ishowspeed?igsh=MXNveXVucWZyZGsyaA==\nX: https://x.com/ishowspeedsui?s=21\nSnap : https://snapchat.com/t/IeuoJ50Y\nDiscord: https://discord.gg/ishowspeed\n\nJOIN MY OTHER CHANNELS\nYT Live speedy: https://youtube.com/@LiveSpeedy?si=Sd4QiWsrk-iGX7fL\nYT Speedy Boykins: https://youtube.com/@speedyboykins7869?si=0jMDTQQsEUJXsr32\nYT Speeduniverse : https://youtube.com/@SpeedUniverse?si=XUMYeIWoUY4TIjFl",
-                  "thumbnails": {
-                     "default": {
-                        "url": "https://i.ytimg.com/vi/xTBW50s9SxM/default.jpg",
-                        "width": 120,
-                        "height": 90
-                     },
-                     "medium": {
-                        "url": "https://i.ytimg.com/vi/xTBW50s9SxM/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                     },
-                     "high": {
-                        "url": "https://i.ytimg.com/vi/xTBW50s9SxM/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                     },
-                     "standard": {
-                        "url": "https://i.ytimg.com/vi/xTBW50s9SxM/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                     },
-                     "maxres": {
-                        "url": "https://i.ytimg.com/vi/xTBW50s9SxM/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                     },
-                     "fhd": {
-                        "url": "https://i.ytimg.com/vi/xTBW50s9SxM/fhddefault.jpg",
-                        "width": 1920,
-                        "height": 1080
                      }
                   },
                   "channelTitle": "IShowSpeed",
@@ -726,93 +653,93 @@
                   "liveBroadcastContent": "none",
                   "defaultLanguage": "en",
                   "localized": {
-                     "title": "irl stream in China \ud83c\udde8\ud83c\uddf3 CHONGQING CYBER CITY (English Subtitles)",
-                     "description": "tts donations here/ https://streamlabs.com/ishowspeed\n\nFOLLOW ME \ud83d\udc40  http://link.me/ishowspeed\nMERCH \ud83d\udc55 -  https://speed.store/\nMEMBERSHIPS \u2705  - https://www.youtube.com/c/IShowSpeed/join\n\nfor donations tts/ Media Request here  \nhttps://streamlabs.com/ishowspeed/tip\n\nIG: https://www.instagram.com/ishowspeed?igsh=MXNveXVucWZyZGsyaA==\nX: https://x.com/ishowspeedsui?s=21\nSnap : https://snapchat.com/t/IeuoJ50Y\nDiscord: https://discord.gg/ishowspeed\n\nJOIN MY OTHER CHANNELS\nYT Live speedy: https://youtube.com/@LiveSpeedy?si=Sd4QiWsrk-iGX7fL\nYT Speedy Boykins: https://youtube.com/@speedyboykins7869?si=0jMDTQQsEUJXsr32\nYT Speeduniverse : https://youtube.com/@SpeedUniverse?si=XUMYeIWoUY4TIjFl"
+                     "title": "NOW LIVE IN THE USA! SHOP NOW!!",
+                     "description": "shop now: https://www.gopuff.com/sf/ishowspeed-balun-speedy-01/SuinYB\n\ntts donations here/ https://streamlabs.com/ishowspeed\n\nFOLLOW ME \ud83d\udc40  http://link.me/ishowspeed\nMERCH \ud83d\udc55 -  https://speed.store/\nMEMBERSHIPS \u2705  - https://www.youtube.com/c/IShowSpeed/join\n\nfor donations tts/ Media Request here  \nhttps://streamlabs.com/ishowspeed/tip\n\nIG: https://www.instagram.com/ishowspeed?igsh=MXNveXVucWZyZGsyaA==\nX: https://x.com/ishowspeedsui?s=21\nSnap : https://snapchat.com/t/IeuoJ50Y\nDiscord: https://discord.gg/ishowspeed\n\nJOIN MY OTHER CHANNELS\nYT Live speedy: https://youtube.com/@livespeedy?si=Sd4QiWsrk-iGX7fL\nYT Speedy Boykins: https://youtube.com/@speedyboykins7869?si=0jMDTQQsEUJXsr32\nYT Speeduniverse : https://youtube.com/@speeduniverse?si=XUMYeIWoUY4TIjFl"
                   },
                   "defaultAudioLanguage": "en"
                },
                "contentDetails": {
-                  "duration": "PT6H56S",
+                  "duration": "PT13S",
                   "dimension": "2d",
                   "definition": "hd",
-                  "caption": "true",
+                  "caption": "false",
                   "licensedContent": true,
                   "contentRating": {},
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "6295978",
-                  "likeCount": "81864",
+                  "viewCount": "307835",
+                  "likeCount": "11368",
                   "favoriteCount": "0",
-                  "commentCount": "1360"
+                  "commentCount": "616"
                },
+               "duration_s": 13,
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "xnWzy61Zak8bxhX_FT-lX-ZjuEU",
-                     "id": "Ugwtup26E5T3tOmfQwl4AaABAg",
+                     "etag": "NpCfmO-L1mFLPuDI9RYfbOT2cdM",
+                     "id": "UgzzS-KdkKc8aWGJ9lF4AaABAg",
                      "snippet": {
                         "channelId": "UCWsDFcIhY2DBi3GB5uykGXA",
-                        "videoId": "xTBW50s9SxM",
+                        "videoId": "_nGT4KSa1sQ",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "HUoG77MHtOtbCw9ymuKpFORm2o8",
-                           "id": "Ugwtup26E5T3tOmfQwl4AaABAg",
+                           "etag": "poVwP3V4zlkyj4Ku8-BNIUp0stw",
+                           "id": "UgzzS-KdkKc8aWGJ9lF4AaABAg",
                            "snippet": {
                               "channelId": "UCWsDFcIhY2DBi3GB5uykGXA",
-                              "videoId": "xTBW50s9SxM",
-                              "textDisplay": "nobody talks about slipz having to match speed\u2019s stamina in a city built entirely on stairs while carrying all that gear \ud83d\ude2d.",
-                              "textOriginal": "nobody talks about slipz having to match speed\u2019s stamina in a city built entirely on stairs while carrying all that gear \ud83d\ude2d.",
-                              "authorDisplayName": "@Aeron-CR7",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/tEkZNbpxPJeQMT7UtcvZljYjMzTAf25W34M0KwI8mCxCjpMyaupp9YRjaPIVIAuuXIPwYDqb=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@Aeron-CR7",
+                              "videoId": "_nGT4KSa1sQ",
+                              "textDisplay": "Bro\u2019s journey has more seasons than a Netflix series\ud83d\ude2d",
+                              "textOriginal": "Bro\u2019s journey has more seasons than a Netflix series\ud83d\ude2d",
+                              "authorDisplayName": "@noviyasmita",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/52gyXd6VgkJ2w0Bz7Kw53HnWhHrFppSSmOtSQ-Aa4qFE4-IhWCNihKeGtU-Jo5RJX0aotcizkjM=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@noviyasmita",
                               "authorChannelId": {
-                                 "value": "UC7VWWHWd4N0Y3ZimVcN7WOg"
+                                 "value": "UCN2UwH73K7lgGEaAbvS1Ydg"
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 1116,
-                              "publishedAt": "2026-12-16T13:32:26Z",
-                              "updatedAt": "2026-12-16T13:32:26Z",
-                              "imageUrl": "https://i.ytimg.com/c_exp/Ugwtup26E5T3tOmfQwl4AaABAg/IMFayRE3I1mrk_webp_animated_original_aspect_ratio.webp?sqp=CLCsk9kGGOCoAQ==&rs=AOn4CLAZInYcA3LamyqGwVzvkSBTDFyxRQ"
+                              "likeCount": 481,
+                              "publishedAt": "2026-12-18T17:42:35Z",
+                              "updatedAt": "2026-12-18T17:42:35Z"
                            }
                         },
                         "canReply": true,
-                        "totalReplyCount": 23,
+                        "totalReplyCount": 3,
                         "isPublic": true
                      }
                   },
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "VriiHDqyNql3QpUVEQH6_FyDoII",
-                     "id": "Ugwdj0H-wuAIF0RQOrl4AaABAg",
+                     "etag": "YDdFOzIqg01pXXHRXWUHY_aNMdk",
+                     "id": "UgyvUpuM3gCmEPihGr14AaABAg",
                      "snippet": {
                         "channelId": "UCWsDFcIhY2DBi3GB5uykGXA",
-                        "videoId": "xTBW50s9SxM",
+                        "videoId": "_nGT4KSa1sQ",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "l1wc0vjfuLMSxVn-48xWZs49rJg",
-                           "id": "Ugwdj0H-wuAIF0RQOrl4AaABAg",
+                           "etag": "Rk-L3B5KUITgA0F6ikrzZ6HCgMA",
+                           "id": "UgyvUpuM3gCmEPihGr14AaABAg",
                            "snippet": {
                               "channelId": "UCWsDFcIhY2DBi3GB5uykGXA",
-                              "videoId": "xTBW50s9SxM",
-                              "textDisplay": "Slipz lowkey the goat for running with all that gear without messing up, truly impressive \ud83d\udd25\ud83d\udc10",
-                              "textOriginal": "Slipz lowkey the goat for running with all that gear without messing up, truly impressive \ud83d\udd25\ud83d\udc10",
-                              "authorDisplayName": "@BlockRantOfficial",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/lkGgop7BetlPAsz0hcf16-T8oc8Ontv10Up-BUAMa6qhGCtUQkIQNWOqJiKjGY-r2_JXxX0W0hI=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@BlockRantOfficial",
+                              "videoId": "_nGT4KSa1sQ",
+                              "textDisplay": "Bro went from getting roasted in the chat to dropping shoes worldwide. If that\u2019s not a glow up, I don\u2019t know what is \ud83d\ude2d\ud83d\udd25",
+                              "textOriginal": "Bro went from getting roasted in the chat to dropping shoes worldwide. If that\u2019s not a glow up, I don\u2019t know what is \ud83d\ude2d\ud83d\udd25",
+                              "authorDisplayName": "@miachucea",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nn_gfmkVOesEgb6oab6LW5iSakSmlP6V8cyoGqatnK1rD75MmkpgLpVlllyAIAGhvexQ=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@miachucea",
                               "authorChannelId": {
-                                 "value": "UCgkGPf4RElIOZLEpCb9roiA"
+                                 "value": "UC6tAM00LuSZ2FJIKPRZnEug"
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 851,
-                              "publishedAt": "2026-12-16T13:32:35Z",
-                              "updatedAt": "2026-12-16T13:38:17Z"
+                              "likeCount": 549,
+                              "publishedAt": "2026-12-18T18:49:40Z",
+                              "updatedAt": "2026-12-18T18:49:40Z"
                            }
                         },
                         "canReply": true,
-                        "totalReplyCount": 18,
+                        "totalReplyCount": 5,
                         "isPublic": true
                      }
                   }
@@ -825,181 +752,7 @@
          "Videos": [
             {
                "kind": "youtube#video",
-               "etag": "45sNKUk7Yn3YPIDT26RDoe7COMM",
-               "id": "llDsUXrIqO8",
-               "snippet": {
-                  "publishedAt": "2026-12-18T03:58:18Z",
-                  "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
-                  "title": "CORE HOUSE CHRISTMAS (ft. FaZe Rug)",
-                  "description": "0:00 Song Guessing Game\n6:21 Football Throwing Game\n13:53 Wrapping Foot Game\n16:07 Reverse Voice Game\n44:02 In The Box Game\n55:58 Ping Pong Game\n1:01:32 Basketball Shooting Game\n1:17:08 1V1 Bluffing Final\n\n\u25ba Subscribe to the Channel! @StableRonaldoLive \n\ud83d\udd34 twitch: https://www.twitch.tv/StableRonaldo\n\u25b6\ufe0f twitter: https://www.twitter.com/StableRonaldo\u200b\u200b\u200b\n\ud83d\udcf8 instagram: https://www.instagram.com/stableronaldo\n\u25ba Subscribe to the Car Channel! @TheStableYT \n\u25ba Subscribe to the More Channel! @StableRonaIdoMore \n\ud83d\udce5 send me stuff: po box 2459 Van Nuys CA 91404\n\n\u25ba Channel Manager/Editor:\nhttps://twitter.com/SiggyGG",
-                  "thumbnails": {
-                     "default": {
-                        "url": "https://i.ytimg.com/vi/llDsUXrIqO8/default.jpg",
-                        "width": 120,
-                        "height": 90
-                     },
-                     "medium": {
-                        "url": "https://i.ytimg.com/vi/llDsUXrIqO8/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                     },
-                     "high": {
-                        "url": "https://i.ytimg.com/vi/llDsUXrIqO8/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                     },
-                     "standard": {
-                        "url": "https://i.ytimg.com/vi/llDsUXrIqO8/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                     },
-                     "maxres": {
-                        "url": "https://i.ytimg.com/vi/llDsUXrIqO8/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                     }
-                  },
-                  "channelTitle": "Stable Ronaldo Live",
-                  "tags": [
-                     "ronaldo",
-                     "stable ronaldo",
-                     "stableronaldo",
-                     "stable ronaldo live",
-                     "jasontheween",
-                     "kai cenat",
-                     "adapt live",
-                     "lacy",
-                     "ishowspeed",
-                     "marlon",
-                     "jynxzi",
-                     "sidemen",
-                     "joe bartolozzi",
-                     "CORE",
-                     "core stable ronaldo",
-                     "core house",
-                     "adapt",
-                     "lospollos",
-                     "kai cenat live",
-                     "faze rug",
-                     "rug",
-                     "speed",
-                     "joe bart",
-                     "live speedy",
-                     "stable ronaldo ishowspeed",
-                     "clips that made famous",
-                     "stable",
-                     "ron",
-                     "CORE Ski Trip",
-                     "coremas",
-                     "ski trip",
-                     "silky",
-                     "lacy live",
-                     "we tried",
-                     "CORE lie detector",
-                     "CORE Family feud",
-                     "family feud",
-                     "core plays",
-                     "core goes",
-                     "stable ronaldo more"
-                  ],
-                  "categoryId": "20",
-                  "liveBroadcastContent": "none",
-                  "defaultLanguage": "en",
-                  "localized": {
-                     "title": "CORE HOUSE CHRISTMAS (ft. FaZe Rug)",
-                     "description": "0:00 Song Guessing Game\n6:21 Football Throwing Game\n13:53 Wrapping Foot Game\n16:07 Reverse Voice Game\n44:02 In The Box Game\n55:58 Ping Pong Game\n1:01:32 Basketball Shooting Game\n1:17:08 1V1 Bluffing Final\n\n\u25ba Subscribe to the Channel! @StableRonaldoLive \n\ud83d\udd34 twitch: https://www.twitch.tv/StableRonaldo\n\u25b6\ufe0f twitter: https://www.twitter.com/StableRonaldo\u200b\u200b\u200b\n\ud83d\udcf8 instagram: https://www.instagram.com/stableronaldo\n\u25ba Subscribe to the Car Channel! @TheStableYT \n\u25ba Subscribe to the More Channel! @StableRonaIdoMore \n\ud83d\udce5 send me stuff: po box 2459 Van Nuys CA 91404\n\n\u25ba Channel Manager/Editor:\nhttps://twitter.com/SiggyGG"
-                  },
-                  "defaultAudioLanguage": "en"
-               },
-               "contentDetails": {
-                  "duration": "PT1H30M9S",
-                  "dimension": "2d",
-                  "definition": "hd",
-                  "caption": "false",
-                  "licensedContent": true,
-                  "contentRating": {},
-                  "projection": "rectangular"
-               },
-               "statistics": {
-                  "viewCount": "61980",
-                  "likeCount": "1143",
-                  "favoriteCount": "0",
-                  "commentCount": "118"
-               },
-               "Comments": [
-                  {
-                     "kind": "youtube#commentThread",
-                     "etag": "wuakLHOwQzNzP2ATQQjpvHlC-S8",
-                     "id": "Ugz5JniPNk72LauW2G54AaABAg",
-                     "snippet": {
-                        "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
-                        "videoId": "llDsUXrIqO8",
-                        "topLevelComment": {
-                           "kind": "youtube#comment",
-                           "etag": "tT6ie1J53MPc1zerhar66gsUsZs",
-                           "id": "Ugz5JniPNk72LauW2G54AaABAg",
-                           "snippet": {
-                              "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
-                              "videoId": "llDsUXrIqO8",
-                              "textDisplay": "0:00 Song Guessing Game\r\n6:21 Football Throwing Game\r\n13:53 Wrapping Foot Game\r\n16:07 Reverse Voice Game\r\n44:02 In The Box Game\r\n55:58 Ping Pong Game\r\n1:01:32 Basketball Shooting Game\r\n1:17:08 1V1 Bluffing Final",
-                              "textOriginal": "0:00 Song Guessing Game\r\n6:21 Football Throwing Game\r\n13:53 Wrapping Foot Game\r\n16:07 Reverse Voice Game\r\n44:02 In The Box Game\r\n55:58 Ping Pong Game\r\n1:01:32 Basketball Shooting Game\r\n1:17:08 1V1 Bluffing Final",
-                              "authorDisplayName": "@StableRonaldoLive",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/_QDcAS9YODS6qUrMIWiAVyhei8r6XspTcKnQWy_rb1JFuqcgfLzGAjfhsztdr3HFN7vHUABGXw=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@StableRonaldoLive",
-                              "authorChannelId": {
-                                 "value": "UCLldJScHWCtsFlfanYXS8nQ"
-                              },
-                              "canRate": true,
-                              "viewerRating": "none",
-                              "likeCount": 7,
-                              "publishedAt": "2026-12-18T03:42:37Z",
-                              "updatedAt": "2026-12-18T03:42:37Z"
-                           }
-                        },
-                        "canReply": true,
-                        "totalReplyCount": 2,
-                        "isPublic": true
-                     }
-                  },
-                  {
-                     "kind": "youtube#commentThread",
-                     "etag": "rcCm_o07A2_cmlbGbF-hYLu2cNQ",
-                     "id": "UgwidOuHSIXJyCULkDl4AaABAg",
-                     "snippet": {
-                        "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
-                        "videoId": "llDsUXrIqO8",
-                        "topLevelComment": {
-                           "kind": "youtube#comment",
-                           "etag": "zUOOS0BHCgbHoKWM9OC6z0KIR7w",
-                           "id": "UgwidOuHSIXJyCULkDl4AaABAg",
-                           "snippet": {
-                              "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
-                              "videoId": "llDsUXrIqO8",
-                              "textDisplay": "silky spamming how bad adapt is at ball, but last time i checked silky just as bad. and adapt was staying silent the whole basketball segment.",
-                              "textOriginal": "silky spamming how bad adapt is at ball, but last time i checked silky just as bad. and adapt was staying silent the whole basketball segment.",
-                              "authorDisplayName": "@adriangzztalks",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/2wEcgD9tVBF3BrwFIBkvy0VkbshRA3VpIL4DEYUfmZR3aZtPAIsE3fWy9Vjusin2MOBICO6MiAc=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@adriangzztalks",
-                              "authorChannelId": {
-                                 "value": "UCXYPo_qNcFXEYNTNlHPOfxg"
-                              },
-                              "canRate": true,
-                              "viewerRating": "none",
-                              "likeCount": 13,
-                              "publishedAt": "2026-12-18T05:59:40Z",
-                              "updatedAt": "2026-12-18T05:59:40Z"
-                           }
-                        },
-                        "canReply": true,
-                        "totalReplyCount": 0,
-                        "isPublic": true
-                     }
-                  }
-               ]
-            },
-            {
-               "kind": "youtube#video",
-               "etag": "zLi4u8LW2Kk0GjYc1wMc7iXoKpo",
+               "etag": "4Pa3doDMArX_6FRxkHhvxTrin3w",
                "id": "WK7-MxwIrgE",
                "snippet": {
                   "publishedAt": "2026-12-17T18:17:36Z",
@@ -1095,56 +848,23 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "129739",
-                  "likeCount": "1790",
+                  "viewCount": "200108",
+                  "likeCount": "2494",
                   "favoriteCount": "0",
-                  "commentCount": "87"
+                  "commentCount": "98"
                },
+               "duration_s": 850,
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "3I0CigK5OzcipCjxxMdwYZVReYQ",
-                     "id": "Ugxa93yTuI5p1F5WF2x4AaABAg",
-                     "snippet": {
-                        "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
-                        "videoId": "WK7-MxwIrgE",
-                        "topLevelComment": {
-                           "kind": "youtube#comment",
-                           "etag": "IqFA2wBekR463C0cE8bhk024qw4",
-                           "id": "Ugxa93yTuI5p1F5WF2x4AaABAg",
-                           "snippet": {
-                              "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
-                              "videoId": "WK7-MxwIrgE",
-                              "textDisplay": "WHAT IS RON LOOKIN AT DUDE!",
-                              "textOriginal": "WHAT IS RON LOOKIN AT DUDE!",
-                              "authorDisplayName": "@MossyRatFR",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/28pbXSs18BNh6_xUsSptdWE5w-XX-RJArw6rGY8n5JwlvvinUQYcrJY-iLBx5ozQNkPNke8d-A=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@MossyRatFR",
-                              "authorChannelId": {
-                                 "value": "UCbzBA9cMqF0itJesi5YdC0A"
-                              },
-                              "canRate": true,
-                              "viewerRating": "none",
-                              "likeCount": 72,
-                              "publishedAt": "2026-12-17T18:19:07Z",
-                              "updatedAt": "2026-12-17T18:19:07Z"
-                           }
-                        },
-                        "canReply": true,
-                        "totalReplyCount": 5,
-                        "isPublic": true
-                     }
-                  },
-                  {
-                     "kind": "youtube#commentThread",
-                     "etag": "RrvNMxAFEbA5mLq9WJJnU0oOxSQ",
+                     "etag": "7QBWqATxmpc8OvRGVvHUaktVqPo",
                      "id": "Ugyjx7pgJpiaGISLbe94AaABAg",
                      "snippet": {
                         "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
                         "videoId": "WK7-MxwIrgE",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "P0CqLvD3Zi3DQ2WZPX2w1qmvejI",
+                           "etag": "cdM1BDJJ6wkyt8FB6YNy6RsBtMU",
                            "id": "Ugyjx7pgJpiaGISLbe94AaABAg",
                            "snippet": {
                               "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
@@ -1159,9 +879,217 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 31,
+                              "likeCount": 64,
                               "publishedAt": "2026-12-17T18:28:06Z",
                               "updatedAt": "2026-12-17T18:28:06Z"
+                           }
+                        },
+                        "canReply": true,
+                        "totalReplyCount": 1,
+                        "isPublic": true
+                     }
+                  },
+                  {
+                     "kind": "youtube#commentThread",
+                     "etag": "BIAkrKcuMuEfS5ptIx7brn8-Sxg",
+                     "id": "Ugxa93yTuI5p1F5WF2x4AaABAg",
+                     "snippet": {
+                        "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
+                        "videoId": "WK7-MxwIrgE",
+                        "topLevelComment": {
+                           "kind": "youtube#comment",
+                           "etag": "Xow9I-AdPlhMGfVZlifBTDv_wps",
+                           "id": "Ugxa93yTuI5p1F5WF2x4AaABAg",
+                           "snippet": {
+                              "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
+                              "videoId": "WK7-MxwIrgE",
+                              "textDisplay": "WHAT IS RON LOOKIN AT DUDE!",
+                              "textOriginal": "WHAT IS RON LOOKIN AT DUDE!",
+                              "authorDisplayName": "@MossyRatFR",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/28pbXSs18BNh6_xUsSptdWE5w-XX-RJArw6rGY8n5JwlvvinUQYcrJY-iLBx5ozQNkPNke8d-A=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@MossyRatFR",
+                              "authorChannelId": {
+                                 "value": "UCbzBA9cMqF0itJesi5YdC0A"
+                              },
+                              "canRate": true,
+                              "viewerRating": "none",
+                              "likeCount": 97,
+                              "publishedAt": "2026-12-17T18:19:07Z",
+                              "updatedAt": "2026-12-17T18:19:07Z"
+                           }
+                        },
+                        "canReply": true,
+                        "totalReplyCount": 6,
+                        "isPublic": true
+                     }
+                  }
+               ]
+            },
+            {
+               "kind": "youtube#video",
+               "etag": "Zz_GWGgsdlkCMQH9dgcai_9ZG1M",
+               "id": "AQ6j_X-rGRc",
+               "snippet": {
+                  "publishedAt": "2026-12-17T04:38:42Z",
+                  "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
+                  "title": "CORE FAMILY FEUD",
+                  "description": "\u25ba Subscribe to the Channel! @StableRonaldoLive \n\ud83d\udd34 twitch: https://www.twitch.tv/StableRonaldo\n\u25b6\ufe0f twitter: https://www.twitter.com/StableRonaldo\u200b\u200b\u200b\n\ud83d\udcf8 instagram: https://www.instagram.com/stableronaldo\n\u25ba Subscribe to the Car Channel! @TheStableYT \n\u25ba Subscribe to the More Channel! @StableRonaIdoMore \n\ud83d\udce5 send me stuff: po box 2459 Van Nuys CA 91404\n\n\u25ba Channel Manager/Editor:\nhttps://twitter.com/SiggyGG",
+                  "thumbnails": {
+                     "default": {
+                        "url": "https://i.ytimg.com/vi/AQ6j_X-rGRc/default.jpg",
+                        "width": 120,
+                        "height": 90
+                     },
+                     "medium": {
+                        "url": "https://i.ytimg.com/vi/AQ6j_X-rGRc/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                     },
+                     "high": {
+                        "url": "https://i.ytimg.com/vi/AQ6j_X-rGRc/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                     },
+                     "standard": {
+                        "url": "https://i.ytimg.com/vi/AQ6j_X-rGRc/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                     },
+                     "maxres": {
+                        "url": "https://i.ytimg.com/vi/AQ6j_X-rGRc/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                     }
+                  },
+                  "channelTitle": "Stable Ronaldo Live",
+                  "tags": [
+                     "ronaldo",
+                     "stable ronaldo",
+                     "stableronaldo",
+                     "stable ronaldo live",
+                     "jasontheween",
+                     "kai cenat",
+                     "adapt live",
+                     "lacy",
+                     "ishowspeed",
+                     "marlon",
+                     "jynxzi",
+                     "sidemen",
+                     "joe bartolozzi",
+                     "CORE",
+                     "core stable ronaldo",
+                     "core house",
+                     "adapt",
+                     "lospollos",
+                     "kai cenat live",
+                     "faze rug",
+                     "rug",
+                     "speed",
+                     "joe bart",
+                     "live speedy",
+                     "stable ronaldo ishowspeed",
+                     "clips that made famous",
+                     "stable",
+                     "ron",
+                     "CORE Ski Trip",
+                     "coremas",
+                     "ski trip",
+                     "silky",
+                     "lacy live",
+                     "we tried",
+                     "CORE lie detector",
+                     "CORE Family feud",
+                     "family feud",
+                     "core plays",
+                     "core goes",
+                     "stable ronaldo more"
+                  ],
+                  "categoryId": "20",
+                  "liveBroadcastContent": "none",
+                  "defaultLanguage": "en",
+                  "localized": {
+                     "title": "CORE FAMILY FEUD",
+                     "description": "\u25ba Subscribe to the Channel! @StableRonaldoLive \n\ud83d\udd34 twitch: https://www.twitch.tv/StableRonaldo\n\u25b6\ufe0f twitter: https://www.twitter.com/StableRonaldo\u200b\u200b\u200b\n\ud83d\udcf8 instagram: https://www.instagram.com/stableronaldo\n\u25ba Subscribe to the Car Channel! @TheStableYT \n\u25ba Subscribe to the More Channel! @StableRonaIdoMore \n\ud83d\udce5 send me stuff: po box 2459 Van Nuys CA 91404\n\n\u25ba Channel Manager/Editor:\nhttps://twitter.com/SiggyGG"
+                  }
+               },
+               "contentDetails": {
+                  "duration": "PT56M21S",
+                  "dimension": "2d",
+                  "definition": "hd",
+                  "caption": "false",
+                  "licensedContent": true,
+                  "contentRating": {},
+                  "projection": "rectangular"
+               },
+               "statistics": {
+                  "viewCount": "513664",
+                  "likeCount": "6602",
+                  "favoriteCount": "0",
+                  "commentCount": "373"
+               },
+               "duration_s": 3381,
+               "Comments": [
+                  {
+                     "kind": "youtube#commentThread",
+                     "etag": "7Q4PN4SqNdP86NMhPPw0ctSly88",
+                     "id": "UgwxDvpULUQDpoAN6Rl4AaABAg",
+                     "snippet": {
+                        "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
+                        "videoId": "AQ6j_X-rGRc",
+                        "topLevelComment": {
+                           "kind": "youtube#comment",
+                           "etag": "0F4MYBdgcXt7oN0uDFL3QRKDdT0",
+                           "id": "UgwxDvpULUQDpoAN6Rl4AaABAg",
+                           "snippet": {
+                              "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
+                              "videoId": "AQ6j_X-rGRc",
+                              "textDisplay": "Whose family is that who are they?\ud83d\ude2d",
+                              "textOriginal": "Whose family is that who are they?\ud83d\ude2d",
+                              "authorDisplayName": "@trent1646",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kzXUCsnIQa3yOZQqXFP7kDgGdmI32zlbDwSF_vCPJPnQ0=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@trent1646",
+                              "authorChannelId": {
+                                 "value": "UC1tI6IFoH_bmRvHVNSmHDvA"
+                              },
+                              "canRate": true,
+                              "viewerRating": "none",
+                              "likeCount": 663,
+                              "publishedAt": "2026-12-17T04:49:41Z",
+                              "updatedAt": "2026-12-17T04:49:41Z"
+                           }
+                        },
+                        "canReply": true,
+                        "totalReplyCount": 13,
+                        "isPublic": true
+                     }
+                  },
+                  {
+                     "kind": "youtube#commentThread",
+                     "etag": "fhtg1ndaoMkgagzlrhZGKsfaP2s",
+                     "id": "UgxuoMPoU6dEa_goGzh4AaABAg",
+                     "snippet": {
+                        "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
+                        "videoId": "AQ6j_X-rGRc",
+                        "topLevelComment": {
+                           "kind": "youtube#comment",
+                           "etag": "4RpnlXh_kfHlkgJXjMo2UmYvMNQ",
+                           "id": "UgxuoMPoU6dEa_goGzh4AaABAg",
+                           "snippet": {
+                              "channelId": "UCLldJScHWCtsFlfanYXS8nQ",
+                              "videoId": "AQ6j_X-rGRc",
+                              "textDisplay": "picked the loudest room \ud83d\ude2d",
+                              "textOriginal": "picked the loudest room \ud83d\ude2d",
+                              "authorDisplayName": "@tristanmoore9500",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kwYhGrWlGLiAsLiMFfCSYFgoi7aDdYuPRjHD_mUN_bACw=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@tristanmoore9500",
+                              "authorChannelId": {
+                                 "value": "UCPGab849mhSW9f8U5G8O_hA"
+                              },
+                              "canRate": true,
+                              "viewerRating": "none",
+                              "likeCount": 285,
+                              "publishedAt": "2026-12-17T08:15:17Z",
+                              "updatedAt": "2026-12-17T08:15:17Z"
                            }
                         },
                         "canReply": true,
@@ -1178,139 +1106,7 @@
          "Videos": [
             {
                "kind": "youtube#video",
-               "etag": "TubZ2iI7N_HKiILnsfzf0e0uEkg",
-               "id": "JFAeY3w5TxI",
-               "snippet": {
-                  "publishedAt": "2026-12-18T01:41:19Z",
-                  "channelId": "UCjiXtODGCCulmhwypZAWSag",
-                  "title": "THURSDAY NIGHT STREAM",
-                  "description": "Get the Jynxzi charm HERE: https://subs.twitch.tv/jynxzi\n\nGet the Jynxzi charm HERE: https://subs.twitch.tv/jynxzi\n\nGet the Jynxzi charm HERE: https://subs.twitch.tv/jynxzi\n\n---------------------------------------------------------------------------------------------------------------------------\nTimestamps:\n\n00:00 - Intro\n00:18 - Krillion \n17:20 - Chess\n22:53 - GeoGuesser\n42:14 - Chess\n1:23:34 - One Champ vs Four Silvers (R6)\n2:08:49 - Solo Q To Diamond",
-                  "thumbnails": {
-                     "default": {
-                        "url": "https://i.ytimg.com/vi/JFAeY3w5TxI/default.jpg",
-                        "width": 120,
-                        "height": 90
-                     },
-                     "medium": {
-                        "url": "https://i.ytimg.com/vi/JFAeY3w5TxI/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                     },
-                     "high": {
-                        "url": "https://i.ytimg.com/vi/JFAeY3w5TxI/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                     },
-                     "standard": {
-                        "url": "https://i.ytimg.com/vi/JFAeY3w5TxI/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                     },
-                     "maxres": {
-                        "url": "https://i.ytimg.com/vi/JFAeY3w5TxI/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                     }
-                  },
-                  "channelTitle": "Jynxzi",
-                  "categoryId": "24",
-                  "liveBroadcastContent": "none",
-                  "defaultLanguage": "en",
-                  "localized": {
-                     "title": "THURSDAY NIGHT STREAM",
-                     "description": "Get the Jynxzi charm HERE: https://subs.twitch.tv/jynxzi\n\nGet the Jynxzi charm HERE: https://subs.twitch.tv/jynxzi\n\nGet the Jynxzi charm HERE: https://subs.twitch.tv/jynxzi\n\n---------------------------------------------------------------------------------------------------------------------------\nTimestamps:\n\n00:00 - Intro\n00:18 - Krillion \n17:20 - Chess\n22:53 - GeoGuesser\n42:14 - Chess\n1:23:34 - One Champ vs Four Silvers (R6)\n2:08:49 - Solo Q To Diamond"
-                  },
-                  "defaultAudioLanguage": "en"
-               },
-               "contentDetails": {
-                  "duration": "PT6H25M53S",
-                  "dimension": "2d",
-                  "definition": "hd",
-                  "caption": "false",
-                  "licensedContent": true,
-                  "contentRating": {},
-                  "projection": "rectangular"
-               },
-               "statistics": {
-                  "viewCount": "752203",
-                  "likeCount": "5644",
-                  "favoriteCount": "0",
-                  "commentCount": "34"
-               },
-               "Comments": [
-                  {
-                     "kind": "youtube#commentThread",
-                     "etag": "Z_A4FMiRyN7NEiWEcLbdgQfe4b8",
-                     "id": "UgyQ3zDLwW54YEAR15l4AaABAg",
-                     "snippet": {
-                        "channelId": "UCjiXtODGCCulmhwypZAWSag",
-                        "videoId": "JFAeY3w5TxI",
-                        "topLevelComment": {
-                           "kind": "youtube#comment",
-                           "etag": "LaodfKSZfqME6xXi77xcl80VIaI",
-                           "id": "UgyQ3zDLwW54YEAR15l4AaABAg",
-                           "snippet": {
-                              "channelId": "UCjiXtODGCCulmhwypZAWSag",
-                              "videoId": "JFAeY3w5TxI",
-                              "textDisplay": "Jynxzi Esports Match Cancelled (opposing team forfeited)\n\nTimestamps:\r\n\r\n00:00 - Intro\r\n00:18 - Krillion \r\n17:20 - Chess\r\n22:53 - GeoGuesser\r\n42:14 - Chess\r\n1:23:34 - One Champ vs Four Silvers (R6)\r\n2:08:49 - Solo Q To Diamond",
-                              "textOriginal": "Jynxzi Esports Match Cancelled (opposing team forfeited)\n\nTimestamps:\r\n\r\n00:00 - Intro\r\n00:18 - Krillion \r\n17:20 - Chess\r\n22:53 - GeoGuesser\r\n42:14 - Chess\r\n1:23:34 - One Champ vs Four Silvers (R6)\r\n2:08:49 - Solo Q To Diamond",
-                              "authorDisplayName": "@Jynxzi",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/3E8Enk5t9C95O7l-A-gi1lArZFWAVzOMVJ1aS7IfnxUsdUH8uPsZpZy1bw_4nvMc0K6o2yRP4A=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@Jynxzi",
-                              "authorChannelId": {
-                                 "value": "UCjiXtODGCCulmhwypZAWSag"
-                              },
-                              "canRate": true,
-                              "viewerRating": "none",
-                              "likeCount": 19,
-                              "publishedAt": "2026-12-18T01:28:17Z",
-                              "updatedAt": "2026-12-18T01:28:17Z"
-                           }
-                        },
-                        "canReply": true,
-                        "totalReplyCount": 1,
-                        "isPublic": true
-                     }
-                  },
-                  {
-                     "kind": "youtube#commentThread",
-                     "etag": "2VOrA7AGTDtSq7Uf1QFy5WH9rGc",
-                     "id": "UgwOlM1icpfN4BQ-qjh4AaABAg",
-                     "snippet": {
-                        "channelId": "UCjiXtODGCCulmhwypZAWSag",
-                        "videoId": "JFAeY3w5TxI",
-                        "topLevelComment": {
-                           "kind": "youtube#comment",
-                           "etag": "c0QkzJj4b-3gFlS9MWpA555YTjk",
-                           "id": "UgwOlM1icpfN4BQ-qjh4AaABAg",
-                           "snippet": {
-                              "channelId": "UCjiXtODGCCulmhwypZAWSag",
-                              "videoId": "JFAeY3w5TxI",
-                              "textDisplay": "For everyone who don\u2019t know the esports\nMatch up got didn\u2019t happen cuz the opponents forfeit so that means another win for us",
-                              "textOriginal": "For everyone who don\u2019t know the esports\nMatch up got didn\u2019t happen cuz the opponents forfeit so that means another win for us",
-                              "authorDisplayName": "@Infernosayain",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/USlSb-5aaOQZEIEqEX5dNCDAKfCJa0U8dl26FCAK1sIAuEdOjNXjNS-RjQ7NcxFtjpusuKmB6Q=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@Infernosayain",
-                              "authorChannelId": {
-                                 "value": "UCet5iZiEphkWFkj3c2U-dZw"
-                              },
-                              "canRate": true,
-                              "viewerRating": "none",
-                              "likeCount": 15,
-                              "publishedAt": "2026-12-18T02:52:51Z",
-                              "updatedAt": "2026-12-18T02:52:51Z"
-                           }
-                        },
-                        "canReply": true,
-                        "totalReplyCount": 1,
-                        "isPublic": true
-                     }
-                  }
-               ]
-            },
-            {
-               "kind": "youtube#video",
-               "etag": "QC5BFM98bcP5LRJCuR_XDIl5TOI",
+               "etag": "KZ3GqetfEpaSYnl7JZ5JHsPLZvQ",
                "id": "c2_MzBFsjrs",
                "snippet": {
                   "publishedAt": "2026-12-17T22:01:22Z",
@@ -1373,22 +1169,23 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "506018",
-                  "likeCount": "8886",
+                  "viewCount": "1102507",
+                  "likeCount": "15919",
                   "favoriteCount": "0",
-                  "commentCount": "881"
+                  "commentCount": "1237"
                },
+               "duration_s": 2609,
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "8FNPQk8vS-TaMXWHoFiwBhtciWs",
+                     "etag": "vS1UBnJsOm403ORnTfdsj6G1eM4",
                      "id": "Ugwr5RpzKQ5yzwLb08p4AaABAg",
                      "snippet": {
                         "channelId": "UCjiXtODGCCulmhwypZAWSag",
                         "videoId": "c2_MzBFsjrs",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "Q7W2WeIvBcJMuSkwqP_ROROD2xM",
+                           "etag": "e3SavC67SnIovC9qGgqWSRdNXLg",
                            "id": "Ugwr5RpzKQ5yzwLb08p4AaABAg",
                            "snippet": {
                               "channelId": "UCjiXtODGCCulmhwypZAWSag",
@@ -1403,26 +1200,26 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 961,
+                              "likeCount": 3228,
                               "publishedAt": "2026-12-17T23:53:57Z",
                               "updatedAt": "2026-12-17T23:53:57Z"
                            }
                         },
                         "canReply": true,
-                        "totalReplyCount": 10,
+                        "totalReplyCount": 29,
                         "isPublic": true
                      }
                   },
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "VcCSNp1IXUKPXiOLIAl99La38tw",
+                     "etag": "Z4ng2nU_bvIoMN_GPavxP29CMK8",
                      "id": "UgzrXdRdgSgfIl2_izt4AaABAg",
                      "snippet": {
                         "channelId": "UCjiXtODGCCulmhwypZAWSag",
                         "videoId": "c2_MzBFsjrs",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "8BLJqw_2TPsqc9_U-LN5GeKRu94",
+                           "etag": "q_nsdh7OxFHVA8y-vGwP8wFeAbI",
                            "id": "UgzrXdRdgSgfIl2_izt4AaABAg",
                            "snippet": {
                               "channelId": "UCjiXtODGCCulmhwypZAWSag",
@@ -1437,13 +1234,13 @@
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 822,
+                              "likeCount": 1690,
                               "publishedAt": "2026-12-17T22:06:08Z",
                               "updatedAt": "2026-12-17T22:06:08Z"
                            }
                         },
                         "canReply": true,
-                        "totalReplyCount": 10,
+                        "totalReplyCount": 14,
                         "isPublic": true
                      }
                   }
@@ -1456,43 +1253,38 @@
          "Videos": [
             {
                "kind": "youtube#video",
-               "etag": "dRViBXSs7ppT-3J_i7SS3M2o8OE",
-               "id": "Cr21bwsfvYg",
+               "etag": "_cJnD7lYA27A-s5oM9F3loEo3ss",
+               "id": "WatrHw81o3s",
                "snippet": {
-                  "publishedAt": "2026-12-17T23:32:22Z",
+                  "publishedAt": "2026-12-18T23:01:50Z",
                   "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
-                  "title": "Christmas With AMP",
+                  "title": "Kai Cenat Tries IShowSpeed's Shoes For The First Time \ud83e\udd23",
                   "description": "FOLLOW ME ON TWITCH: https://www.twitch.tv/kaicenat\n\nJOIN THE REDDIT\ud83d\udfe0: https://www.reddit.com/r/TheKM/\n\n \ud83d\udd34Follow My Socials:\nMain Channel: https://youtube.com/c/KaiCenat\nTwitter : https://twitter.com/KaiCenat\nInstagram: https://www.instagram.com/kaicenat\n#KaiCenat #KaiCenatLive #KaiCenatStream",
                   "thumbnails": {
                      "default": {
-                        "url": "https://i.ytimg.com/vi/Cr21bwsfvYg/default.jpg",
+                        "url": "https://i.ytimg.com/vi/WatrHw81o3s/default.jpg",
                         "width": 120,
                         "height": 90
                      },
                      "medium": {
-                        "url": "https://i.ytimg.com/vi/Cr21bwsfvYg/mqdefault.jpg",
+                        "url": "https://i.ytimg.com/vi/WatrHw81o3s/mqdefault.jpg",
                         "width": 320,
                         "height": 180
                      },
                      "high": {
-                        "url": "https://i.ytimg.com/vi/Cr21bwsfvYg/hqdefault.jpg",
+                        "url": "https://i.ytimg.com/vi/WatrHw81o3s/hqdefault.jpg",
                         "width": 480,
                         "height": 360
                      },
                      "standard": {
-                        "url": "https://i.ytimg.com/vi/Cr21bwsfvYg/sddefault.jpg",
+                        "url": "https://i.ytimg.com/vi/WatrHw81o3s/sddefault.jpg",
                         "width": 640,
                         "height": 480
                      },
                      "maxres": {
-                        "url": "https://i.ytimg.com/vi/Cr21bwsfvYg/maxresdefault.jpg",
+                        "url": "https://i.ytimg.com/vi/WatrHw81o3s/maxresdefault.jpg",
                         "width": 1280,
                         "height": 720
-                     },
-                     "fhd": {
-                        "url": "https://i.ytimg.com/vi/Cr21bwsfvYg/fhddefault.jpg",
-                        "width": 1920,
-                        "height": 1080
                      }
                   },
                   "channelTitle": "Kai Cenat Live",
@@ -1507,13 +1299,13 @@
                   "liveBroadcastContent": "none",
                   "defaultLanguage": "en",
                   "localized": {
-                     "title": "Christmas With AMP",
+                     "title": "Kai Cenat Tries IShowSpeed's Shoes For The First Time \ud83e\udd23",
                      "description": "FOLLOW ME ON TWITCH: https://www.twitch.tv/kaicenat\n\nJOIN THE REDDIT\ud83d\udfe0: https://www.reddit.com/r/TheKM/\n\n \ud83d\udd34Follow My Socials:\nMain Channel: https://youtube.com/c/KaiCenat\nTwitter : https://twitter.com/KaiCenat\nInstagram: https://www.instagram.com/kaicenat\n#KaiCenat #KaiCenatLive #KaiCenatStream"
                   },
                   "defaultAudioLanguage": "en-US"
                },
                "contentDetails": {
-                  "duration": "PT12M17S",
+                  "duration": "PT15S",
                   "dimension": "2d",
                   "definition": "hd",
                   "caption": "false",
@@ -1522,78 +1314,79 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "315014",
-                  "likeCount": "7266",
+                  "viewCount": "109211",
+                  "likeCount": "1837",
                   "favoriteCount": "0",
-                  "commentCount": "542"
+                  "commentCount": "46"
                },
+               "duration_s": 15,
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "vOpZSirrMNAnYa6CSd8twuAyXHc",
-                     "id": "UgzA0hOzjlgwyBEhigh4AaABAg",
+                     "etag": "gcdZAQcyxMQOZN0UjWT8W-lsnPU",
+                     "id": "Ugxo8PD84rpO5SM_UHt4AaABAg",
                      "snippet": {
                         "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
-                        "videoId": "Cr21bwsfvYg",
+                        "videoId": "WatrHw81o3s",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "Uqun6uV7jGV96q0F8DemmjQjhS8",
-                           "id": "UgzA0hOzjlgwyBEhigh4AaABAg",
+                           "etag": "GkyhL0o4k4ExBMrMIjCryUDe7DM",
+                           "id": "Ugxo8PD84rpO5SM_UHt4AaABAg",
                            "snippet": {
                               "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
-                              "videoId": "Cr21bwsfvYg",
-                              "textDisplay": "Proof that you were here before the first 5 hours...",
-                              "textOriginal": "Proof that you were here before the first 5 hours...",
-                              "authorDisplayName": "@AlanWattsPodcasts",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/wgmpZGwvc4TJkeUhmq0Z5AqBIk0T0_6KfIdM1xkP023Z_9YIMZ5F_RLsQx6mB0xf_wjrvWHIw6U=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@AlanWattsPodcasts",
+                              "videoId": "WatrHw81o3s",
+                              "textDisplay": "Kai do you remember this?",
+                              "textOriginal": "Kai do you remember this?",
+                              "authorDisplayName": "@BD12076",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/24uCqb2hL-yCc11RQOP5DHrFvJefBvOnCjThyx5KFLjMlBTu5IyEPFV7Ygg2Bpn0KkTChDx_RQ8=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@BD12076",
                               "authorChannelId": {
-                                 "value": "UCu8rVztgGdmqweyHrKiPoNg"
+                                 "value": "UCZUJqKpRFpAV45zV0i96PXQ"
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 854,
-                              "publishedAt": "2026-12-17T23:41:17Z",
-                              "updatedAt": "2026-12-17T23:41:17Z"
+                              "likeCount": 33,
+                              "publishedAt": "2026-12-18T23:18:34Z",
+                              "updatedAt": "2026-12-18T23:18:34Z",
+                              "imageUrl": "https://i.ytimg.com/c_exp/Ugxo8PD84rpO5SM_UHt4AaABAg/IMRymCCuiTCjM_webp_animated_original_aspect_ratio.webp?sqp=CLetl9kGGOCoAQ==&rs=AOn4CLB52n7F9tH2bN4q6X6HCbU1XnbMVA"
                            }
                         },
                         "canReply": true,
-                        "totalReplyCount": 24,
+                        "totalReplyCount": 5,
                         "isPublic": true
                      }
                   },
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "g0axpcFtYvz7s1xdOYmXzcuWhgM",
-                     "id": "UgwopRo7ppr1fY38oLN4AaABAg",
+                     "etag": "dwyLz6JlAyoArWu0Y3bXV7MTRUA",
+                     "id": "UgxVv0EM7NNdDlJTeM14AaABAg",
                      "snippet": {
                         "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
-                        "videoId": "Cr21bwsfvYg",
+                        "videoId": "WatrHw81o3s",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "nOuvMUnGvYjkSZ6Aq4c4bXzUluM",
-                           "id": "UgwopRo7ppr1fY38oLN4AaABAg",
+                           "etag": "-smnuFlvujzBmow5anuk__Fec9A",
+                           "id": "UgxVv0EM7NNdDlJTeM14AaABAg",
                            "snippet": {
                               "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
-                              "videoId": "Cr21bwsfvYg",
-                              "textDisplay": "Bring him back bro soon\ud83d\ude4f\ud83d\ude4f\ud83d\ude4f",
-                              "textOriginal": "Bring him back bro soon\ud83d\ude4f\ud83d\ude4f\ud83d\ude4f",
-                              "authorDisplayName": "@JaydenJohnson-r7t",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nbdc5AzjivOkOVFs1t3A1g2QWi7OLsMZHV2ihZTqZmqltNd7G5En2x7TJbw2Ac3mb2Bw=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@JaydenJohnson-r7t",
+                              "videoId": "WatrHw81o3s",
+                              "textDisplay": "The way you talked about this with so much humility is honestly inspiring",
+                              "textOriginal": "The way you talked about this with so much humility is honestly inspiring",
+                              "authorDisplayName": "@MicaelaCorkery-Daniel",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/uzjXzJPagyHEEgmR7taYfWsOXGktvW7EDQnKdEdhmvNZmV6tt11J0nL_Q7vfTMheScGfh3F_sSE=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@MicaelaCorkery-Daniel",
                               "authorChannelId": {
-                                 "value": "UCPhEHxNvs2E7UjsBHyrn2eA"
+                                 "value": "UC_1KLlWfYOA2GCeNIH2QMvw"
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 60,
-                              "publishedAt": "2026-12-17T23:43:45Z",
-                              "updatedAt": "2026-12-17T23:43:45Z",
-                              "imageUrl": "https://i.ytimg.com/c_exp/UgwopRo7ppr1fY38oLN4AaABAg/IMaLOVxU7TFzs_webp_animated_original_aspect_ratio.webp?sqp=CIO8k9kGGOCoAQ==&rs=AOn4CLAjLedX5CIfhmD2cd3-hrvyGr-9xg"
+                              "likeCount": 17,
+                              "publishedAt": "2026-12-18T23:33:40Z",
+                              "updatedAt": "2026-12-18T23:33:40Z"
                            }
                         },
                         "canReply": true,
-                        "totalReplyCount": 4,
+                        "totalReplyCount": 1,
                         "isPublic": true
                      }
                   }
@@ -1601,36 +1394,36 @@
             },
             {
                "kind": "youtube#video",
-               "etag": "FW9fbnlMmsCas74uSCpxAIt8_qA",
-               "id": "G9II4o4JKVM",
+               "etag": "aLAvBdK4T1lLQKV_-kUUa0DWLys",
+               "id": "T3N7bh52fDY",
                "snippet": {
-                  "publishedAt": "2026-12-17T23:25:12Z",
+                  "publishedAt": "2026-12-18T22:55:15Z",
                   "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
-                  "title": "Kai Cenat Crashes Out On His Cameraman Siebe Over A Troll Birthday Gift \ud83d\ude02",
+                  "title": "Kai Cenat Realizes He Can't Build A Treehouse With AMP \ud83e\udd23",
                   "description": "FOLLOW ME ON TWITCH: https://www.twitch.tv/kaicenat\n\nJOIN THE REDDIT\ud83d\udfe0: https://www.reddit.com/r/TheKM/\n\n \ud83d\udd34Follow My Socials:\nMain Channel: https://youtube.com/c/KaiCenat\nTwitter : https://twitter.com/KaiCenat\nInstagram: https://www.instagram.com/kaicenat\n#KaiCenat #KaiCenatLive #KaiCenatStream",
                   "thumbnails": {
                      "default": {
-                        "url": "https://i.ytimg.com/vi/G9II4o4JKVM/default.jpg",
+                        "url": "https://i.ytimg.com/vi/T3N7bh52fDY/default.jpg",
                         "width": 120,
                         "height": 90
                      },
                      "medium": {
-                        "url": "https://i.ytimg.com/vi/G9II4o4JKVM/mqdefault.jpg",
+                        "url": "https://i.ytimg.com/vi/T3N7bh52fDY/mqdefault.jpg",
                         "width": 320,
                         "height": 180
                      },
                      "high": {
-                        "url": "https://i.ytimg.com/vi/G9II4o4JKVM/hqdefault.jpg",
+                        "url": "https://i.ytimg.com/vi/T3N7bh52fDY/hqdefault.jpg",
                         "width": 480,
                         "height": 360
                      },
                      "standard": {
-                        "url": "https://i.ytimg.com/vi/G9II4o4JKVM/sddefault.jpg",
+                        "url": "https://i.ytimg.com/vi/T3N7bh52fDY/sddefault.jpg",
                         "width": 640,
                         "height": 480
                      },
                      "maxres": {
-                        "url": "https://i.ytimg.com/vi/G9II4o4JKVM/maxresdefault.jpg",
+                        "url": "https://i.ytimg.com/vi/T3N7bh52fDY/maxresdefault.jpg",
                         "width": 1280,
                         "height": 720
                      }
@@ -1647,13 +1440,13 @@
                   "liveBroadcastContent": "none",
                   "defaultLanguage": "en",
                   "localized": {
-                     "title": "Kai Cenat Crashes Out On His Cameraman Siebe Over A Troll Birthday Gift \ud83d\ude02",
+                     "title": "Kai Cenat Realizes He Can't Build A Treehouse With AMP \ud83e\udd23",
                      "description": "FOLLOW ME ON TWITCH: https://www.twitch.tv/kaicenat\n\nJOIN THE REDDIT\ud83d\udfe0: https://www.reddit.com/r/TheKM/\n\n \ud83d\udd34Follow My Socials:\nMain Channel: https://youtube.com/c/KaiCenat\nTwitter : https://twitter.com/KaiCenat\nInstagram: https://www.instagram.com/kaicenat\n#KaiCenat #KaiCenatLive #KaiCenatStream"
                   },
                   "defaultAudioLanguage": "en-US"
                },
                "contentDetails": {
-                  "duration": "PT14S",
+                  "duration": "PT18S",
                   "dimension": "2d",
                   "definition": "hd",
                   "caption": "false",
@@ -1662,73 +1455,74 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "60537",
-                  "likeCount": "1256",
+                  "viewCount": "10161",
+                  "likeCount": "448",
                   "favoriteCount": "0",
-                  "commentCount": "59"
+                  "commentCount": "23"
                },
+               "duration_s": 18,
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "wgQDPQhlIPFPZwVQY98MWFxgtrk",
-                     "id": "UgxyNDV07CMOnWnFmhR4AaABAg",
+                     "etag": "xcw3-AnXAP4s2ru4LUjaAzo5E94",
+                     "id": "Ugz2ASQiKC-SuK2wyo94AaABAg",
                      "snippet": {
                         "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
-                        "videoId": "G9II4o4JKVM",
+                        "videoId": "T3N7bh52fDY",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "BEmjW06s8qgj7Q1NPUT8OmT-AZ4",
-                           "id": "UgxyNDV07CMOnWnFmhR4AaABAg",
+                           "etag": "eGHdYpHvQssSga_IqMH8cyuDWX4",
+                           "id": "Ugz2ASQiKC-SuK2wyo94AaABAg",
                            "snippet": {
                               "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
-                              "videoId": "G9II4o4JKVM",
-                              "textDisplay": "That is like 5 feet\ud83d\ude02",
-                              "textOriginal": "That is like 5 feet\ud83d\ude02",
-                              "authorDisplayName": "@RivaldoEwan",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/BDD-7koDDwFoph4w4SGga8Jojkj7mQOyBcZAaFB6rmh0UgLP0kQljvMGpBWu3PE2P2Cr9i78NQ=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@RivaldoEwan",
+                              "videoId": "T3N7bh52fDY",
+                              "textDisplay": "10 Likes and I'll Quit Music",
+                              "textOriginal": "10 Likes and I'll Quit Music",
+                              "authorDisplayName": "@killerdashh",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nuu4ZGYukufZKubvjJV3r2lxVWGkM1mNNvej_Ixuaw2A=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@killerdashh",
                               "authorChannelId": {
-                                 "value": "UCkcyzdbBwWQDRO1hGrtbuyA"
+                                 "value": "UC5BryYeCctyiTVe2RgtEC5w"
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 13,
-                              "publishedAt": "2026-12-17T23:37:05Z",
-                              "updatedAt": "2026-12-17T23:38:52Z"
+                              "likeCount": 8,
+                              "publishedAt": "2026-12-18T22:56:24Z",
+                              "updatedAt": "2026-12-18T22:56:24Z"
                            }
                         },
                         "canReply": true,
-                        "totalReplyCount": 3,
+                        "totalReplyCount": 2,
                         "isPublic": true
                      }
                   },
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "9X1OgeZbSLwrcOmEkbk84QzFP_o",
-                     "id": "UgwOH5O96Fzfu9f8tXV4AaABAg",
+                     "etag": "EBJ-try6WsZrJJbCRL9FpOgKCIA",
+                     "id": "UgyjD_yL1f_zAewaKoN4AaABAg",
                      "snippet": {
                         "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
-                        "videoId": "G9II4o4JKVM",
+                        "videoId": "T3N7bh52fDY",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "XFbxM0pxg2_epOIQeScHMlqlwuc",
-                           "id": "UgwOH5O96Fzfu9f8tXV4AaABAg",
+                           "etag": "1L5nntzDmp0pNrpVbC8FaWFO39Y",
+                           "id": "UgyjD_yL1f_zAewaKoN4AaABAg",
                            "snippet": {
                               "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
-                              "videoId": "G9II4o4JKVM",
-                              "textDisplay": "Siebe really gifted Kai a kids Spider-Man costume on his birthday stream and thought he'd get away with it \ud83d\ude02",
-                              "textOriginal": "Siebe really gifted Kai a kids Spider-Man costume on his birthday stream and thought he'd get away with it \ud83d\ude02",
-                              "authorDisplayName": "@ClipartClip-p3w",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/GOjPvmugijkBjZwK3RYs5GTeUW-xD91B7NrJh5E9jPKWpBSbw3WtX8iGPx3ovFbYUeLa6FD_=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@ClipartClip-p3w",
+                              "videoId": "T3N7bh52fDY",
+                              "textDisplay": "OSHA stands for the Occupational Safety and Health Administration, a U.S. federal agency within the Department of Labor created under the Occupational Safety and Health Act of 1970. Its main purpose is to make sure workers have safe, healthful jobs\u2014free from serious hazards and unlawful retaliation\u2014by setting rules, enforcing them, and helping businesses prevent injuries",
+                              "textOriginal": "OSHA stands for the Occupational Safety and Health Administration, a U.S. federal agency within the Department of Labor created under the Occupational Safety and Health Act of 1970. Its main purpose is to make sure workers have safe, healthful jobs\u2014free from serious hazards and unlawful retaliation\u2014by setting rules, enforcing them, and helping businesses prevent injuries",
+                              "authorDisplayName": "@TravNation",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/n5SXBpcr_1vzfvXE2oYa60phVnudQvPgIYf3BWsO0V8gK_ja-D4skD4Q8WtcjfkSr9ceUs7aBgE=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@TravNation",
                               "authorChannelId": {
-                                 "value": "UCPqKG4wp2RqP3SHPQauiTwg"
+                                 "value": "UCbs3puhlLu9f47SPpCUZ8bQ"
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 3,
-                              "publishedAt": "2026-12-18T02:25:26Z",
-                              "updatedAt": "2026-12-18T02:25:26Z"
+                              "likeCount": 9,
+                              "publishedAt": "2026-12-18T22:57:38Z",
+                              "updatedAt": "2026-12-18T22:57:38Z"
                            }
                         },
                         "canReply": true,
@@ -1745,7 +1539,140 @@
          "Videos": [
             {
                "kind": "youtube#video",
-               "etag": "G92M1Rj5Cjawb0O-hukwokAotK0",
+               "etag": "k2b8jDUwYBS9mcgBeh-F9wtM_Ns",
+               "id": "BZncMmXfBAw",
+               "snippet": {
+                  "publishedAt": "2026-12-19T03:13:15Z",
+                  "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
+                  "title": "Los and LaMelo\u2019s handshake \ud83d\ude2d #lospollostv #shorts",
+                  "description": "",
+                  "thumbnails": {
+                     "default": {
+                        "url": "https://i.ytimg.com/vi/BZncMmXfBAw/default.jpg",
+                        "width": 120,
+                        "height": 90
+                     },
+                     "medium": {
+                        "url": "https://i.ytimg.com/vi/BZncMmXfBAw/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                     },
+                     "high": {
+                        "url": "https://i.ytimg.com/vi/BZncMmXfBAw/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                     },
+                     "standard": {
+                        "url": "https://i.ytimg.com/vi/BZncMmXfBAw/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                     },
+                     "maxres": {
+                        "url": "https://i.ytimg.com/vi/BZncMmXfBAw/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                     }
+                  },
+                  "channelTitle": "LosPlug",
+                  "categoryId": "24",
+                  "liveBroadcastContent": "none",
+                  "defaultLanguage": "en",
+                  "localized": {
+                     "title": "Los and LaMelo\u2019s handshake \ud83d\ude2d #lospollostv #shorts",
+                     "description": ""
+                  },
+                  "defaultAudioLanguage": "en"
+               },
+               "contentDetails": {
+                  "duration": "PT50S",
+                  "dimension": "2d",
+                  "definition": "hd",
+                  "caption": "false",
+                  "licensedContent": true,
+                  "contentRating": {},
+                  "projection": "rectangular"
+               },
+               "statistics": {
+                  "viewCount": "1609",
+                  "likeCount": "100",
+                  "favoriteCount": "0",
+                  "commentCount": "4"
+               },
+               "duration_s": 50,
+               "Comments": [
+                  {
+                     "kind": "youtube#commentThread",
+                     "etag": "iFObR0Cejw4VQeMJzI9Ntk6ADtw",
+                     "id": "Ugy5vuTWdQzcEzEHZ914AaABAg",
+                     "snippet": {
+                        "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
+                        "videoId": "BZncMmXfBAw",
+                        "topLevelComment": {
+                           "kind": "youtube#comment",
+                           "etag": "GxsyIsrfN3ALL9qwchwj6alOfuk",
+                           "id": "Ugy5vuTWdQzcEzEHZ914AaABAg",
+                           "snippet": {
+                              "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
+                              "videoId": "BZncMmXfBAw",
+                              "textDisplay": "Los why\u2019d you photo bomb",
+                              "textOriginal": "Los why\u2019d you photo bomb",
+                              "authorDisplayName": "@Evil_kitt3n",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/BCDCK20yhsIMyRu-ldP06sUofWetZ4KFoMLJQ1p37WrftLFRbP-h3OhNUlDOLNr0z6BNg0yG=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@Evil_kitt3n",
+                              "authorChannelId": {
+                                 "value": "UCo_aN07yqJYydpuJIe47WgQ"
+                              },
+                              "canRate": true,
+                              "viewerRating": "none",
+                              "likeCount": 1,
+                              "publishedAt": "2026-12-19T03:21:55Z",
+                              "updatedAt": "2026-12-19T03:21:55Z"
+                           }
+                        },
+                        "canReply": true,
+                        "totalReplyCount": 0,
+                        "isPublic": true
+                     }
+                  },
+                  {
+                     "kind": "youtube#commentThread",
+                     "etag": "BzKWfAIWlyRKF7DOu7teAjusLqw",
+                     "id": "Ugzttz9yBStOkPVrC1x4AaABAg",
+                     "snippet": {
+                        "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
+                        "videoId": "BZncMmXfBAw",
+                        "topLevelComment": {
+                           "kind": "youtube#comment",
+                           "etag": "1d25s3fjVO3cHT8DgvoLI0buHm8",
+                           "id": "Ugzttz9yBStOkPVrC1x4AaABAg",
+                           "snippet": {
+                              "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
+                              "videoId": "BZncMmXfBAw",
+                              "textDisplay": "Los why did you eat my cookies",
+                              "textOriginal": "Los why did you eat my cookies",
+                              "authorDisplayName": "@brentdaly4257",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ni1Xs3hy0aq382VPl2i9z0l9cFVUYCO4GMa6HDBvg=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@brentdaly4257",
+                              "authorChannelId": {
+                                 "value": "UClNkrNOQArJ1rVZMZUlGs5w"
+                              },
+                              "canRate": true,
+                              "viewerRating": "none",
+                              "likeCount": 0,
+                              "publishedAt": "2026-12-19T03:38:14Z",
+                              "updatedAt": "2026-12-19T03:38:14Z"
+                           }
+                        },
+                        "canReply": true,
+                        "totalReplyCount": 0,
+                        "isPublic": true
+                     }
+                  }
+               ]
+            },
+            {
+               "kind": "youtube#video",
+               "etag": "7lakMtBo2PMtgGcz6S-27--ikz4",
                "id": "jGX1pplmOyw",
                "snippet": {
                   "publishedAt": "2026-12-18T01:02:46Z",
@@ -1799,218 +1726,75 @@
                   "projection": "rectangular"
                },
                "statistics": {
-                  "viewCount": "32647",
-                  "likeCount": "1145",
+                  "viewCount": "87621",
+                  "likeCount": "2550",
                   "favoriteCount": "0",
-                  "commentCount": "41"
+                  "commentCount": "73"
                },
+               "duration_s": 60,
                "Comments": [
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "KZqgYoc36BChe3XjwRNdipYazWs",
-                     "id": "Ugwjzap0iQF2OOMx-pF4AaABAg",
+                     "etag": "9_jpgyYNAD_Md0AAUJFrqZ963ik",
+                     "id": "UgwT1MODQqQKpLAcF4Z4AaABAg",
                      "snippet": {
                         "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
                         "videoId": "jGX1pplmOyw",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "4ZtSLejyQP8Xpi9wa3ZWycfY6JI",
-                           "id": "Ugwjzap0iQF2OOMx-pF4AaABAg",
+                           "etag": "4HRqw8k-_l0jfr6FFo8URQcPWvI",
+                           "id": "UgwT1MODQqQKpLAcF4Z4AaABAg",
                            "snippet": {
                               "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
                               "videoId": "jGX1pplmOyw",
-                              "textDisplay": "Ron looks like Rayman a little bit",
-                              "textOriginal": "Ron looks like Rayman a little bit",
-                              "authorDisplayName": "@MaxAce-wg9oi",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kAvXwKhF9W-758960a9XjLrXxvSdrZkX4XZl0vZ0CotMcCwuJe0HKveyMX8NMWQ9UFfw=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@MaxAce-wg9oi",
+                              "textDisplay": "",
+                              "textOriginal": "",
+                              "authorDisplayName": "@queststy1991",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/din-FFLMACBHHYlp5g1992GH0xJ7n74zE6cf6_FDaTHhfF0HKL1sBW-0bLcqeeozUVkzxmyGlg=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@queststy1991",
                               "authorChannelId": {
-                                 "value": "UCh0PIrm8ihCvarijF_Av0gQ"
+                                 "value": "UCttDLkww1_gjhzLHzAcYEKQ"
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 65,
-                              "publishedAt": "2026-12-18T01:33:00Z",
-                              "updatedAt": "2026-12-18T01:33:13Z"
-                           }
-                        },
-                        "canReply": true,
-                        "totalReplyCount": 4,
-                        "isPublic": true
-                     }
-                  },
-                  {
-                     "kind": "youtube#commentThread",
-                     "etag": "8IdEqN8NlG7bxlaFhOtwKhcXYlc",
-                     "id": "UgxJ2fHrHzeSKS1LACd4AaABAg",
-                     "snippet": {
-                        "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
-                        "videoId": "jGX1pplmOyw",
-                        "topLevelComment": {
-                           "kind": "youtube#comment",
-                           "etag": "HX6sGXQA6Tlw4UGp5zUSqjrZR1M",
-                           "id": "UgxJ2fHrHzeSKS1LACd4AaABAg",
-                           "snippet": {
-                              "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
-                              "videoId": "jGX1pplmOyw",
-                              "textDisplay": "Caseoh being Pac-Man is gold",
-                              "textOriginal": "Caseoh being Pac-Man is gold",
-                              "authorDisplayName": "@GoosesFancyFingers",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/KcyEJuKp34d0qI2VOZskHMJhKHTtXpGU5CrxJUfKjYCDkIETidpPr_-ZmBb7iia7ghQmIXS_=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@GoosesFancyFingers",
-                              "authorChannelId": {
-                                 "value": "UCJbredBVAqqBR6wsLkWsO8A"
-                              },
-                              "canRate": true,
-                              "viewerRating": "none",
-                              "likeCount": 36,
-                              "publishedAt": "2026-12-18T01:49:40Z",
-                              "updatedAt": "2026-12-18T01:49:40Z"
+                              "likeCount": 166,
+                              "publishedAt": "2026-12-18T02:51:42Z",
+                              "updatedAt": "2026-12-18T02:51:42Z",
+                              "imageUrl": "https://i.ytimg.com/c_exp/UgwT1MODQqQKpLAcF4Z4AaABAg/IMWPkr7o1TSO8_webp_animated_original_aspect_ratio.webp?sqp=CIbkl9kGGOCoAQ==&rs=AOn4CLA-m9EcvhypfEbDbrPLoV3TASawSg"
                            }
                         },
                         "canReply": true,
                         "totalReplyCount": 1,
                         "isPublic": true
                      }
-                  }
-               ]
-            },
-            {
-               "kind": "youtube#video",
-               "etag": "aPAfnFT9MrP6sm-aygxleUo5niA",
-               "id": "Q6zTVik0wBE",
-               "snippet": {
-                  "publishedAt": "2026-12-17T23:00:30Z",
-                  "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
-                  "title": "THE CRAZIEST CAR CHASE WE\u2019VE EVER SEEN ENDED IN MOST UNEXPECTED WAY! ",
-                  "description": "\ud83d\udfe2 Watch LosPollosTV Live On Kick - https://kick.com/lospollostv\n\n\ud83d\udc25 Follow Twitter \u25ba https://twitter.com/lospollostv\n\ud83d\udcf8 Follow Instagram \u25ba https://www.instagram.com/lospollosig\n\ud83c\udfa5 Subscribe \u25ba https://www.youtube.com/LosPollosTV1\n\ud83c\udfa4 Join Discord \u25ba https://discord.com/invite/snipesquad\n\ud83d\udce9 Business \u25ba lospollostv@gmail.com\n\nVideo Editor/Channel Manager \nhttps://twitter.com/duhjaip\nemail: jaipedits@gmail.com\n\nThumb by - https://x.com/DennakoDesigns\n\n#lospollostv",
-                  "thumbnails": {
-                     "default": {
-                        "url": "https://i.ytimg.com/vi/Q6zTVik0wBE/default.jpg",
-                        "width": 120,
-                        "height": 90
-                     },
-                     "medium": {
-                        "url": "https://i.ytimg.com/vi/Q6zTVik0wBE/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                     },
-                     "high": {
-                        "url": "https://i.ytimg.com/vi/Q6zTVik0wBE/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                     },
-                     "standard": {
-                        "url": "https://i.ytimg.com/vi/Q6zTVik0wBE/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                     },
-                     "maxres": {
-                        "url": "https://i.ytimg.com/vi/Q6zTVik0wBE/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                     },
-                     "uhd": {
-                        "url": "https://i.ytimg.com/vi/Q6zTVik0wBE/uhddefault.jpg",
-                        "width": 3840,
-                        "height": 2160
-                     }
-                  },
-                  "channelTitle": "LosPlug",
-                  "tags": [
-                     "lospollostv",
-                     "lospollostv highlights",
-                     "lospollostv reacts",
-                     "lospollostv and dad react",
-                     "lospollostv dad",
-                     "lospollostv and dad"
-                  ],
-                  "categoryId": "24",
-                  "liveBroadcastContent": "none",
-                  "defaultLanguage": "en",
-                  "localized": {
-                     "title": "THE CRAZIEST CAR CHASE WE\u2019VE EVER SEEN ENDED IN MOST UNEXPECTED WAY! ",
-                     "description": "\ud83d\udfe2 Watch LosPollosTV Live On Kick - https://kick.com/lospollostv\n\n\ud83d\udc25 Follow Twitter \u25ba https://twitter.com/lospollostv\n\ud83d\udcf8 Follow Instagram \u25ba https://www.instagram.com/lospollosig\n\ud83c\udfa5 Subscribe \u25ba https://www.youtube.com/LosPollosTV1\n\ud83c\udfa4 Join Discord \u25ba https://discord.com/invite/snipesquad\n\ud83d\udce9 Business \u25ba lospollostv@gmail.com\n\nVideo Editor/Channel Manager \nhttps://twitter.com/duhjaip\nemail: jaipedits@gmail.com\n\nThumb by - https://x.com/DennakoDesigns\n\n#lospollostv"
-                  },
-                  "defaultAudioLanguage": "en"
-               },
-               "contentDetails": {
-                  "duration": "PT1H3M53S",
-                  "dimension": "2d",
-                  "definition": "hd",
-                  "caption": "false",
-                  "licensedContent": true,
-                  "contentRating": {},
-                  "projection": "rectangular"
-               },
-               "statistics": {
-                  "viewCount": "154160",
-                  "likeCount": "2746",
-                  "favoriteCount": "0",
-                  "commentCount": "145"
-               },
-               "Comments": [
-                  {
-                     "kind": "youtube#commentThread",
-                     "etag": "sZ3U_CrS27t-IaLHn84zEsfipko",
-                     "id": "Ugw97HaQXAbOYlpozKR4AaABAg",
-                     "snippet": {
-                        "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
-                        "videoId": "Q6zTVik0wBE",
-                        "topLevelComment": {
-                           "kind": "youtube#comment",
-                           "etag": "IqyMaKX_YjpgHWAjrgZIYwdNKbg",
-                           "id": "Ugw97HaQXAbOYlpozKR4AaABAg",
-                           "snippet": {
-                              "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
-                              "videoId": "Q6zTVik0wBE",
-                              "textDisplay": "The way his chat took over the police live stream was comedy gold",
-                              "textOriginal": "The way his chat took over the police live stream was comedy gold",
-                              "authorDisplayName": "@Joey_Mama2",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/0vXpiFr39DaYkPZmrIGelFmWZ6Y2sDL5KwzVWvLfeoXCSz-QkMEqYvftICpvFIOsKvk8VLfHlw=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@Joey_Mama2",
-                              "authorChannelId": {
-                                 "value": "UCojargxU40OLvrZciHZqr1g"
-                              },
-                              "canRate": true,
-                              "viewerRating": "none",
-                              "likeCount": 101,
-                              "publishedAt": "2026-12-18T00:24:54Z",
-                              "updatedAt": "2026-12-18T00:25:07Z"
-                           }
-                        },
-                        "canReply": true,
-                        "totalReplyCount": 0,
-                        "isPublic": true
-                     }
                   },
                   {
                      "kind": "youtube#commentThread",
-                     "etag": "2fR7mnm5uYcr-BgZWnc9EqZ12Vw",
-                     "id": "Ugwfq8OE4d5V1b5OKbl4AaABAg",
+                     "etag": "M_YrM-mhf68CHKiCW1WuKYpBFpk",
+                     "id": "Ugz_geIAMK8W1OjUimB4AaABAg",
                      "snippet": {
                         "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
-                        "videoId": "Q6zTVik0wBE",
+                        "videoId": "jGX1pplmOyw",
                         "topLevelComment": {
                            "kind": "youtube#comment",
-                           "etag": "7yxUDu6i3TWECsZ5pzIYXcX7S6w",
-                           "id": "Ugwfq8OE4d5V1b5OKbl4AaABAg",
+                           "etag": "h6nRo5BEz3D3Ni8FuaXKaK9DPU8",
+                           "id": "Ugz_geIAMK8W1OjUimB4AaABAg",
                            "snippet": {
                               "channelId": "UCQDZ2iQNBgu5NPHyuki7MfA",
-                              "videoId": "Q6zTVik0wBE",
-                              "textDisplay": "Just sat on the couch. Got my dinner on my lap. Manager wasn\u2019t a bitch today. Only had 3 red lights on my way home. \n\nThen I\u2019m greeted to Los and Wad. \n\nIndeed, today was a good day.",
-                              "textOriginal": "Just sat on the couch. Got my dinner on my lap. Manager wasn\u2019t a bitch today. Only had 3 red lights on my way home. \n\nThen I\u2019m greeted to Los and Wad. \n\nIndeed, today was a good day.",
-                              "authorDisplayName": "@ZEKEMETALHEAD",
-                              "authorProfileImageUrl": "https://yt3.ggpht.com/fQfFkoxFlLllVWA9lx-rF6bZ5dkj3ePinxwxUxd0SEonfk97wycg1El2_AJZ3zpRm6ypYTjTjw=s48-c-k-c0x00ffffff-no-rj",
-                              "authorChannelUrl": "http://www.youtube.com/@ZEKEMETALHEAD",
+                              "videoId": "jGX1pplmOyw",
+                              "textDisplay": "Dont worry Los, you should see Cuffem",
+                              "textOriginal": "Dont worry Los, you should see Cuffem",
+                              "authorDisplayName": "@Jwalk-h1v",
+                              "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lm_zOZN6FVCMC9XEgozZJNxopPmyd0qspJwRJFxH0emdOvBN8EgbvmEsBy4G2A8EPFaA=s48-c-k-c0x00ffffff-no-rj",
+                              "authorChannelUrl": "http://www.youtube.com/@Jwalk-h1v",
                               "authorChannelId": {
-                                 "value": "UCRGSvbLUWwvRdOoh-0GZhog"
+                                 "value": "UCsdXXvTNxndZzBE-5N8vHyw"
                               },
                               "canRate": true,
                               "viewerRating": "none",
-                              "likeCount": 85,
-                              "publishedAt": "2026-12-18T00:04:57Z",
-                              "updatedAt": "2026-12-18T00:04:57Z"
+                              "likeCount": 218,
+                              "publishedAt": "2026-12-18T02:32:58Z",
+                              "updatedAt": "2026-12-18T02:32:58Z"
                            }
                         },
                         "canReply": true,
@@ -2023,7 +1807,7 @@
          ]
       }
    },
-   "Twitch_Data": {
+   "twitch_data": {
       "flight23white": {
          "Name": "NotYourAverageFlight",
          "Clips": []
@@ -2043,7 +1827,7 @@
                "game_id": "509658",
                "language": "en",
                "title": "marlon loses aura",
-               "view_count": 1114,
+               "view_count": 1783,
                "created_at": "2026-12-17T05:02:26Z",
                "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0aeb1904-ea05-4e2a-9a8d-9110c4d3b09d/landscape/thumb/thumb-0000000000-480x272.jpg",
                "duration": 13.2,
@@ -2051,22 +1835,22 @@
                "is_featured": false
             },
             {
-               "id": "ExuberantMagnificentMuleKappaRoss-2UI2jll0wVL-CzQP",
-               "url": "https://www.twitch.tv/marlon/clip/ExuberantMagnificentMuleKappaRoss-2UI2jll0wVL-CzQP",
-               "embed_url": "https://clips.twitch.tv/embed?clip=ExuberantMagnificentMuleKappaRoss-2UI2jll0wVL-CzQP",
+               "id": "StormyFunQueleaHassaanChop-uUCF0GoXtyyc9XBs",
+               "url": "https://www.twitch.tv/marlon/clip/StormyFunQueleaHassaanChop-uUCF0GoXtyyc9XBs",
+               "embed_url": "https://clips.twitch.tv/embed?clip=StormyFunQueleaHassaanChop-uUCF0GoXtyyc9XBs",
                "broadcaster_id": "1019733647",
                "broadcaster_name": "Marlon",
-               "creator_id": "1615303562",
-               "creator_name": "amaaniiii333",
-               "video_id": "2960882060",
+               "creator_id": "1416211467",
+               "creator_name": "M3LG_ZA",
+               "video_id": "2961660241",
                "game_id": "509658",
                "language": "en",
-               "title": "Marlon arua",
-               "view_count": 375,
-               "created_at": "2026-12-17T02:21:23Z",
-               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ccf00361-1ab2-4a4f-ab5b-e0a2cee6d0fd/landscape/thumb/thumb-0000000000-480x272.jpg",
-               "duration": 19.9,
-               "vod_offset": 2080,
+               "title": "SILKY DEFO OUT",
+               "view_count": 870,
+               "created_at": "2026-12-18T02:04:35Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2e380f30-97cb-4e9b-8cab-3e656603021e/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 35,
+               "vod_offset": 8275,
                "is_featured": false
             }
          ]
@@ -2075,41 +1859,41 @@
          "Name": "IShowSpeed",
          "Clips": [
             {
-               "id": "GloriousBlitheZucchiniBuddhaBar-r1rdJy6BNR8ySJAJ",
-               "url": "https://www.twitch.tv/ishowspeed/clip/GloriousBlitheZucchiniBuddhaBar-r1rdJy6BNR8ySJAJ",
-               "embed_url": "https://clips.twitch.tv/embed?clip=GloriousBlitheZucchiniBuddhaBar-r1rdJy6BNR8ySJAJ",
+               "id": "ResoluteMoldyMelonPJSalt-22a5ott6OyFY7gcC",
+               "url": "https://www.twitch.tv/ishowspeed/clip/ResoluteMoldyMelonPJSalt-22a5ott6OyFY7gcC",
+               "embed_url": "https://clips.twitch.tv/embed?clip=ResoluteMoldyMelonPJSalt-22a5ott6OyFY7gcC",
                "broadcaster_id": "220476955",
                "broadcaster_name": "IShowSpeed",
-               "creator_id": "490895616",
-               "creator_name": "panosr_",
-               "video_id": "2911712860",
-               "game_id": "509672",
+               "creator_id": "1350070553",
+               "creator_name": "prime__skiller",
+               "video_id": "2947160541",
+               "game_id": "509658",
                "language": "en",
-               "title": "speed meeting Annabelle",
-               "view_count": 129,
-               "created_at": "2026-12-16T15:36:56Z",
-               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a331ae9d-f9f6-464e-b0dd-3254bf8ea8b8/landscape/thumb/thumb-0000000000-480x272.jpg",
-               "duration": 30,
-               "vod_offset": 1800,
+               "title": "new",
+               "view_count": 46,
+               "created_at": "2026-12-17T14:08:36Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2ee44b24-6cb7-4ed5-95f6-eb23f11c9f02/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 60,
+               "vod_offset": 650,
                "is_featured": false
             },
             {
-               "id": "FunnyPuzzledConsoleThunBeast-PVeAcAS2MAeVb5-K",
-               "url": "https://www.twitch.tv/ishowspeed/clip/FunnyPuzzledConsoleThunBeast-PVeAcAS2MAeVb5-K",
-               "embed_url": "https://clips.twitch.tv/embed?clip=FunnyPuzzledConsoleThunBeast-PVeAcAS2MAeVb5-K",
+               "id": "RelievedArbitraryFoxItsBoshyTime-T11fUTFJbTt5oHql",
+               "url": "https://www.twitch.tv/ishowspeed/clip/RelievedArbitraryFoxItsBoshyTime-T11fUTFJbTt5oHql",
+               "embed_url": "https://clips.twitch.tv/embed?clip=RelievedArbitraryFoxItsBoshyTime-T11fUTFJbTt5oHql",
                "broadcaster_id": "220476955",
                "broadcaster_name": "IShowSpeed",
-               "creator_id": "417194449",
-               "creator_name": "ViruScan_",
-               "video_id": "2932319814",
-               "game_id": "1867279146",
+               "creator_id": "1620398347",
+               "creator_name": "alameen759",
+               "video_id": "2947160541",
+               "game_id": "509658",
                "language": "en",
-               "title": "part3",
-               "view_count": 121,
-               "created_at": "2026-12-16T19:59:14Z",
-               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1b6eb6d7-f664-48ef-87f7-64418f700081/landscape/thumb/thumb-0000000000-480x272.jpg",
-               "duration": 5,
-               "vod_offset": 5833,
+               "title": "\ud83e\udd79\ud83e\udd79",
+               "view_count": 38,
+               "created_at": "2026-12-17T21:52:27Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e5fa9f11-fc58-48ac-9fd9-d4b426a718f5/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 30,
+               "vod_offset": 260,
                "is_featured": false
             }
          ]
@@ -2117,25 +1901,6 @@
       "stableronaldo": {
          "Name": "Stable Ronaldo",
          "Clips": [
-            {
-               "id": "VastCleanLettuceOSkomodo-jIYXIDDqDSA3PsyA",
-               "url": "https://www.twitch.tv/stableronaldo/clip/VastCleanLettuceOSkomodo-jIYXIDDqDSA3PsyA",
-               "embed_url": "https://clips.twitch.tv/embed?clip=VastCleanLettuceOSkomodo-jIYXIDDqDSA3PsyA",
-               "broadcaster_id": "246450563",
-               "broadcaster_name": "stableronaldo",
-               "creator_id": "956158274",
-               "creator_name": "its_LoKiiii",
-               "video_id": "2960709275",
-               "game_id": "509658",
-               "language": "en",
-               "title": "arky u got mail",
-               "view_count": 3157,
-               "created_at": "2026-12-16T23:30:18Z",
-               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4b230566-983c-4c7c-aa6a-5ce0656d4063/landscape/thumb/thumb-0000000000-480x272.jpg",
-               "duration": 12.2,
-               "vod_offset": 4927,
-               "is_featured": false
-            },
             {
                "id": "SingleTameDelicataPhilosoraptor-aHIeA1GI9mBxwQgA",
                "url": "https://www.twitch.tv/stableronaldo/clip/SingleTameDelicataPhilosoraptor-aHIeA1GI9mBxwQgA",
@@ -2148,11 +1913,30 @@
                "game_id": "509658",
                "language": "en",
                "title": "broooo",
-               "view_count": 1793,
+               "view_count": 3504,
                "created_at": "2026-12-18T02:04:01Z",
                "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/66d2a59e-fe96-4f18-a77a-62a8c5c281ae/landscape/thumb/thumb-0000000000-480x272.jpg",
                "duration": 30,
                "vod_offset": 13713,
+               "is_featured": false
+            },
+            {
+               "id": "TenderRenownedRuffOSkomodo-mzraV3i-F_3LlT_Q",
+               "url": "https://www.twitch.tv/stableronaldo/clip/TenderRenownedRuffOSkomodo-mzraV3i-F_3LlT_Q",
+               "embed_url": "https://clips.twitch.tv/embed?clip=TenderRenownedRuffOSkomodo-mzraV3i-F_3LlT_Q",
+               "broadcaster_id": "246450563",
+               "broadcaster_name": "stableronaldo",
+               "creator_id": "891552629",
+               "creator_name": "Madslash1",
+               "video_id": "2961593268",
+               "game_id": "509658",
+               "language": "en",
+               "title": "LMFAO",
+               "view_count": 1387,
+               "created_at": "2026-12-18T01:51:14Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a0a39c54-e626-4bfc-a0f2-929db49aae2c/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 30,
+               "vod_offset": 12935,
                "is_featured": false
             }
          ]
@@ -2161,41 +1945,41 @@
          "Name": "Jynxzi",
          "Clips": [
             {
-               "id": "DarlingEntertainingTaroArsonNoSexy-MXOAFITZ6Mc8ahbK",
-               "url": "https://www.twitch.tv/jynxzi/clip/DarlingEntertainingTaroArsonNoSexy-MXOAFITZ6Mc8ahbK",
-               "embed_url": "https://clips.twitch.tv/embed?clip=DarlingEntertainingTaroArsonNoSexy-MXOAFITZ6Mc8ahbK",
+               "id": "TameSteamyInternBuddhaBar-n1DxoFAPQW3loPcx",
+               "url": "https://www.twitch.tv/jynxzi/clip/TameSteamyInternBuddhaBar-n1DxoFAPQW3loPcx",
+               "embed_url": "https://clips.twitch.tv/embed?clip=TameSteamyInternBuddhaBar-n1DxoFAPQW3loPcx",
                "broadcaster_id": "411377640",
                "broadcaster_name": "Jynxzi",
-               "creator_id": "704434970",
-               "creator_name": "lNloctua",
-               "video_id": "2960593112",
-               "game_id": "743",
+               "creator_id": "537975957",
+               "creator_name": "troy431",
+               "video_id": "2961411406",
+               "game_id": "460630",
                "language": "en",
-               "title": "CANCELLED",
-               "view_count": 2230,
-               "created_at": "2026-12-16T21:12:38Z",
-               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d01e3ec7-4ef7-4680-80b8-ae167c4ef151/landscape/thumb/thumb-0000000000-480x272.jpg",
-               "duration": 10.4,
-               "vod_offset": 5578,
+               "title": "lil beck",
+               "view_count": 2153,
+               "created_at": "2026-12-17T20:18:02Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f9c8e763-f558-4d15-b1da-28b6cca7f7c7/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 30,
+               "vod_offset": 6754,
                "is_featured": false
             },
             {
-               "id": "BlightedEnjoyableSwordSquadGoals-qLy_NhpEjpeiBNeJ",
-               "url": "https://www.twitch.tv/jynxzi/clip/BlightedEnjoyableSwordSquadGoals-qLy_NhpEjpeiBNeJ",
-               "embed_url": "https://clips.twitch.tv/embed?clip=BlightedEnjoyableSwordSquadGoals-qLy_NhpEjpeiBNeJ",
+               "id": "ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq",
+               "url": "https://www.twitch.tv/jynxzi/clip/ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq",
+               "embed_url": "https://clips.twitch.tv/embed?clip=ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq",
                "broadcaster_id": "411377640",
                "broadcaster_name": "Jynxzi",
-               "creator_id": "443484920",
-               "creator_name": "Bullhee",
-               "video_id": "2960593112",
-               "game_id": "509658",
+               "creator_id": "1460009508",
+               "creator_name": "zyvro_edits",
+               "video_id": "2962373907",
+               "game_id": "743",
                "language": "en",
-               "title": "ALIEN GAMBIT",
-               "view_count": 991,
-               "created_at": "2026-12-16T20:24:13Z",
-               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c4859e2b-45f0-4b9b-a1f1-41cffcc7e98b/landscape/thumb/thumb-0000000000-480x272.jpg",
-               "duration": 12.4,
-               "vod_offset": 2664,
+               "title": "holy rare one",
+               "view_count": 1283,
+               "created_at": "2026-12-18T23:11:06Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/870b1755-af4c-4c54-bd39-fe03c75d85f0/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 15.8,
+               "vod_offset": 11564,
                "is_featured": false
             }
          ]
@@ -2204,41 +1988,41 @@
          "Name": "Kai Cenat",
          "Clips": [
             {
-               "id": "SincereKitschyMetalDoggo-LKwY_ofDC5XujtFu",
-               "url": "https://www.twitch.tv/kaicenat/clip/SincereKitschyMetalDoggo-LKwY_ofDC5XujtFu",
-               "embed_url": "https://clips.twitch.tv/embed?clip=SincereKitschyMetalDoggo-LKwY_ofDC5XujtFu",
+               "id": "IncredulousFastPotWTRuck-Bo6202mM0jLP22nC",
+               "url": "https://www.twitch.tv/kaicenat/clip/IncredulousFastPotWTRuck-Bo6202mM0jLP22nC",
+               "embed_url": "https://clips.twitch.tv/embed?clip=IncredulousFastPotWTRuck-Bo6202mM0jLP22nC",
                "broadcaster_id": "641972806",
                "broadcaster_name": "KaiCenat",
-               "creator_id": "1093553525",
-               "creator_name": "roy_vanis",
-               "video_id": "2959980078",
+               "creator_id": "191849964",
+               "creator_name": "LINK_EZ",
+               "video_id": "2962301983",
                "game_id": "509658",
                "language": "en",
-               "title": "SomethingAboutChickens X Kai",
-               "view_count": 171,
-               "created_at": "2026-12-16T12:23:50Z",
-               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/86f7551e-76d6-4d60-836b-1df95eb24ad6/landscape/thumb/thumb-0000000000-480x272.jpg",
-               "duration": 29.3,
-               "vod_offset": 11960,
+               "title": "W shoutout",
+               "view_count": 1322,
+               "created_at": "2026-12-18T18:38:37Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ef11856c-257a-4da1-907a-2a65503a5cc8/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 30,
+               "vod_offset": 330,
                "is_featured": false
             },
             {
-               "id": "BigAdventurousGooseSwiftRage-WKyq-nxN-PkmWz_G",
-               "url": "https://www.twitch.tv/kaicenat/clip/BigAdventurousGooseSwiftRage-WKyq-nxN-PkmWz_G",
-               "embed_url": "https://clips.twitch.tv/embed?clip=BigAdventurousGooseSwiftRage-WKyq-nxN-PkmWz_G",
+               "id": "BashfulBigGoblinDxAbomb-alMOTqfqp5bp0FS9",
+               "url": "https://www.twitch.tv/kaicenat/clip/BashfulBigGoblinDxAbomb-alMOTqfqp5bp0FS9",
+               "embed_url": "https://clips.twitch.tv/embed?clip=BashfulBigGoblinDxAbomb-alMOTqfqp5bp0FS9",
                "broadcaster_id": "641972806",
                "broadcaster_name": "KaiCenat",
-               "creator_id": "1530307340",
-               "creator_name": "theultimateclipspage",
-               "video_id": "2959980078",
+               "creator_id": "1315151002",
+               "creator_name": "Benjaminsunda",
+               "video_id": "2962301983",
                "game_id": "509658",
                "language": "en",
-               "title": "lmao",
-               "view_count": 120,
-               "created_at": "2026-12-16T08:07:32Z",
-               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/897a9568-9048-433b-8616-c7ca08f956ce/landscape/thumb/thumb-0000000000-480x272.jpg",
-               "duration": 60,
-               "vod_offset": 1209,
+               "title": "he was finna scam\ud83d\ude02\ud83d\ude02",
+               "view_count": 496,
+               "created_at": "2026-12-18T19:07:14Z",
+               "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/84fe987c-4bbe-458d-abdd-99897630e719/landscape/thumb/thumb-0000000000-480x272.jpg",
+               "duration": 16.7,
+               "vod_offset": 1991,
                "is_featured": false
             }
          ]
@@ -2258,7 +2042,7 @@
                "game_id": "509658",
                "language": "en",
                "title": "car",
-               "view_count": 430,
+               "view_count": 819,
                "created_at": "2026-12-17T06:28:00Z",
                "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f2354376-9f63-4ba8-a9fa-323d512172dd/landscape/thumb/thumb-0000000000-480x272.jpg",
                "duration": 60,
@@ -2277,7 +2061,7 @@
                "game_id": "509658",
                "language": "en",
                "title": "hahha",
-               "view_count": 141,
+               "view_count": 230,
                "created_at": "2026-12-17T06:37:16Z",
                "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ee16602e-eee6-450d-8861-a545f3d3c3b3/landscape/thumb/thumb-0000000000-480x272.jpg",
                "duration": 60,
@@ -2293,80 +2077,88 @@
             "source": "youtube",
             "title": "FlighReacts To MrBeast I Recreated Video Games in Real Life!",
             "url": "https://www.youtube.com/watch?v=gXJTQWJiIeM",
+            "upload_id": "gXJTQWJiIeM",
             "reason": [
-               "The video has a clear hook: reacting to the outrageous recreation of popular games.",
-               "It amassed 76,646 views and 1,468 likes, indicating strong audience interest.",
-               "The clip showcases Flight\u2019s comedic reaction to MrBeast-style gameplay, ideal for short\u2011form humor."
+               "High view count (154k) and over 200\u202flikes \u2013 the audience is already engaged.",
+               "The title promises a literal recreation of a popular MrBeast video\u2011game challenge, which should spark curiosity with no extra context needed.",
+               "Comments highlight surprise (\u201cWhy flight look like Devin Vassell\u201d) indicating a clear payoff moment when the recreation actually happens."
             ]
          },
          {
             "source": "youtube",
             "title": "Can 1 Champion beat 4 Silvers?",
             "url": "https://www.youtube.com/watch?v=c2_MzBFsjrs",
+            "upload_id": "c2_MzBFsjrs",
             "reason": [
-               "Features a high\u2011stakes challenge with clear payoff: one champion vs. four silvers.",
-               "The video has over half a million views and 8,886 likes, showing high engagement.",
-               "It offers quick, suspenseful moments perfect for a 30\u2011second vertical edit."
+               "Over a million views and 16k likes \u2013 it\u2019s proven to be a hit in the R6 community.",
+               "The hook is instantly obvious: a single champion vs four silvers, a classic \u201cDavid vs Goliath\u201d setup that requires no explanation.",
+               "The comments show viewers debating strategy (\u201c1 silver vs Jynxzi\u201d) hinting at a clear payoff when the match plays out."
             ]
          },
          {
             "source": "youtube",
-            "title": "Christmas With AMP",
-            "url": "https://www.youtube.com/watch?v=Cr21bwsfvYg",
+            "title": "I Tried Using Eye Tracker..",
+            "url": "https://www.youtube.com/watch?v=WK7-MxwIrgE",
+            "upload_id": "WK7-MxwIrgE",
             "reason": [
-               "Hooked by the festive setting and AMP\u2019s antics in a short format.",
-               "The clip has 315k views and 7.2k likes, proving it resonates with viewers.",
-               "It delivers a quick payoff \u2013 a humorous Christmas moment that works well without long setup."
+               "Stable Ronaldo\u2019s channel has 200k+ views on this clip \u2013 the concept is already popular.",
+               "The title gives a clear, quirky hook: attempting an eye\u2011tracker in a gaming setting; viewers instantly know what to expect without setup.",
+               "Comments (\u201cBoba gon be furious\u201d) point to a humorous payoff when the tracker fails or succeeds."
             ]
          },
          {
             "source": "youtube",
-            "title": "Kai Cenat Crashes Out On His Cameraman Siebe Over A Troll Birthday Gift \ud83d\ude02",
-            "url": "https://www.youtube.com/watch?v=G9II4o4JKVM",
+            "title": "Kai Cenat Tries IShowSpeed's Shoes For The First Time \ud83e\uddbe",
+            "url": "https://www.youtube.com/watch?v=WatrHw81o3s",
+            "upload_id": "WatrHw81o3s",
             "reason": [
-               "The title itself is a punchy hook \u2013 a cameraman crashing over a gag gift.",
-               "It has 60.5k views and 1.2k likes, showing it\u2019s popular for short\u2011form content.",
-               "The clip offers instant humor and a clear payoff in under 15 seconds."
+               "109k views and 1.8k likes show a decent reach for a short clip.",
+               "The hook \u2013 two big personalities meeting over shoes \u2013 is instantly engaging; no background needed.",
+               "Comments reference the \u201cglow\u2011up\u201d moment, hinting at a satisfying payoff when the shoes are worn."
             ]
          },
          {
             "source": "youtube",
-            "title": "\u201cI\u2019m not human\u201d \ud83d\ude2d #lospollostv #shorts",
-            "url": "https://www.youtube.com/watch?v=jGX1pplmOyw",
+            "title": "Steal or No Steal. Who wins? \ud83e\udd17 #marlon #mar3lg #twitchclips #shorts",
+            "url": "https://www.youtube.com/watch?v=VfhNiwIjtxk",
+            "upload_id": "VfhNiwIjtxk",
             "reason": [
-               "Short, snappy title with a comedic hook that grabs attention.",
-               "With 32.6k views and 1.1k likes it\u2019s a proven crowd\u2011pleaser.",
-               "The clip is brief and delivers an instant payoff \u2013 perfect for vertical cuts."
+               "Over 100k views and 1.5k likes on a short \u2013 it\u2019s already performing well.",
+               "The title offers a clear conflict (steal vs no steal) that instantly invites viewers to see who comes out on top.",
+               "Comments (\u201cJe suis content que silky est rester core\u201d) signal a satisfying payoff when the final decision is made."
             ]
          },
          {
             "source": "twitch",
             "title": "marlon loses aura",
             "url": "https://www.twitch.tv/marlon/clip/GlutenFreeDignifiedMacaroniRalpherZ-TGrfO8a9XimaV4Xd",
+            "upload_id": "GlutenFreeDignifiedMacaroniRalpherZ-TGrfO8a9XimaV4Xd",
             "reason": [
-               "Short 13.2\u2011second clip with a clear, funny moment of Marlon losing his aura.",
-               "The clip has over 1k views and 375 likes, indicating good engagement for quick content.",
-               "Its brevity makes it ideal for a 30\u2011second edit."
+               "13\u2011second clip with 1.7k views \u2013 concise and easy to edit into a vertical reel.",
+               "The title gives an immediate hook: a comedic \u201closes aura\u201d moment that requires no setup.",
+               "View count suggests the clip is already funny enough for quick consumption."
             ]
          },
          {
             "source": "twitch",
-            "title": "speed meeting Annabelle",
-            "url": "https://www.twitch.tv/ishowspeed/clip/GloriousBlitheZucchiniBuddhaBar-r1rdJy6BNR8ySJAJ",
+            "title": "SILKY DEFO OUT",
+            "url": "https://www.twitch.tv/marlon/clip/StormyFunQueleaHassaanChop-uUCF0GoXtyyc9XBs",
+            "upload_id": "StormyFunQueleaHassaanChop-uUCF0GoXtyyc9XBs",
             "reason": [
-               "A 30\u2011second clip that showcases IShowSpeed\u2019s comedic interaction with a character named Annabelle.",
-               "It has 129 views, showing it\u2019s shareable for short\u2011form platforms.",
-               "The moment is punchy and requires minimal setup."
+               "35\u2011second clip with 870 views \u2013 long enough for a mini\u2011story but short enough to fit vertical format.",
+               "The title hints at a comedic \u201cdefeat\u201d moment that\u2019s instantly relatable in gaming culture.",
+               "Comments show humor (\u201cSILKY DEFO OUT\u201d) pointing to a clear payoff when the defeat happens."
             ]
          },
          {
             "source": "twitch",
-            "title": "SomethingAboutChickens X Kai",
-            "url": "https://www.twitch.tv/kaicenat/clip/SincereKitschyMetalDoggo-LKwY_ofDC5XujtFu",
+            "title": "broooo",
+            "url": "https://www.twitch.tv/stableronaldo/clip/SingleTameDelicataPhilosoraptor-aHIeA1GI9mBxwQgA",
+            "upload_id": "SingleTameDelicataPhilosoraptor-aHIeA1GI9mBxwQgA",
             "reason": [
-               "A 29\u2011second clip featuring a humorous chicken scene with Kai Cenat.",
-               "With 171 views and 120 likes, it\u2019s proven to entertain short\u2011form audiences.",
-               "The clip offers a quick payoff that fits perfectly into a vertical edit."
+               "30\u2011second clip with 3.5k views \u2013 enough traction for a viral short.",
+               "The title \u201cbroooo\u201d signals an over\u2011the\u2011top reaction that needs no context to be funny.",
+               "View count and comments (\u201cLMFAO\u201d) confirm it\u2019s already resonating with the audience."
             ]
          }
       ]

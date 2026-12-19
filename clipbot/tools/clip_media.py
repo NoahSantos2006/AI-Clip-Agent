@@ -1,6 +1,8 @@
 # REGULAR
 from pathlib import Path
 import json
+import logging
+logger = logging.getLogger(__name__)
 
 # YT-DLP
 from yt_dlp import YoutubeDL
@@ -32,24 +34,24 @@ def download_video(url: str) -> dict:
         "duration": duration
     }
 
-def transcribe(video_path: Path, model: WhisperModel) -> str:
 
-    segments, _ = model.transcribe(str(video_path), word_timestamps=True, vad_filter=True, log_progress=True)
+def transcribe(video_path: Path, model: WhisperModel) -> list[dict]:
 
-    transcript = [
-        {
-            "start": round(seg.start, 2),
-            "end": round(seg.end, 2),
-            "text": seg.text.strip(),
-            "words": [
-                {"start": round(w.start, 2), "end": round(w.end, 2), "word": w.word.strip()}
-                for w in (seg.words or [])
-            ],
-        }
-        for seg in segments
-    ]
+    def _segments_to_dicts(segments) -> list[dict]:
+        return [
+            {"start": round(s.start, 2), "end": round(s.end, 2), "text": s.text.strip(),
+            "words": [{"start": round(w.start, 2), "end": round(w.end, 2), "word": w.word.strip()}
+                    for w in (s.words or [])]}
+            for s in segments
+        ]
 
-    return transcript
+    try:
+        segments, _ = model.transcribe(str(video_path), word_timestamps=True, vad_filter=True)
+        return _segments_to_dicts(segments)   # the error happens here, while iterating
+    except IndexError:
+        logger.warning("word alignment failed for %s; retrying without word timestamps", video_path)
+        segments, _ = model.transcribe(str(video_path), word_timestamps=False, vad_filter=True)
+        return _segments_to_dicts(segments)
 
 if __name__ == "__main__":
 

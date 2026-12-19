@@ -1,4 +1,4 @@
-from clipbot.agent.state import Clip, HeatBucket
+from clipbot.agent.state import Clip, HeatBucket, State
 
 def format_transcript(clip: Clip) -> str:
     """Turn clip's transcript into [start-end] text value lines for the prompt"""
@@ -30,3 +30,12 @@ def format_heatmap(heatmap: list[HeatBucket] | None, top_n: int | None = 15) -> 
         f"[{b['start_time']:.1f}-{b['end_time']:.1f}] {b['value']:.2f}"
         for b in buckets
     )
+
+def get_metadata(upload_id: str, source, state: State) -> dict:
+
+    metadata = state[f"{source}_data"]
+    for channel_id in metadata:
+        for vid in metadata[channel_id]['Videos']:
+            if upload_id == vid["id"]:
+                return vid
+

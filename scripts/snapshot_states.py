@@ -7,7 +7,9 @@ from pydantic import BaseModel
 from clipbot.agent.graph import app, build_start_state
 from clipbot.agent.state import Clip
 
-FIXTURES = Path(__file__).resolve().parent.parent / "tests" / "fixtures"
+ROOT = Path(__file__).resolve().parent.parent
+FIXTURES = ROOT / "tests" / "fixtures"
+DOWNLOADS = ROOT / "downloads"
 
 def to_jsonable(obj):
     if isinstance(obj, BaseModel):
@@ -23,7 +25,9 @@ def save(path: Path, data) -> None:
 
 def main():
     shutil.rmtree(FIXTURES, ignore_errors=True)
+    shutil.rmtree(DOWNLOADS, ignore_errors=True)
     FIXTURES.mkdir(parents=True, exist_ok=True)
+    DOWNLOADS.mkdir(parents=True, exist_ok=True)
     state = dict(build_start_state())
     save(FIXTURES / "state_start.json", state)
 
@@ -35,6 +39,7 @@ def main():
             if node == "Download Videos":
                 fixture_clips: list[Clip] = []
                 dest = FIXTURES / "downloads"
+                dest.mkdir(parents=True, exist_ok=True)
                 for clip in state["Clips"]:
                     clip_path = Path(clip["path"])
                     shutil.copy2(clip_path, dest / clip_path.name)

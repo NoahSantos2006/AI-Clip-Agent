@@ -3,7 +3,6 @@ from dotenv import load_dotenv
 from functools import partial
 import os
 import json
-import requests
 from requests import HTTPError
 
 # LANGGRAPH
@@ -18,7 +17,8 @@ from faster_whisper import WhisperModel
 from clipbot.agent.nodes import (
     State, Youtube_Fetcher, Twitch_Fetcher, 
     researcher, downloader, transcriber,
-    moment_picker
+    moment_picker, audio_analyzer, 
+    run_transcriber_and_audio_analyzer
 )
 
 # RETRY LOGIC / LOGGING
@@ -46,6 +46,7 @@ graph.add_node("Youtube Fetcher", Youtube_Fetcher, retry_policy=media_fetch_retr
 graph.add_node("Twitch Fetcher", Twitch_Fetcher, retry_policy=media_fetch_retry)
 graph.add_node("Download Videos", downloader)
 graph.add_node("Transcribe Videos", partial(transcriber, model=whisper_model))
+graph.add_node("Analyze Audio", audio_analyzer)
 graph.add_node("Moment Picker", partial(moment_picker, llm=llm))
 
 # EDGES
@@ -57,8 +58,8 @@ graph.add_edge(["Youtube Fetcher", "Twitch Fetcher"], "Researcher")
 
 # DOWNLOADING AND TRANSCRIBING
 graph.add_edge("Researcher", "Download Videos")
-graph.add_edge("Download Videos", "Transcribe Videos")
-graph.add_edge("Transcribe Videos", "Moment Picker")
+graph.add_conditional_edges("Download Videos", run_transcriber_and_audio_analyzer, ["Transcribe Videos", "Analyze Audio"])
+graph.add_edge(["Transcribe Videos", "Analyze Audio"], "Moment Picker")
 graph.add_edge("Moment Picker", END)
 
 app = graph.compile()
@@ -67,8 +68,8 @@ def build_start_state() -> dict:
 
     return {
         
-        "Youtube_Data": {},
-        "Twitch_Data": {},
+        "youtube_data": {},
+        "twitch_data": {},
 
         "Research": {"candidates": []},
 

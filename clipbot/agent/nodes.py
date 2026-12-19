@@ -1,8 +1,5 @@
 # REGULAR
-from typing import Literal, TypedDict
 import json
-from pathlib import Path
-from pydantic import BaseModel
 
 # CONFIG
 from clipbot.config import YoutubeAllowDict, TwitchAllowDict
@@ -26,7 +23,9 @@ from clipbot.agent.schemas import ResearchOutput, Moment
 
 # LANGGRAPH/LANGCHAIN
 from langgraph.graph import START, END
+from langgraph.types import Send
 from langchain_openai import ChatOpenAI
+
 
 # WHISPER
 from faster_whisper import WhisperModel
@@ -35,7 +34,7 @@ from faster_whisper import WhisperModel
 from clipbot.agent.state import State, Clip
 
 # HELPER
-from clipbot.agent.helper import format_transcript, format_heatmap
+from clipbot.agent.helper import format_transcript, format_heatmap, get_metadata
 
 def Youtube_Fetcher(state: State):
 
@@ -49,11 +48,10 @@ def Youtube_Fetcher(state: State):
             youtube_data[channel_id]["Videos"].append(vid)
 
     return {
-        "Youtube_Data": youtube_data, 
+        "youtube_data": youtube_data, 
     }
 
 def Twitch_Fetcher(state: State):
-
 
     print(f"Extracting twitch data...")
     twitch_data = {}
@@ -64,14 +62,14 @@ def Twitch_Fetcher(state: State):
         }
 
     return {
-        "Twitch_Data": twitch_data,
+        "twitch_data": twitch_data,
     }
 
 def researcher(state: State, *, llm: ChatOpenAI) -> dict:
 
     media = {
-        "youtube": state["Youtube_Data"],
-        "twitch": state["Twitch_Data"]
+        "youtube": state["youtube_data"],
+        "twitch": state["twitch_data"]
     }
 
     structured_llm = llm.with_structured_output(
@@ -97,19 +95,26 @@ def downloader(state: State) -> dict:
     if state["Clips_Needed"] > 0:
         for candidate in state["Research"]["candidates"]:
             url = candidate["url"]
+            upload_id = candidate['upload_id']
+            source = candidate['source']
 
             try:
                 vid_data = download_video(url=url)
+                if source == "youtube":
+                    metadata = get_metadata(upload_id=upload_id, source=source, state=state)
+                else:
+                    metadata = {}
             except (DownloadError, FileNotFoundError) as exc:
                 download_errors[url] = str(exc)
                 continue
 
             clips.append(Clip(
-                url = url,
-                source = candidate["source"],
-                path = str(vid_data["Video Path"]),
-                duration = vid_data["duration"],
-                heatmap = vid_data["heatmap"]
+                url         = url,
+                source      = candidate["source"],
+                path        = str(vid_data["Video Path"]),
+                duration    = vid_data["duration"],
+                heatmap     = vid_data["heatmap"],
+                metadata    = metadata
             ))
             
             needed -= 1
@@ -140,6 +145,24 @@ def transcriber(state: State, *, model: WhisperModel) -> dict:
     return {
         "Clips": transcribed_clips,
     }
+
+def audio_analyzer(clip: dict):
+
+    url = clip['url']
+    path = clip['path']
+    result = audio_loudness_per_second(video_path=path)
+    loudest_moments = sorted(result, key=lambda r: r["db"], reverse=True)
+
+    return {
+        "Audio_Data": {url: loudest_moments}
+    }
+        
+def run_transcriber_and_audio_analyzer(state: State) -> list[Send]:
+    return [
+        Send("Transcribe Videos", state),
+    ] + [
+        Send("Analyze Audio", clip) for clip in state["Clips"]
+    ]
 
 def moment_picker(state: State, *, llm: ChatOpenAI, TARGET_LENGTH: int = 30) -> dict:
 
