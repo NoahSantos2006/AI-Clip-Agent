@@ -11,3 +11,4 @@ __pycache__/
 # VIDS
 *.webm
 *.mp4
+*.part
