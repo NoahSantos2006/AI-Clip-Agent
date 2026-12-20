@@ -19,7 +19,7 @@ from clipbot.agent.nodes import (
     researcher, downloader, transcriber,
     moment_picker, audio_analyzer, 
     run_transcriber_and_audio_analyzer,
-    clip_amount_check
+    clip_amount_check, edit_video
 )
 
 # RETRY LOGIC / LOGGING
@@ -50,6 +50,7 @@ graph.add_node("Download Videos", downloader)
 graph.add_node("Transcribe Videos", partial(transcriber, model=whisper_model))
 graph.add_node("Analyze Audio", audio_analyzer)
 graph.add_node("Moment Picker", partial(moment_picker, llm=llm))
+graph.add_node("Video Editor", edit_video)
 
 # EDGES
 
@@ -62,7 +63,8 @@ graph.add_edge(["Youtube Fetcher", "Twitch Fetcher"], "Researcher")
 graph.add_edge("Researcher", "Download Videos")
 graph.add_conditional_edges("Download Videos", run_transcriber_and_audio_analyzer, ["Transcribe Videos", "Analyze Audio", "Researcher", END])
 graph.add_edge(["Transcribe Videos", "Analyze Audio"], "Moment Picker")
-graph.add_edge("Moment Picker", END)
+graph.add_edge("Moment Picker", "Video Editor")
+graph.add_edge("Video Editor", END)
 
 app = graph.compile()
 
@@ -74,6 +76,7 @@ def build_start_state() -> dict:
         "twitch_data": {},
 
         "Research": {"candidates": []},
+        "Research_Attempts": 0,
 
         "Clips": [],
         "Clips_Already_Attempted": [],

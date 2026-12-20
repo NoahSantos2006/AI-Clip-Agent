@@ -3,15 +3,17 @@ import json
 import sys
 import os
 import logging
+import subprocess
+from pathlib import Path
 logger = logging.getLogger(__file__)
 from dotenv import load_dotenv
 load_dotenv()
 BASE_URL = os.getenv("LLM_BASE_URL")
 
 # CONFIG
-from clipbot.config import YoutubeAllowDict, TwitchAllowDict
+from clipbot.config import YoutubeAllowDict, TwitchAllowDict, RENDER_DIR
 
-# MEDIA FETCHERS
+# TOOLS
 from clipbot.tools.media_fetchers.twitch import (
     fetch_twitch_clips 
 )
@@ -20,6 +22,7 @@ from clipbot.tools.media_fetchers.youtube import (
 )
 from clipbot.tools.clip_media import download_video, transcribe, DownloadError
 from clipbot.tools.audio_loudness import audio_loudness_per_second
+from clipbot.tools.render import make_ass, render_clip
 
 # PROMPTS
 from clipbot.prompts.researcher import RESEARCHER_SYSTEM_PROMPT
@@ -76,8 +79,9 @@ def Twitch_Fetcher(state: State):
 def researcher(state: State, *, llm: ChatOpenAI) -> dict:
 
     media = {
-        "youtube": state["youtube_data"],
-        "twitch": state["twitch_data"]
+        "youtube":                  state["youtube_data"],
+        "twitch":                   state["twitch_data"],
+        "Already Attempted URLS":   state["Clips_Already_Attempted"]
     }
     try:
         structured_llm = llm.with_structured_output(
@@ -94,7 +98,8 @@ def researcher(state: State, *, llm: ChatOpenAI) -> dict:
     ])
 
     return {
-        "Research": reply.model_dump()
+        "Research": reply.model_dump(),
+        "Research_Attempts": state["Research_Attempts"] + 1
     }
 
 def clip_amount_check(state: State):
@@ -102,7 +107,6 @@ def clip_amount_check(state: State):
     if len(state["Clips"]) < state["Total_Clips"]:
         return "Researcher"
     return "Download Videos"
-
 
 def downloader(state: State) -> dict:
 
@@ -120,13 +124,12 @@ def downloader(state: State) -> dict:
             attempted.append(url)
             try:
                 vid_data = download_video(url=url)
-                if source == "youtube":
-                    metadata = get_metadata(upload_id=upload_id, source=source, state=state)
-                else:
-                    metadata = {}
             except (DownloadError, FileNotFoundError) as exc:
                 download_errors[url] = str(exc)
                 continue
+
+            if source == "youtube": metadata = get_metadata(upload_id=upload_id, source=source, state=state)
+            else: metadata = {}
 
             clips.append(Clip(
                 url         = url,
@@ -137,7 +140,7 @@ def downloader(state: State) -> dict:
                 metadata    = metadata
             ))
 
-            if len(clips) == state["Total_Clips"]:
+            if len(state["Clips"]) + len(clips) == state["Total_Clips"]:
                 break
             
 
@@ -176,16 +179,26 @@ def audio_analyzer(clip: dict):
         "Audio_Data": {url: loudest_moments}
     }
         
-def run_transcriber_and_audio_analyzer(state: State) -> list[Send]:
-    if len(state["Clips"]) < state["Total_Clips"]:
+def run_transcriber_and_audio_analyzer(state: State, RESEARCH_ATTEMPTS_CAP: int = 3) -> list[Send]:
+
+    if len(state["Clips"]) >= state["Total_Clips"]:
+        return [
+            Send("Transcribe Videos", state),
+        ] + [
+            Send("Analyze Audio", clip) for clip in state["Clips"]
+        ]
+    
+    if len(state["Clips"]) < state["Total_Clips"] and state["Research_Attempts"] < RESEARCH_ATTEMPTS_CAP:
         return "Researcher"
-    if not state["Clips"]:
+    
+    if len(state["Clips"]) > 0:
+        return [
+            Send("Transcribe Videos", state),
+        ] + [
+            Send("Analyze Audio", clip) for clip in state["Clips"]
+        ]
+    else:
         return END
-    return [
-        Send("Transcribe Videos", state),
-    ] + [
-        Send("Analyze Audio", clip) for clip in state["Clips"]
-    ]
 
 def moment_picker(state: State, *, llm: ChatOpenAI, TARGET_LENGTH: int = 30) -> dict:
 
@@ -240,3 +253,69 @@ def moment_picker(state: State, *, llm: ChatOpenAI, TARGET_LENGTH: int = 30) -> 
     return {
         "Clips": clips
     }
+
+def edit_video(state: State) -> dict:
+
+    clips = []
+    for clip in state["Clips"]:
+
+        transcript = clip.get("transcript")
+        cut_start = clip["cut_start"]
+        cut_end = clip["cut_end"]
+        clip_path = Path(clip["path"])
+        ass_path = None
+        try:
+            if transcript:
+                ass_path = RENDER_DIR / f"{clip_path.stem}_{cut_start}-{cut_end}.ass"
+                ass_path = make_ass(
+                    transcript=transcript,
+                    cut_start=cut_start,
+                    cut_end=cut_end,
+                    ass_path=ass_path
+                )
+        except (KeyError, OSError) as exc:
+            logger.warning("[!] make_ass didn't work for %s: %s", clip_path, exc)
+            ass_path = None
+
+        rendered_clip_path = RENDER_DIR / f"{clip_path.stem}_{cut_start}-{cut_end}.mp4"
+        try:
+            rendered_clip_path = render_clip(
+                video_path=clip_path,
+                cut_start=cut_start,
+                cut_end=cut_end,
+                output_path=rendered_clip_path,
+                ass_path=ass_path
+            )
+        except subprocess.CalledProcessError as exc:
+
+            try:
+                logger.warning("NVENC failed for %s, retrying on CPU", clip_path)
+                rendered_clip_path = render_clip(
+                    video_path=clip_path,
+                    cut_start=cut_start,
+                    cut_end=cut_end,
+                    output_path=rendered_clip_path,
+                    ass_path=ass_path,
+                    encoder="libx264" # try it with cpu encoder
+                )
+            except Exception as exc1:
+                logger.warning("x264 failed for %s: %s", clip_path, exc1)
+                continue
+
+        
+        except (FileNotFoundError, ValueError) as exc:
+            logger.exception("[!] render_clip failed on %s: %s", clip_path, exc)
+            continue
+
+        clips.append({
+            **clip,
+            "output_path": str(rendered_clip_path)
+        })
+
+    if not clips:
+        raise RuntimeError("[!] Editor failedo n all %d clips", len(state["Clips"]))
+
+    return {
+        "Clips": clips
+    }
+

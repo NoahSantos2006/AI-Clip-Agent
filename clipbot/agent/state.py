@@ -18,6 +18,7 @@ class Clip(TypedDict):
     transcript: NotRequired[list[dict]]
     moment_reason: NotRequired[str]
     metadata: dict
+    output_path: NotRequired[str]
 
 class State(TypedDict):
 
@@ -25,8 +26,9 @@ class State(TypedDict):
     twitch_data: dict
 
     Research: dict
+    Research_Attempts: int
 
     Clips: list[Clip]
-    Clips_Already_Attempted: list[str]
+    Clips_Already_Attempted: Annotated[list[str], operator.add]
     Total_Clips: int
     Audio_Data: Annotated[dict[str, list[dict]], operator.or_]

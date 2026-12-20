@@ -6,14 +6,19 @@ import os
 
 from pydantic import BaseModel
 
-from clipbot.agent.graph import app, build_start_state
+from clipbot.agent.graph import app, graph, build_start_state
 from clipbot.agent.state import Clip
 
 from langchain_openai import ChatOpenAI
+from langgraph.checkpoint.memory import InMemorySaver
 
 ROOT = Path(__file__).resolve().parent.parent
 FIXTURES = ROOT / "tests" / "fixtures"
 DOWNLOADS = ROOT / "downloads"
+
+OPENAI_SECRET_KEY = os.getenv("OPENAI_SECRET_KEY")
+BASE_URL = os.getenv("LLM_BASE_URL")
+MODEL = os.getenv("LLM_MAIN_MODEL")
 
 def to_jsonable(obj):
     if isinstance(obj, BaseModel):
@@ -65,19 +70,32 @@ def main():
 
 from clipbot.agent.nodes import moment_picker
     
-def run_moment_picker():
+def run_moment_picker_onwards():
 
-    OPENAI_SECRET_KEY = os.getenv("OPENAI_SECRET_KEY")
-    BASE_URL = os.getenv("LLM_BASE_URL")
-    MODEL = os.getenv("LLM_MAIN_MODEL")
-    path = FIXTURES / "state_after_Twitch Fetcher + Youtube Fetcher.json"
+    path = FIXTURES / "state_after_Analyze Audio + Transcribe Videos.json"
 
     with open(path, "r") as f:
         state = json.load(f)
+    ran = []
 
+    cfg = {"configurable": {"thread_id": "fixture-run"}}
+    test_app = graph.compile(checkpointer=InMemorySaver())
     llm = ChatOpenAI(api_key=OPENAI_SECRET_KEY, base_url=BASE_URL, model=MODEL)
-
-    moment_picker(state=state, llm=llm)
-
+    state = {**state, **moment_picker(state=state, llm=llm)}
+    save(FIXTURES / "state_after_Moment Picker.json", state)
+    test_app.update_state(cfg, state, as_node="Moment Picker")
+    for mode, chunk in test_app.stream(None, cfg, stream_mode=["updates", "values"]):
+        if mode == "updates":
+            for node, _ in chunk.items():
+                if node not in ran:
+                    ran.append(node)
+        elif mode == "values":
+            if not ran: continue
+            path = FIXTURES / f"state_after_{" + ".join(sorted(ran))}.json"
+            save(path=path, data=chunk)
+            print(f"Saved {ran} nodes in {path}.")
+            ran = []
+        
 if __name__ == "__main__":
-    main()
+
+    run_moment_picker_onwards()

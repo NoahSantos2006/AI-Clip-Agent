@@ -1,3 +1,9 @@
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent   # config.py is one level down
+DOWNLOAD_DIR = PROJECT_ROOT / "downloads"
+RENDER_DIR = PROJECT_ROOT / "render"
+
 YoutubeAllowDict = {
     "UCoGIPQ7M4NWai7LRgRhaSOg": "NotYourAverageFlight",
     "UC7RNjS5nGShmMSuMcVgUyjQ": "Marlon",
