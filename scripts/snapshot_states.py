@@ -1,11 +1,15 @@
 import json
 from pathlib import Path
 import shutil
+import sys
+import os
 
 from pydantic import BaseModel
 
 from clipbot.agent.graph import app, build_start_state
 from clipbot.agent.state import Clip
+
+from langchain_openai import ChatOpenAI
 
 ROOT = Path(__file__).resolve().parent.parent
 FIXTURES = ROOT / "tests" / "fixtures"
@@ -30,28 +34,50 @@ def main():
     DOWNLOADS.mkdir(parents=True, exist_ok=True)
     state = dict(build_start_state())
     save(FIXTURES / "state_start.json", state)
+    ran = []
+    for mode, chunk in app.stream(state, stream_mode=["updates", "values"]):
+        if mode == "updates":
+            for node, _ in chunk.items():
+                if node not in ran:
+                    ran.append(node)
+        else:
 
-    for chunk in app.stream(state, stream_mode="updates"):
-        for node, update in chunk.items():
-            update = update or {}
-            state.update(update)
+            if not ran: continue
 
-            if node == "Download Videos":
-                fixture_clips: list[Clip] = []
+            path = FIXTURES / f"state_after_{" + ".join(sorted(ran))}.json"
+
+            # change paths for testing
+            if "Download Videos" in ran:
+
                 dest = FIXTURES / "downloads"
                 dest.mkdir(parents=True, exist_ok=True)
-                for clip in state["Clips"]:
+                for clip in chunk["Clips"]:
                     clip_path = Path(clip["path"])
-                    shutil.copy2(clip_path, dest / clip_path.name)
-                    fixture_clips.append({**clip, "path": str(dest / clip_path.name)})
-                state = {**state, "Clips": fixture_clips}
-                update = {**update, "Clips": fixture_clips}
+                    # so we don't copy the same file onto itself
+                    if clip_path.parent != dest:       
+                        shutil.copy2(clip_path, dest / clip_path.name)
+                        clip["path"] = str(dest / clip_path.name)
 
-            save(FIXTURES / f"{node}_output.json", update)          # what this node returns
-            save(FIXTURES / f"state_after_{node}.json", state)      # what the next node receives
+            save(path=path, data=chunk)
+            print(f"Saved {ran} nodes in {path}.")
+            ran = []
 
-            print(f"saved {node}: {sorted(update)}")
 
+from clipbot.agent.nodes import moment_picker
+    
+def run_moment_picker():
+
+    OPENAI_SECRET_KEY = os.getenv("OPENAI_SECRET_KEY")
+    BASE_URL = os.getenv("LLM_BASE_URL")
+    MODEL = os.getenv("LLM_MAIN_MODEL")
+    path = FIXTURES / "state_after_Twitch Fetcher + Youtube Fetcher.json"
+
+    with open(path, "r") as f:
+        state = json.load(f)
+
+    llm = ChatOpenAI(api_key=OPENAI_SECRET_KEY, base_url=BASE_URL, model=MODEL)
+
+    moment_picker(state=state, llm=llm)
 
 if __name__ == "__main__":
     main()

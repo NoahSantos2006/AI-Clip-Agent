@@ -27,6 +27,6 @@ class State(TypedDict):
     Research: dict
 
     Clips: list[Clip]
+    Clips_Already_Attempted: list[str]
     Total_Clips: int
-    Clips_Needed: int
     Audio_Data: Annotated[dict[str, list[dict]], operator.or_]

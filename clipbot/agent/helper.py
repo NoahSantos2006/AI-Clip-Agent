@@ -31,6 +31,41 @@ def format_heatmap(heatmap: list[HeatBucket] | None, top_n: int | None = 15) -> 
         for b in buckets
     )
 
+def format_metadata(metadata: dict | None, max_desc_chars: int = 500,
+                    max_tags: int = 15) -> str:
+    """Turn a YouTube video record (from the fetcher) into prompt lines:
+    title, description, tags, and top comments. Twitch clips pass {}.
+
+    Description and tags are trimmed to save tokens.
+    """
+    if not metadata:
+        return "none available"
+
+    snippet = metadata.get("snippet", {})
+    title = snippet.get("title", "").strip() or "none"
+
+    description = " ".join(snippet.get("description", "").split())  # collapse newlines
+    if len(description) > max_desc_chars:
+        description = description[:max_desc_chars].rstrip() + "..."
+    description = description or "none"
+
+    tags = ", ".join(snippet.get("tags", [])[:max_tags]) or "none"
+
+    comment_lines = []
+    for thread in metadata.get("Comments", []):
+        top = thread["snippet"]["topLevelComment"]["snippet"]
+        text = " ".join(top.get("textDisplay", "").split())
+        likes = top.get("likeCount", 0)
+        comment_lines.append(f"- ({likes} likes) {text}")
+    comments = "\n".join(comment_lines) or "none"
+
+    return (
+        f"Title: {title}\n"
+        f"Description: {description}\n"
+        f"Tags: {tags}\n"
+        f"Top comments:\n{comments}"
+    )
+
 def get_metadata(upload_id: str, source, state: State) -> dict:
 
     metadata = state[f"{source}_data"]

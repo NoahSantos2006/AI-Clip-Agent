@@ -15,7 +15,7 @@ that part. Prefer moments that overlap a heatmap peak, but the transcript
 decides where exactly to start and end.
 
 Rules:
-- cut_end - cut_start must be between 30 and 120 seconds
+- cut_end - cut_start must be between 15 and 45 seconds
 - both times must be within 0 and the duration of the video
 - use the segment timestamps given; don't invent times
 """

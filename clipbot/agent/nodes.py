@@ -1,5 +1,12 @@
 # REGULAR
 import json
+import sys
+import os
+import logging
+logger = logging.getLogger(__file__)
+from dotenv import load_dotenv
+load_dotenv()
+BASE_URL = os.getenv("LLM_BASE_URL")
 
 # CONFIG
 from clipbot.config import YoutubeAllowDict, TwitchAllowDict
@@ -25,6 +32,7 @@ from clipbot.agent.schemas import ResearchOutput, Moment
 from langgraph.graph import START, END
 from langgraph.types import Send
 from langchain_openai import ChatOpenAI
+from langchain_openai.chat_models.base import OpenAIConnectionError
 
 
 # WHISPER
@@ -34,7 +42,7 @@ from faster_whisper import WhisperModel
 from clipbot.agent.state import State, Clip
 
 # HELPER
-from clipbot.agent.helper import format_transcript, format_heatmap, get_metadata
+from clipbot.agent.helper import format_transcript, format_heatmap, get_metadata, format_metadata
 
 def Youtube_Fetcher(state: State):
 
@@ -71,11 +79,14 @@ def researcher(state: State, *, llm: ChatOpenAI) -> dict:
         "youtube": state["youtube_data"],
         "twitch": state["twitch_data"]
     }
-
-    structured_llm = llm.with_structured_output(
-        schema=ResearchOutput,
-        method="json_schema"
-    )
+    try:
+        structured_llm = llm.with_structured_output(
+            schema=ResearchOutput,
+            method="json_schema"
+        )
+    except OpenAIConnectionError as e:
+        logger.exception("[!] Local LLM isn't running on the server %s: %s", BASE_URL, e)
+        sys.exit(1)
 
     reply = structured_llm.invoke([
         {'role': 'system', 'content': RESEARCHER_SYSTEM_PROMPT},
@@ -86,18 +97,27 @@ def researcher(state: State, *, llm: ChatOpenAI) -> dict:
         "Research": reply.model_dump()
     }
 
+def clip_amount_check(state: State):
+
+    if len(state["Clips"]) < state["Total_Clips"]:
+        return "Researcher"
+    return "Download Videos"
+
+
 def downloader(state: State) -> dict:
 
     download_errors: dict[str, str] = {}
     clips: list[Clip] = []
-    needed = state["Clips_Needed"]
+    attempted: list[str] = []
 
-    if state["Clips_Needed"] > 0:
+    if len(state["Clips"]) < state["Total_Clips"]:
         for candidate in state["Research"]["candidates"]:
             url = candidate["url"]
             upload_id = candidate['upload_id']
             source = candidate['source']
-
+            if url in state["Clips_Already_Attempted"]:
+                continue
+            attempted.append(url)
             try:
                 vid_data = download_video(url=url)
                 if source == "youtube":
@@ -116,15 +136,14 @@ def downloader(state: State) -> dict:
                 heatmap     = vid_data["heatmap"],
                 metadata    = metadata
             ))
-            
-            needed -= 1
-            if needed == 0:
+
+            if len(clips) == state["Total_Clips"]:
                 break
             
 
     return {
         "Clips": state.get("Clips", []) + clips,
-        "Clips_Needed": needed,
+        "Clips_Already_Attempted": attempted,
         "Download_Errors": state.get("Download_Errors", {}) | download_errors
     }
 
@@ -158,6 +177,10 @@ def audio_analyzer(clip: dict):
     }
         
 def run_transcriber_and_audio_analyzer(state: State) -> list[Send]:
+    if len(state["Clips"]) < state["Total_Clips"]:
+        return "Researcher"
+    if not state["Clips"]:
+        return END
     return [
         Send("Transcribe Videos", state),
     ] + [
@@ -184,6 +207,7 @@ def moment_picker(state: State, *, llm: ChatOpenAI, TARGET_LENGTH: int = 30) -> 
 
             transcript  = format_transcript(clip=clip)
             heatmap     = format_heatmap(heatmap=clip["heatmap"])
+            metadata    = format_metadata(metadata=clip.get('metadata'))
 
             user_prompt = f"""
                 Title: {clip['url']}
@@ -194,6 +218,9 @@ def moment_picker(state: State, *, llm: ChatOpenAI, TARGET_LENGTH: int = 30) -> 
 
                 Transcript: 
                 {transcript}
+
+                Metadata:
+                {metadata}
             """
 
             messages = [

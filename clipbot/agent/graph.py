@@ -18,7 +18,8 @@ from clipbot.agent.nodes import (
     State, Youtube_Fetcher, Twitch_Fetcher, 
     researcher, downloader, transcriber,
     moment_picker, audio_analyzer, 
-    run_transcriber_and_audio_analyzer
+    run_transcriber_and_audio_analyzer,
+    clip_amount_check
 )
 
 # RETRY LOGIC / LOGGING
@@ -42,6 +43,7 @@ graph = StateGraph(State)
 media_fetch_retry = RetryPolicy(max_attempts=4, retry_on=media_fetch_retry)
 # NODES
 graph.add_node("Researcher", partial(researcher, llm=llm))
+graph.add_node("Clips Checker", clip_amount_check)
 graph.add_node("Youtube Fetcher", Youtube_Fetcher, retry_policy=media_fetch_retry)
 graph.add_node("Twitch Fetcher", Twitch_Fetcher, retry_policy=media_fetch_retry)
 graph.add_node("Download Videos", downloader)
@@ -58,7 +60,7 @@ graph.add_edge(["Youtube Fetcher", "Twitch Fetcher"], "Researcher")
 
 # DOWNLOADING AND TRANSCRIBING
 graph.add_edge("Researcher", "Download Videos")
-graph.add_conditional_edges("Download Videos", run_transcriber_and_audio_analyzer, ["Transcribe Videos", "Analyze Audio"])
+graph.add_conditional_edges("Download Videos", run_transcriber_and_audio_analyzer, ["Transcribe Videos", "Analyze Audio", "Researcher", END])
 graph.add_edge(["Transcribe Videos", "Analyze Audio"], "Moment Picker")
 graph.add_edge("Moment Picker", END)
 
@@ -74,8 +76,8 @@ def build_start_state() -> dict:
         "Research": {"candidates": []},
 
         "Clips": [],
+        "Clips_Already_Attempted": [],
         "Total_Clips": 3,
-        "Clips_Needed": 3,
 
     }
 
