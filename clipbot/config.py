@@ -1,9 +1,14 @@
 from pathlib import Path
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent   # config.py is one level down
-DOWNLOAD_DIR = PROJECT_ROOT / "downloads"
-RENDER_DIR = PROJECT_ROOT / "render"
+# DIRECTORIES
+PROJECT_ROOT: Path  = Path(__file__).resolve().parent.parent
+DOWNLOAD_DIR: Path  = PROJECT_ROOT / "downloads"
+RENDER_DIR: Path    = PROJECT_ROOT / "render"
 
+# VALUES
+FUZZ_PARTIAL_THRESHOLD: int = 70
+
+# CHANNELS FOR MEDIA FETCHERS
 YoutubeAllowDict = {
     "UCoGIPQ7M4NWai7LRgRhaSOg": "NotYourAverageFlight",
     "UC7RNjS5nGShmMSuMcVgUyjQ": "Marlon",
@@ -24,6 +29,7 @@ TwitchAllowDict = {
     "lospollostv": "LosPollosTV",
 }
 
+# STATUS CODES FOR MEDIA FETCHERS + 
 RETRYABLE_STATUS_CODES = {
     408,  # Request Timeout
     429,  # Too Many Requests (rate limited)

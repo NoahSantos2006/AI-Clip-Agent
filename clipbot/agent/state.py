@@ -11,6 +11,7 @@ class Clip(TypedDict):
     url: str
     source: Literal["youtube", "twitch"]
     path: str
+    ass_path: NotRequired[str]
     duration: float
     cut_start: NotRequired[float]
     cut_end: NotRequired[float]
@@ -19,6 +20,7 @@ class Clip(TypedDict):
     moment_reason: NotRequired[str]
     metadata: dict
     output_path: NotRequired[str]
+    burned_captions: NotRequired[bool]
 
 class State(TypedDict):
 

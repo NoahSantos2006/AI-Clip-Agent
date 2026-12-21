@@ -21716,13 +21716,15 @@
                ]
             }
          ],
-         "cut_start": 131.1,
-         "cut_end": 135.7,
+         "cut_start": 740.7,
+         "cut_end": 785.8,
          "moment_reason": [
-            "This 4\u2011second segment starts with a clear hook\u2014\"You won\u2019t be seeing Kawhi for another two months?\"\u2014and finishes with the full payoff, explaining the injury and surgery details. It\u2019s a self\u2011contained, ",
-            "15\u201345\u2011second clip that captures a natural reaction and information without needing outside context."
+            "Clear hook with \"Bro, I think we just lost to a fucking AAU team\" in the first three seconds, full payoff with his rant about losing and reactions, entire segment fits within 15\u201345\u202fseconds, starts on/",
+            "ends at a sentence boundary (the final \"Great Friday, man.\" is a complete utterance)."
          ],
-         "output_path": "C:\\dev\\AI-Clip-Agent\\render\\youtube-2iQVdRZL1iU_131.1-135.7.mp4"
+         "output_path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\render\\youtube-2iQVdRZL1iU_740.7-785.8.mp4",
+         "ass_path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\render\\youtube-2iQVdRZL1iU_740.7-785.8.ass",
+         "burned_captions": false
       },
       {
          "url": "https://www.youtube.com/watch?v=2p57FGWITAg",
@@ -45916,13 +45918,15 @@
                ]
             }
          ],
-         "cut_start": 1520.0,
-         "cut_end": 1543.0,
+         "cut_start": 1521.7,
+         "cut_end": 1543.2,
          "moment_reason": [
-            "The clip begins with the hook \u201cLuka just broke Kobe\u2019s record!\u201d which immediately grabs attention, and it concludes before the next sentence starts, providing a complete payoff. The 23\u2011second length is",
-            "within the required 15\u201345\u202fseconds window and stays within the video duration."
+            "The clip starts with a clear hook\u2014\"I think he's more of a shooting guard,\" which immediately grabs attention.",
+            "It contains the full payoff: Luka breaking Kobe's record and the ensuing discussion about who\u2019s better, giving a satisfying narrative arc without cutting off mid\u2011sentence or mid\u2011payoff."
          ],
-         "output_path": "C:\\dev\\AI-Clip-Agent\\render\\youtube-2p57FGWITAg_1520.0-1543.0.mp4"
+         "output_path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\render\\youtube-2p57FGWITAg_1521.7-1543.2.mp4",
+         "ass_path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\render\\youtube-2p57FGWITAg_1521.7-1543.2.ass",
+         "burned_captions": false
       },
       {
          "url": "https://www.youtube.com/watch?v=WatrHw81o3s",
@@ -46357,7 +46361,9 @@
          ],
          "cut_start": 0.0,
          "cut_end": 14,
-         "output_path": "C:\\dev\\AI-Clip-Agent\\render\\youtube-WatrHw81o3s_0.0-14.mp4"
+         "output_path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\render\\youtube-WatrHw81o3s_0.0-14.mp4",
+         "ass_path": "None",
+         "burned_captions": true
       }
    ],
    "Clips_Already_Attempted": [

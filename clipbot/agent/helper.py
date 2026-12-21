@@ -74,3 +74,4 @@ def get_metadata(upload_id: str, source, state: State) -> dict:
             if upload_id == vid["id"]:
                 return vid
 
+

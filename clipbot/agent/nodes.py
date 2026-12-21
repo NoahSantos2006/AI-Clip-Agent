@@ -23,6 +23,7 @@ from clipbot.tools.media_fetchers.youtube import (
 from clipbot.tools.clip_media import download_video, transcribe, DownloadError
 from clipbot.tools.audio_loudness import audio_loudness_per_second
 from clipbot.tools.render import make_ass, render_clip
+from clipbot.tools.caption_detect import has_burned_captions, caption_evidence
 
 # PROMPTS
 from clipbot.prompts.researcher import RESEARCHER_SYSTEM_PROMPT
@@ -45,7 +46,10 @@ from faster_whisper import WhisperModel
 from clipbot.agent.state import State, Clip
 
 # HELPER
-from clipbot.agent.helper import format_transcript, format_heatmap, get_metadata, format_metadata
+from clipbot.agent.helper import (
+    format_transcript, format_heatmap, 
+    get_metadata, format_metadata,
+)
 
 def Youtube_Fetcher(state: State):
 
@@ -241,7 +245,11 @@ def moment_picker(state: State, *, llm: ChatOpenAI, TARGET_LENGTH: int = 30) -> 
                 {'role': 'user', 'content': user_prompt}
             ]
 
-            reply = structured_llm.invoke(messages).model_dump()
+            try:
+                reply = structured_llm.invoke(messages).model_dump()
+            except OpenAIConnectionError as e:
+                    logger.exception("[!] Local LLM isn't running on the server %s: %s", BASE_URL, e)
+                    sys.exit(1)
 
             clips.append({
                 **clip,
@@ -264,18 +272,33 @@ def edit_video(state: State) -> dict:
         cut_end = clip["cut_end"]
         clip_path = Path(clip["path"])
         ass_path = None
-        try:
-            if transcript:
-                ass_path = RENDER_DIR / f"{clip_path.stem}_{cut_start}-{cut_end}.ass"
-                ass_path = make_ass(
+    
+        burned = False
+        if transcript:
+            try:
+                evidence = caption_evidence(
+                    video_path=clip_path,
                     transcript=transcript,
                     cut_start=cut_start,
                     cut_end=cut_end,
-                    ass_path=ass_path
+                    bottom_fraction=1.0
                 )
-        except (KeyError, OSError) as exc:
-            logger.warning("[!] make_ass didn't work for %s: %s", clip_path, exc)
-            ass_path = None
+                burned = has_burned_captions(evidence=evidence)
+            except Exception as exc:
+                logger.warning("OCR failed on %s, adding captions anyway: %s", clip_path, exc)
+
+            if not burned:
+                try: 
+                    ass_path = RENDER_DIR / f"{clip_path.stem}_{cut_start}-{cut_end}.ass"
+                    ass_path = make_ass(
+                        transcript=transcript,
+                        cut_start=cut_start,
+                        cut_end=cut_end,
+                        ass_path=ass_path
+                    )
+                except (KeyError, OSError) as exc:
+                    logger.warning("[!] make_ass didn't work for %s: %s", clip_path, exc)
+                    ass_path = None
 
         rendered_clip_path = RENDER_DIR / f"{clip_path.stem}_{cut_start}-{cut_end}.mp4"
         try:
@@ -309,11 +332,13 @@ def edit_video(state: State) -> dict:
 
         clips.append({
             **clip,
-            "output_path": str(rendered_clip_path)
+            "output_path": str(rendered_clip_path),
+            "ass_path": str(ass_path),
+            'burned_captions': burned
         })
 
     if not clips:
-        raise RuntimeError("[!] Editor failedo n all %d clips", len(state["Clips"]))
+        raise RuntimeError(f"[!] Editor failedo n all {len(state["Clips"])} clips")
 
     return {
         "Clips": clips
