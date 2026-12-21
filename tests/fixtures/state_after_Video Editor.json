@@ -21716,14 +21716,17 @@
                ]
             }
          ],
-         "cut_start": 740.7,
-         "cut_end": 785.8,
-         "moment_reason": [
-            "Clear hook with \"Bro, I think we just lost to a fucking AAU team\" in the first three seconds, full payoff with his rant about losing and reactions, entire segment fits within 15\u201345\u202fseconds, starts on/",
-            "ends at a sentence boundary (the final \"Great Friday, man.\" is a complete utterance)."
+         "cut_start": 138.0,
+         "cut_end": 170.0,
+         "summary": [
+            "The clip opens with the host excitedly announcing, \u201cThis is the shit that I\u2019m talking about, bro,\u201d right after setting up the game\u2019s context. He quickly dives into a high\u2011energy analysis of the last 5",
+            "30 seconds later he pulls out an impressive highlight\u2014Curry's explosive 40\u2011point performance\u2014and gives viewers a full payoff with his reaction and a brief explanation of why this moment matters, all 3",
+            "30 seconds of energetic commentary. The segment is self\u2011contained, starts and ends on clear sentence boundaries, and delivers a hook followed by a satisfying payoff within the 15\u201345 second window.]} ",
+            "The clip captures the host\u2019s enthusiastic build\u2011up to a key highlight from the Warriors vs. Raptors game, delivering a punchy hook, a full payoff with an exciting play, and a concise wrap\u2011up\u2014all in a ",
+            "32\u2011second vertical-friendly segment."
          ],
-         "output_path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\render\\youtube-2iQVdRZL1iU_740.7-785.8.mp4",
-         "ass_path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\render\\youtube-2iQVdRZL1iU_740.7-785.8.ass",
+         "output_path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\render\\youtube-2iQVdRZL1iU_138.0-170.0.mp4",
+         "ass_path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\render\\youtube-2iQVdRZL1iU_138.0-170.0.ass",
          "burned_captions": false
       },
       {
@@ -45918,14 +45921,17 @@
                ]
             }
          ],
-         "cut_start": 1521.7,
-         "cut_end": 1543.2,
-         "moment_reason": [
-            "The clip starts with a clear hook\u2014\"I think he's more of a shooting guard,\" which immediately grabs attention.",
-            "It contains the full payoff: Luka breaking Kobe's record and the ensuing discussion about who\u2019s better, giving a satisfying narrative arc without cutting off mid\u2011sentence or mid\u2011payoff."
+         "cut_start": 152.0,
+         "cut_end": 170.0,
+         "summary": [
+            "The commentator dives into a debate about Luka Doncic\u2019s position, humorously questioning whether he should be classified as a point guard or shooting guard while mentioning his historic 40\u2011point games",
+            "He delivers the hook with a playful jab: \u2018Most 40\u2011point games by a point guard in NBA history\u2026 Wait, y\u2019all consider Luka a point guard?\u2019",
+            "The payoff comes when he clarifies, \u2018I think he\u2019s more of a shooting guard,\u2019 closing the joke and giving viewers a quick, entertaining take on Luka\u2019s role before moving on to other highlights.",
+            "This 18\u2011second clip is perfect for vertical short\u2011form content: it starts with an engaging question, lands a clear punchline, and ends neatly at a sentence boundary\u2014ideal for capturing and retaining a",
+            "viewer\u2019s attention in the first few seconds while providing a complete comedic bit that stands alone without needing extra context."
          ],
-         "output_path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\render\\youtube-2p57FGWITAg_1521.7-1543.2.mp4",
-         "ass_path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\render\\youtube-2p57FGWITAg_1521.7-1543.2.ass",
+         "output_path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\render\\youtube-2p57FGWITAg_152.0-170.0.mp4",
+         "ass_path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\render\\youtube-2p57FGWITAg_152.0-170.0.ass",
          "burned_captions": false
       },
       {
@@ -46360,8 +46366,15 @@
             }
          ],
          "cut_start": 0.0,
-         "cut_end": 14,
-         "output_path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\render\\youtube-WatrHw81o3s_0.0-14.mp4",
+         "cut_end": 14.0,
+         "summary": [
+            "Kai Cenat tries IShowSpeed\u2019s shoes for the first time in a quick, energetic clip. He comments on how the balloons look, jokes about the speed shoes, and playfully tests them by pretending to do a \u201cb\u2011a",
+            ",",
+            "the video ends with him clearing his throat and giving a comedic reaction. The entire 14\u2011second segment captures the humor in a single moment of playful experimentation with the shoes.",
+            "The clip is short, but it contains a clear hook in the first few seconds (mentioning the shoes), a full payoff (his goofy test and reaction), and makes sense without needing extra context. It is an up",
+            "the best continuous moment for a vertical 15\u201145\u202fsecond cut, but the entire video is only 14\u202fseconds long, so it should be shared in its entirety."
+         ],
+         "output_path": "C:\\dev\\AI-Clip-Agent\\tests\\fixtures\\render\\youtube-WatrHw81o3s_0.0-14.0.mp4",
          "ass_path": "None",
          "burned_captions": true
       }

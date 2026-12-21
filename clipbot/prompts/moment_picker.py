@@ -19,4 +19,6 @@ Rules:
 - cut_end - cut_start must be at most 45 seconds long
 - both times must be within 0 and the duration of the video
 - use the segment timestamps given; don't invent times
+- if the clip is already between 15 and 45 seconds then provide the 
+  summary of the entire video when cut_start = 0 and cut_end = clip['duration']
 """

@@ -3,11 +3,14 @@ from pathlib import Path
 import shutil
 import sys
 import os
+import logging
+logger = logging.getLogger(__name__)
 
 from pydantic import BaseModel
 
 from clipbot.agent.graph import app, graph, build_start_state
 from clipbot.agent.state import Clip
+from clipbot.logging_setup import setup_logging
 
 from langchain_openai import ChatOpenAI
 from langgraph.checkpoint.memory import InMemorySaver
@@ -82,7 +85,7 @@ def main():
                             clip["ass_path"] = str(dest / ass_path.name)
 
             save(path=path, data=chunk)
-            print(f"Saved {ran} nodes in {path}.")
+            logger.info("Saved %s nodes in %s.", ran, path)
             ran = []
 
 
@@ -132,9 +135,10 @@ def run_moment_picker_onwards():
                             clip["ass_path"] = str(dest / ass_path.name)
 
             save(path=path, data=chunk)
-            print(f"Saved {ran} nodes in {path}.")
+            logger.info("Saved %s nodes in %s.", ran, path)
             ran = []
         
 if __name__ == "__main__":
 
+    setup_logging()
     run_moment_picker_onwards()

@@ -214,49 +214,42 @@ def moment_picker(state: State, *, llm: ChatOpenAI, TARGET_LENGTH: int = 30) -> 
 
     for clip in state["Clips"]:
 
-        if clip["duration"] <= TARGET_LENGTH:
-            clips.append({
-                **clip,
-                'cut_start': 0.0,
-                'cut_end': clip['duration']
-            })
-        else:
+        logger.info("Picking a moment for %s...", clip["path"])
+        transcript  = format_transcript(clip=clip)
+        heatmap     = format_heatmap(heatmap=clip["heatmap"])
+        metadata    = format_metadata(metadata=clip.get('metadata'))
 
-            transcript  = format_transcript(clip=clip)
-            heatmap     = format_heatmap(heatmap=clip["heatmap"])
-            metadata    = format_metadata(metadata=clip.get('metadata'))
+        user_prompt = f"""
+            Title: {clip['url']}
+            Duration: {clip['duration']}s
 
-            user_prompt = f"""
-                Title: {clip['url']}
-                Duration: {clip['duration']}s
+            Heatmap (start-end: value): 
+            {heatmap}
 
-                Heatmap (start-end: value): 
-                {heatmap}
+            Transcript: 
+            {transcript}
 
-                Transcript: 
-                {transcript}
+            Metadata:
+            {metadata}
+        """
 
-                Metadata:
-                {metadata}
-            """
+        messages = [
+            {'role': 'system', 'content': MOMENT_PICKER_PROMPT},
+            {'role': 'user', 'content': user_prompt}
+        ]
 
-            messages = [
-                {'role': 'system', 'content': MOMENT_PICKER_PROMPT},
-                {'role': 'user', 'content': user_prompt}
-            ]
+        try:
+            reply = structured_llm.invoke(messages).model_dump()
+        except OpenAIConnectionError as e:
+                logger.exception("[!] Local LLM isn't running on the server %s: %s", BASE_URL, e)
+                sys.exit(1)
 
-            try:
-                reply = structured_llm.invoke(messages).model_dump()
-            except OpenAIConnectionError as e:
-                    logger.exception("[!] Local LLM isn't running on the server %s: %s", BASE_URL, e)
-                    sys.exit(1)
-
-            clips.append({
-                **clip,
-                'cut_start': reply['cut_start'],
-                'cut_end': reply['cut_end'],
-                'moment_reason': reply['reason']
-            })
+        clips.append({
+            **clip,
+            'cut_start':    reply['cut_start'],
+            'cut_end':      reply['cut_end'],
+            'summary':      reply['summary']
+        })
 
     return {
         "Clips": clips
@@ -267,21 +260,22 @@ def edit_video(state: State) -> dict:
     clips = []
     for clip in state["Clips"]:
 
-        transcript = clip.get("transcript")
-        cut_start = clip["cut_start"]
-        cut_end = clip["cut_end"]
-        clip_path = Path(clip["path"])
-        ass_path = None
+        transcript  = clip.get("transcript")
+        cut_start   = clip["cut_start"]
+        cut_end     = clip["cut_end"]
+        clip_path   = Path(clip["path"])
+        ass_path    = None
     
         burned = False
         if transcript:
             try:
+                logger.info("Finding evidence for %s", clip_path)
                 evidence = caption_evidence(
-                    video_path=clip_path,
-                    transcript=transcript,
-                    cut_start=cut_start,
-                    cut_end=cut_end,
-                    bottom_fraction=1.0
+                    video_path      =   clip_path,
+                    transcript      =   transcript,
+                    cut_start       =   cut_start,
+                    cut_end         =   cut_end,
+                    bottom_fraction =   1.0
                 )
                 burned = has_burned_captions(evidence=evidence)
             except Exception as exc:
@@ -290,11 +284,12 @@ def edit_video(state: State) -> dict:
             if not burned:
                 try: 
                     ass_path = RENDER_DIR / f"{clip_path.stem}_{cut_start}-{cut_end}.ass"
+                    logger.info("Creating captions for %s.", ass_path)
                     ass_path = make_ass(
-                        transcript=transcript,
-                        cut_start=cut_start,
-                        cut_end=cut_end,
-                        ass_path=ass_path
+                        transcript  =   transcript,
+                        cut_start   =   cut_start,
+                        cut_end     =   cut_end,
+                        ass_path    =   ass_path
                     )
                 except (KeyError, OSError) as exc:
                     logger.warning("[!] make_ass didn't work for %s: %s", clip_path, exc)
@@ -302,24 +297,25 @@ def edit_video(state: State) -> dict:
 
         rendered_clip_path = RENDER_DIR / f"{clip_path.stem}_{cut_start}-{cut_end}.mp4"
         try:
+            logger.info("Rendering the clip for %s", rendered_clip_path)
             rendered_clip_path = render_clip(
-                video_path=clip_path,
-                cut_start=cut_start,
-                cut_end=cut_end,
-                output_path=rendered_clip_path,
-                ass_path=ass_path
+                video_path  =   clip_path,
+                cut_start   =   cut_start,
+                cut_end     =   cut_end,
+                output_path =   rendered_clip_path,
+                ass_path    =   ass_path
             )
         except subprocess.CalledProcessError as exc:
 
             try:
                 logger.warning("NVENC failed for %s, retrying on CPU", clip_path)
                 rendered_clip_path = render_clip(
-                    video_path=clip_path,
-                    cut_start=cut_start,
-                    cut_end=cut_end,
-                    output_path=rendered_clip_path,
-                    ass_path=ass_path,
-                    encoder="libx264" # try it with cpu encoder
+                    video_path  =clip_path,
+                    cut_start   =cut_start,
+                    cut_end     =cut_end,
+                    output_path =rendered_clip_path,
+                    ass_path    =ass_path,
+                    encoder     ="libx264" # try it with cpu encoder
                 )
             except Exception as exc1:
                 logger.warning("x264 failed for %s: %s", clip_path, exc1)
@@ -332,9 +328,9 @@ def edit_video(state: State) -> dict:
 
         clips.append({
             **clip,
-            "output_path": str(rendered_clip_path),
-            "ass_path": str(ass_path),
-            'burned_captions': burned
+            "output_path":      str(rendered_clip_path),
+            "ass_path":         str(ass_path),
+            'burned_captions':  burned
         })
 
     if not clips:

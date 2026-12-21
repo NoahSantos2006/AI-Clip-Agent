@@ -39,7 +39,6 @@ def _ocr_engine():
         _engine = RapidOCR()
     return _engine
 
-
 def grab_frame(video_path: Path, t: float, bottom_fraction: float = BOTTOM_FRACTION) -> bytes:
     """Return one frame at t seconds as PNG bytes, cropped to the bottom part of the frame.
 
@@ -58,7 +57,6 @@ def grab_frame(video_path: Path, t: float, bottom_fraction: float = BOTTOM_FRACT
         raise ValueError(f"No frame at {t:.2f}s in {video_path}")
     return result.stdout
 
-
 def ocr_text(png: bytes, min_score: float = MIN_SCORE) -> str:
     """OCR one image; return the confident text boxes joined top-to-bottom ('' if none)."""
     result = _ocr_engine()(png)
@@ -66,12 +64,10 @@ def ocr_text(png: bytes, min_score: float = MIN_SCORE) -> str:
         return ""
     return " ".join(txt for txt, score in zip(result.txts, result.scores) if score >= min_score)
 
-
 def get_sample_times(cut_start: float, cut_end: float, n_frames: int = 5) -> list[float]:
     """n evenly spaced times strictly inside the cut (skips the very first/last moment)."""
     step = (cut_end - cut_start) / (n_frames + 1)
     return [cut_start + step * (i + 1) for i in range(n_frames)]
-
 
 def spoken_near(transcript: list[dict], t: float, window: float = SPOKEN_WINDOW) -> str:
     """Whisper words spoken within +-window seconds of t, as one string."""

@@ -1,0 +1,25 @@
+2026-12-20 17:35:35,216 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Picking a moment for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-2iQVdRZL1iU.mp4...
+2026-12-20 17:35:47,834 INFO    httpx2: HTTP Request: POST http://noah-pc:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 17:35:47,838 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Picking a moment for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-2p57FGWITAg.mp4...
+2026-12-20 17:35:50,911 INFO    httpx2: HTTP Request: POST http://noah-pc:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 17:35:50,912 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Picking a moment for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-WatrHw81o3s.mp4...
+2026-12-20 17:35:52,826 INFO    httpx2: HTTP Request: POST http://noah-pc:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 17:36:11,058 INFO    clipbot.tools.render: wrote 15 caption lines to C:\dev\AI-Clip-Agent\render\youtube-2iQVdRZL1iU_154.7-170.7.ass
+2026-12-20 17:36:37,986 INFO    clipbot.tools.render: wrote 1331 caption lines to C:\dev\AI-Clip-Agent\render\youtube-2p57FGWITAg_0.0-1619.0.ass
+2026-12-20 17:39:45,228 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Picking a moment for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-2iQVdRZL1iU.mp4...
+2026-12-20 17:39:57,473 INFO    httpx2: HTTP Request: POST http://noah-pc:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 17:39:57,478 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Picking a moment for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-2p57FGWITAg.mp4...
+2026-12-20 17:40:02,399 INFO    httpx2: HTTP Request: POST http://noah-pc:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 17:40:02,400 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Picking a moment for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-WatrHw81o3s.mp4...
+2026-12-20 17:40:04,662 INFO    httpx2: HTTP Request: POST http://noah-pc:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 17:40:04,684 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Finding evidence for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-2iQVdRZL1iU.mp4
+2026-12-20 17:40:22,936 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Creating captions for C:\dev\AI-Clip-Agent\render\youtube-2iQVdRZL1iU_138.0-170.0.ass.
+2026-12-20 17:40:22,937 INFO    clipbot.tools.render: wrote 24 caption lines to C:\dev\AI-Clip-Agent\render\youtube-2iQVdRZL1iU_138.0-170.0.ass
+2026-12-20 17:40:22,952 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Rendering the clip for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-2iQVdRZL1iU.mp4
+2026-12-20 17:40:36,999 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Finding evidence for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-2p57FGWITAg.mp4
+2026-12-20 17:40:56,762 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Creating captions for C:\dev\AI-Clip-Agent\render\youtube-2p57FGWITAg_152.0-170.0.ass.
+2026-12-20 17:40:56,776 INFO    clipbot.tools.render: wrote 15 caption lines to C:\dev\AI-Clip-Agent\render\youtube-2p57FGWITAg_152.0-170.0.ass
+2026-12-20 17:40:56,776 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Rendering the clip for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-2p57FGWITAg.mp4
+2026-12-20 17:41:05,235 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Finding evidence for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-WatrHw81o3s.mp4
+2026-12-20 17:41:16,132 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Rendering the clip for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-WatrHw81o3s.mp4
+2026-12-20 17:41:19,738 INFO    __main__: Saved ['Video Editor'] nodes in C:\dev\AI-Clip-Agent\tests\fixtures\state_after_Video Editor.json.

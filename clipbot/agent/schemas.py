@@ -18,8 +18,11 @@ class ResearchOutput(BaseModel):
 class Moment(BaseModel):
     cut_start:  float                                       = Field(description="timstamp at the start of the clip")
     cut_end:    float                                       = Field(description="timestamp at end of the clip")
-    reason:     list[Annotated[str, Field(max_length=200)]] = Field(min_length=2, max_length=2, description=
-                                                                    "An array of 2 strings, with at least one complete sentence per item. "
-                                                                    "Explain what's happening in the moment. "
-                                                                    "Explain why this moment is the best part of the entire clip. "
+    summary:    list[Annotated[str, Field(max_length=200)]] = Field(min_length=5, max_length=5, description=
+                                                                    "An array of 5 strings, with at least one complete sentence per item. " \
+                                                                    "Give a summary for the entire clip. Also explain how that specific " \
+                                                                    "moment deems the best clip out of the entire video. This summary will " \
+                                                                    "be made to create the caption, so make sure the context of the video is " \
+                                                                    "explained as well as the context of the video. Make sure each element in " \
+                                                                    "the array is a complete sentence."
                                                                 )
