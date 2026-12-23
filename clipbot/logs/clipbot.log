@@ -23,3 +23,112 @@
 2026-12-20 17:41:05,235 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Finding evidence for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-WatrHw81o3s.mp4
 2026-12-20 17:41:16,132 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Rendering the clip for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-WatrHw81o3s.mp4
 2026-12-20 17:41:19,738 INFO    __main__: Saved ['Video Editor'] nodes in C:\dev\AI-Clip-Agent\tests\fixtures\state_after_Video Editor.json.
+2026-12-20 22:20:54,817 INFO    __main__: Saved ['Twitch Fetcher', 'Youtube Fetcher'] nodes in C:\dev\AI-Clip-Agent\tests\fixtures\state_after_Twitch Fetcher + Youtube Fetcher.json.
+2026-12-20 22:21:22,054 INFO    httpx2: HTTP Request: POST http://noah-pc:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 22:21:22,069 INFO    __main__: Saved ['Researcher'] nodes in C:\dev\AI-Clip-Agent\tests\fixtures\state_after_Researcher.json.
+2026-12-20 22:22:36,259 INFO    __main__: Saved ['Download Videos'] nodes in C:\dev\AI-Clip-Agent\tests\fixtures\state_after_Download Videos.json.
+2026-12-20 22:22:39,448 INFO    faster_whisper: Processing audio with duration 17:42.413
+2026-12-20 22:22:41,545 INFO    faster_whisper: VAD filter removed 01:41.952 of audio
+2026-12-20 22:22:43,842 INFO    faster_whisper: Detected language 'en' with probability 1.00
+2026-12-20 22:23:15,387 INFO    faster_whisper: Processing audio with duration 58:26.073
+2026-12-20 22:23:20,166 INFO    faster_whisper: VAD filter removed 01:10.640 of audio
+2026-12-20 22:23:22,662 INFO    faster_whisper: Detected language 'en' with probability 1.00
+2026-12-20 22:25:21,536 INFO    faster_whisper: Processing audio with duration 00:11.861
+2026-12-20 22:25:21,549 INFO    faster_whisper: VAD filter removed 00:00.000 of audio
+2026-12-20 22:25:21,695 INFO    faster_whisper: Detected language 'en' with probability 1.00
+2026-12-20 22:25:22,001 INFO    __main__: Saved ['Analyze Audio', 'Transcribe Videos'] nodes in C:\dev\AI-Clip-Agent\tests\fixtures\state_after_Analyze Audio + Transcribe Videos.json.
+2026-12-20 22:25:22,003 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Picking a moment for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-P_KfrQ7m2ac.mp4...
+2026-12-20 22:25:34,665 INFO    httpx2: HTTP Request: POST http://noah-pc:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 22:25:34,667 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Picking a moment for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-8HacYIVWwh4.mp4...
+2026-12-20 22:25:48,475 INFO    httpx2: HTTP Request: POST http://noah-pc:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 22:25:48,476 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Picking a moment for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\twitch：clips-257501407.mp4...
+2026-12-20 22:25:51,006 INFO    httpx2: HTTP Request: POST http://noah-pc:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 22:25:51,033 INFO    __main__: Saved ['Moment Picker'] nodes in C:\dev\AI-Clip-Agent\tests\fixtures\state_after_Moment Picker.json.
+2026-12-20 22:25:51,033 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Finding evidence for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-P_KfrQ7m2ac.mp4
+2026-12-20 22:26:13,497 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Creating captions for C:\dev\AI-Clip-Agent\render\youtube-P_KfrQ7m2ac_0.0-0.0.ass.
+2026-12-20 22:26:13,500 INFO    clipbot.tools.render: wrote 0 caption lines to C:\dev\AI-Clip-Agent\render\youtube-P_KfrQ7m2ac_0.0-0.0.ass
+2026-12-20 22:26:13,500 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Rendering the clip for C:\dev\AI-Clip-Agent\render\youtube-P_KfrQ7m2ac_0.0-0.0.mp4
+2026-12-20 22:26:13,500 ERROR   C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: [!] render_clip failed on C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-P_KfrQ7m2ac.mp4: cut_end (0.0) must be after cut_start (0.0)
+Traceback (most recent call last):
+  File "C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py", line 301, in edit_video
+    rendered_clip_path = render_clip(
+        video_path  =   clip_path,
+    ...<3 lines>...
+        ass_path    =   ass_path
+    )
+  File "C:\dev\AI-Clip-Agent\clipbot\tools\render.py", line 126, in render_clip
+    raise ValueError(f"cut_end ({cut_end}) must be after cut_start ({cut_start})")
+ValueError: cut_end (0.0) must be after cut_start (0.0)
+2026-12-20 22:26:13,502 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Finding evidence for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-8HacYIVWwh4.mp4
+2026-12-20 22:26:26,604 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Creating captions for C:\dev\AI-Clip-Agent\render\youtube-8HacYIVWwh4_2590.8-2635.9.ass.
+2026-12-20 22:26:26,673 INFO    clipbot.tools.render: wrote 57 caption lines to C:\dev\AI-Clip-Agent\render\youtube-8HacYIVWwh4_2590.8-2635.9.ass
+2026-12-20 22:26:26,740 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Rendering the clip for C:\dev\AI-Clip-Agent\render\youtube-8HacYIVWwh4_2590.8-2635.9.mp4
+2026-12-20 22:26:47,601 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Finding evidence for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\twitch：clips-257501407.mp4
+2026-12-20 22:27:03,744 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Creating captions for C:\dev\AI-Clip-Agent\render\twitch：clips-257501407_0.0-11.0.ass.
+2026-12-20 22:27:03,749 INFO    clipbot.tools.render: wrote 8 caption lines to C:\dev\AI-Clip-Agent\render\twitch：clips-257501407_0.0-11.0.ass
+2026-12-20 22:27:03,754 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Rendering the clip for C:\dev\AI-Clip-Agent\render\twitch：clips-257501407_0.0-11.0.mp4
+2026-12-20 22:27:09,098 INFO    __main__: Saved ['Video Editor'] nodes in C:\dev\AI-Clip-Agent\tests\fixtures\state_after_Video Editor.json.
+2026-12-20 22:33:42,012 INFO    __main__: Saved ['Twitch Fetcher', 'Youtube Fetcher'] nodes in C:\dev\AI-Clip-Agent\tests\fixtures\state_after_Twitch Fetcher + Youtube Fetcher.json.
+2026-12-20 22:34:08,361 INFO    httpx2: HTTP Request: POST http://noah-pc:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 22:34:08,374 INFO    __main__: Saved ['Researcher'] nodes in C:\dev\AI-Clip-Agent\tests\fixtures\state_after_Researcher.json.
+2026-12-20 22:34:35,558 INFO    __main__: Saved ['Download Videos'] nodes in C:\dev\AI-Clip-Agent\tests\fixtures\state_after_Download Videos.json.
+2026-12-20 22:34:37,794 INFO    faster_whisper: Processing audio with duration 17:42.413
+2026-12-20 22:34:39,302 INFO    faster_whisper: VAD filter removed 01:41.952 of audio
+2026-12-20 22:34:41,179 INFO    faster_whisper: Detected language 'en' with probability 1.00
+2026-12-20 22:35:00,970 INFO    faster_whisper: Processing audio with duration 08:10.453
+2026-12-20 22:35:01,633 INFO    faster_whisper: VAD filter removed 04:56.704 of audio
+2026-12-20 22:35:01,918 INFO    faster_whisper: Detected language 'en' with probability 1.00
+2026-12-20 22:35:06,946 INFO    faster_whisper: Processing audio with duration 00:22.955
+2026-12-20 22:35:06,976 INFO    faster_whisper: VAD filter removed 00:08.064 of audio
+2026-12-20 22:35:07,115 INFO    faster_whisper: Detected language 'en' with probability 1.00
+2026-12-20 22:35:07,404 INFO    __main__: Saved ['Analyze Audio', 'Transcribe Videos'] nodes in C:\dev\AI-Clip-Agent\tests\fixtures\state_after_Analyze Audio + Transcribe Videos.json.
+2026-12-20 22:35:07,404 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Picking a moment for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-P_KfrQ7m2ac.mp4...
+2026-12-20 22:35:22,603 INFO    httpx2: HTTP Request: POST http://noah-pc:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 22:35:22,604 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Picking a moment for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-HvfY1vjP0EQ.mp4...
+2026-12-20 22:35:25,967 INFO    httpx2: HTTP Request: POST http://noah-pc:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 22:35:25,970 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Picking a moment for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\twitch：clips-2296555604.mp4...
+2026-12-20 22:35:28,096 INFO    httpx2: HTTP Request: POST http://noah-pc:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 22:35:28,109 INFO    __main__: Saved ['Moment Picker'] nodes in C:\dev\AI-Clip-Agent\tests\fixtures\state_after_Moment Picker.json.
+2026-12-20 22:35:28,109 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Finding evidence for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-P_KfrQ7m2ac.mp4
+2026-12-20 22:35:52,836 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Creating captions for C:\dev\AI-Clip-Agent\render\youtube-P_KfrQ7m2ac_0.0-0.0.ass.
+2026-12-20 22:35:52,838 INFO    clipbot.tools.render: wrote 0 caption lines to C:\dev\AI-Clip-Agent\render\youtube-P_KfrQ7m2ac_0.0-0.0.ass
+2026-12-20 22:35:52,839 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Rendering the clip for C:\dev\AI-Clip-Agent\render\youtube-P_KfrQ7m2ac_0.0-0.0.mp4
+2026-12-20 22:35:52,839 ERROR   C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: [!] render_clip failed on C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-P_KfrQ7m2ac.mp4: cut_end (0.0) must be after cut_start (0.0)
+Traceback (most recent call last):
+  File "C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py", line 301, in edit_video
+    rendered_clip_path = render_clip(
+        video_path  =   clip_path,
+    ...<3 lines>...
+        ass_path    =   ass_path
+    )
+  File "C:\dev\AI-Clip-Agent\clipbot\tools\render.py", line 126, in render_clip
+    raise ValueError(f"cut_end ({cut_end}) must be after cut_start ({cut_start})")
+ValueError: cut_end (0.0) must be after cut_start (0.0)
+2026-12-20 22:35:52,840 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Finding evidence for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-HvfY1vjP0EQ.mp4
+2026-12-20 22:36:08,028 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Creating captions for C:\dev\AI-Clip-Agent\render\youtube-HvfY1vjP0EQ_20.5-40.8.ass.
+2026-12-20 22:36:08,032 INFO    clipbot.tools.render: wrote 12 caption lines to C:\dev\AI-Clip-Agent\render\youtube-HvfY1vjP0EQ_20.5-40.8.ass
+2026-12-20 22:36:08,034 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Rendering the clip for C:\dev\AI-Clip-Agent\render\youtube-HvfY1vjP0EQ_20.5-40.8.mp4
+2026-12-20 22:36:22,328 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Finding evidence for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\twitch：clips-2296555604.mp4
+2026-12-20 22:36:38,753 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Creating captions for C:\dev\AI-Clip-Agent\render\twitch：clips-2296555604_0.0-22.0.ass.
+2026-12-20 22:36:38,758 INFO    clipbot.tools.render: wrote 14 caption lines to C:\dev\AI-Clip-Agent\render\twitch：clips-2296555604_0.0-22.0.ass
+2026-12-20 22:36:38,761 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Rendering the clip for C:\dev\AI-Clip-Agent\render\twitch：clips-2296555604_0.0-22.0.mp4
+2026-12-20 22:36:49,490 INFO    __main__: Saved ['Video Editor'] nodes in C:\dev\AI-Clip-Agent\tests\fixtures\state_after_Video Editor.json.
+2026-12-20 22:42:54,057 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Picking a moment for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-P_KfrQ7m2ac.mp4...
+2026-12-20 22:43:07,383 INFO    httpx2: HTTP Request: POST http://noah-pc:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 22:43:07,389 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Picking a moment for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-HvfY1vjP0EQ.mp4...
+2026-12-20 22:43:11,727 INFO    httpx2: HTTP Request: POST http://noah-pc:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 22:43:11,729 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Picking a moment for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\twitch：clips-2296555604.mp4...
+2026-12-20 22:43:13,154 INFO    httpx2: HTTP Request: POST http://noah-pc:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 22:43:13,175 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Finding evidence for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-P_KfrQ7m2ac.mp4
+2026-12-20 22:43:30,518 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Creating captions for C:\dev\AI-Clip-Agent\render\youtube-P_KfrQ7m2ac_470.3-494.5.ass.
+2026-12-20 22:43:30,519 INFO    clipbot.tools.render: wrote 13 caption lines to C:\dev\AI-Clip-Agent\render\youtube-P_KfrQ7m2ac_470.3-494.5.ass
+2026-12-20 22:43:30,519 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Rendering the clip for C:\dev\AI-Clip-Agent\render\youtube-P_KfrQ7m2ac_470.3-494.5.mp4
+2026-12-20 22:43:41,474 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Finding evidence for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\youtube-HvfY1vjP0EQ.mp4
+2026-12-20 22:43:55,661 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Creating captions for C:\dev\AI-Clip-Agent\render\youtube-HvfY1vjP0EQ_149.3-172.5.ass.
+2026-12-20 22:43:55,725 INFO    clipbot.tools.render: wrote 16 caption lines to C:\dev\AI-Clip-Agent\render\youtube-HvfY1vjP0EQ_149.3-172.5.ass
+2026-12-20 22:43:55,789 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Rendering the clip for C:\dev\AI-Clip-Agent\render\youtube-HvfY1vjP0EQ_149.3-172.5.mp4
+2026-12-20 22:44:06,136 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Finding evidence for C:\dev\AI-Clip-Agent\tests\fixtures\downloads\twitch：clips-2296555604.mp4
+2026-12-20 22:44:21,304 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Creating captions for C:\dev\AI-Clip-Agent\render\twitch：clips-2296555604_0.0-22.0.ass.
+2026-12-20 22:44:21,339 INFO    clipbot.tools.render: wrote 14 caption lines to C:\dev\AI-Clip-Agent\render\twitch：clips-2296555604_0.0-22.0.ass
+2026-12-20 22:44:21,369 INFO    C:\dev\AI-Clip-Agent\clipbot\agent\nodes.py: Rendering the clip for C:\dev\AI-Clip-Agent\render\twitch：clips-2296555604_0.0-22.0.mp4
+2026-12-20 22:44:31,157 INFO    __main__: Saved ['Video Editor'] nodes in C:\dev\AI-Clip-Agent\tests\fixtures\state_after_Video Editor.json.

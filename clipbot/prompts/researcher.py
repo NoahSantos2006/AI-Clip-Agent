@@ -1,5 +1,5 @@
 RESEARCHER_SYSTEM_PROMPT = """
-    Select up to 8 source videos or clips for roughly 30-second vertical edits.
+    Select up to 8 source videos or clips for roughly 60-second vertical edits.
 
     The user message contains JSON with two groups of candidates, youtube and twitch,
     and a list of already attempted urls. If you find a candidate, make sure that

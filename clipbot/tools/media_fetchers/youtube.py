@@ -22,6 +22,12 @@ def duration_seconds(iso: str | None) -> int | None:
     d, h, mins, s = (int(g or 0) for g in m.groups())
     return d * 86400 + h * 3600 + mins * 60 + s
 
+def is_age_restricted(video: dict) -> bool:
+    """True if YouTube marks the video 18+ (yt-dlp can't download it without sign-in)."""
+    rating = video.get("contentDetails", {}).get("contentRating", {})
+    return rating.get("ytRating") == "ytAgeRestricted"
+
+
 # Returns YouTube's response as a Python dictionary.
 def yt_get(resource: str, params: dict) -> dict:
     """GET one Data API resource, fail loudly on errors, return the JSON."""
@@ -110,17 +116,20 @@ def get_top_comments(video_id: str, max_results: int = 2) -> list[dict]:
 
 
 # Returns detailed video records for a channel's recent uploads.
-def fetch_youtube_videos(channel_id: str, since_hours: int = 48, max_amount_of_videos: int = 2,
+def fetch_youtube_videos(channel_id: str, since_hours: int = 48, max_amount_of_videos: int = 3,
                          max_seconds: int = MAX_SOURCE_SECONDS) -> list[dict]:
-    """A channel's recent uploads, keeping only videos between 1s and max_seconds long."""
+    """A channel's recent uploads, keeping only videos between 1s and max_seconds long
+    that are not age-restricted."""
     uploads_id = "UU" + channel_id[2:]  # same as get_uploads_id, 0 units
     ids = list_recent_video_ids(uploads_id, since_hours)
 
     kept = []
     for vid in get_videos(ids):
         secs = duration_seconds(vid.get("contentDetails", {}).get("duration"))
-        if secs is None or not (0 < secs <= max_seconds):
+        if secs is None or not (60 <= secs <= max_seconds):
             continue  # too long, live/upcoming (P0D), or no duration
+        if is_age_restricted(vid):
+            continue  # needs a signed-in account to download
         vid["duration_s"] = secs
         kept.append(vid)
     return kept[:max_amount_of_videos]

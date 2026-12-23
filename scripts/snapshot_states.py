@@ -73,6 +73,7 @@ def main():
 
             if "Video Editor" in ran:
                 dest = FIXTURES / "render"
+                shutil.rmtree(dest, ignore_errors=True)
                 dest.mkdir(parents=True, exist_ok=True)
                 for clip in chunk["Clips"]:
                     clip_path = Path(clip["output_path"])
